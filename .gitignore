@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# secrets — never commit
+app/serviceAccount.json
+
+# OS/editor noise
+.DS_Store
+
+# stray build folder
+app/dist-new/
+
+# Note: app/dist/ IS committed on purpose — it's the double-clickable preview.
+# Note: src/firebase-config.js is safe to commit (client config, not a secret).

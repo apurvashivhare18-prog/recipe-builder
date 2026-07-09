@@ -1,0 +1,105 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Recipe",
+  "type": "object",
+  "required": [
+    "id", "name", "cuisine", "mealTimes", "complexity", "servingsBase",
+    "prepTimeMinutes", "cookTimeMinutes", "dietTags", "allergens",
+    "ingredients", "steps", "nutritionPerServing", "image"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Unique kebab-case identifier, e.g. 'moong-dal-cheela'"
+    },
+    "name": { "type": "string", "minLength": 3 },
+    "cuisine": {
+      "type": "string",
+      "enum": ["indian", "mexican", "european", "japanese", "thai"]
+    },
+    "mealTimes": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "enum": ["breakfast", "lunch", "dinner", "snack"] },
+      "description": "All meal times this recipe suits"
+    },
+    "complexity": { "type": "string", "enum": ["easy", "medium", "advanced"] },
+    "servingsBase": { "type": "integer", "minimum": 1, "description": "Servings the quantities below are written for" },
+    "prepTimeMinutes": { "type": "integer", "minimum": 0 },
+    "cookTimeMinutes": { "type": "integer", "minimum": 0 },
+    "dietTags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["vegetarian", "vegan", "halal", "gluten-free", "dairy-free", "high-protein", "low-calorie", "high-fiber"]
+      }
+    },
+    "allergens": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["dairy", "nuts", "peanuts", "gluten", "egg", "soy", "shellfish", "fish", "sesame", "mustard"]
+      }
+    },
+    "ingredients": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["item", "quantity", "unit"],
+        "additionalProperties": false,
+        "properties": {
+          "item": { "type": "string", "description": "Lowercase ingredient name used for matching, e.g. 'moong dal'" },
+          "quantity": { "type": "number", "minimum": 0 },
+          "unit": { "type": "string", "description": "cup, tbsp, tsp, g, ml, piece, pinch, to-taste" },
+          "note": { "type": "string", "description": "Optional prep note, e.g. 'soaked 4 hours'" },
+          "optional": { "type": "boolean", "default": false }
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 2,
+      "items": { "type": "string", "minLength": 10 },
+      "description": "Ordered step-by-step instructions"
+    },
+    "nutritionPerServing": {
+      "type": "object",
+      "required": ["calories", "proteinG", "carbsG", "fatG", "fiberG"],
+      "additionalProperties": false,
+      "properties": {
+        "calories": { "type": "number", "minimum": 0 },
+        "proteinG": { "type": "number", "minimum": 0 },
+        "carbsG": { "type": "number", "minimum": 0 },
+        "fatG": { "type": "number", "minimum": 0 },
+        "fiberG": { "type": "number", "minimum": 0 },
+        "micronutrients": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "ironMg": { "type": "number", "minimum": 0 },
+            "calciumMg": { "type": "number", "minimum": 0 },
+            "potassiumMg": { "type": "number", "minimum": 0 },
+            "vitaminCMg": { "type": "number", "minimum": 0 },
+            "vitaminAMcg": { "type": "number", "minimum": 0 },
+            "folateMcg": { "type": "number", "minimum": 0 }
+          }
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "required": ["alt", "keywords"],
+      "additionalProperties": false,
+      "properties": {
+        "alt": { "type": "string", "description": "Alt text describing the prepared dish" },
+        "keywords": { "type": "string", "description": "Search keywords for sourcing a stock photo" },
+        "url": { "type": ["string", "null"], "description": "Direct image URL (openly licensed), or null for illustrated placeholder" },
+        "credit": { "type": ["string", "null"], "description": "Attribution, e.g. 'Photo: Jane Doe, CC BY-SA 4.0, via Wikimedia Commons'" },
+        "source": { "type": ["string", "null"], "description": "Page URL where the image was found" }
+      }
+    }
+  }
+}

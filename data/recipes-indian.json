@@ -1,0 +1,928 @@
+[
+  {
+    "id": "moong-dal-cheela",
+    "name": "Moong Dal Cheela",
+    "cuisine": "indian",
+    "mealTimes": ["breakfast", "snack"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 20,
+    "dietTags": ["vegetarian", "vegan", "gluten-free", "high-protein", "dairy-free"],
+    "allergens": [],
+    "ingredients": [
+      { "item": "moong dal", "quantity": 1, "unit": "cup", "note": "soaked 4 hours, drained" },
+      { "item": "ginger", "quantity": 1, "unit": "tsp", "note": "roughly chopped" },
+      { "item": "green chilli", "quantity": 1, "unit": "piece" },
+      { "item": "cumin seeds", "quantity": 0.5, "unit": "tsp" },
+      { "item": "onion", "quantity": 0.5, "unit": "cup", "note": "finely chopped" },
+      { "item": "coriander leaves", "quantity": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "salt", "quantity": 0.75, "unit": "tsp" },
+      { "item": "oil", "quantity": 2, "unit": "tsp", "note": "for greasing the pan" }
+    ],
+    "steps": [
+      "Blend the soaked moong dal with ginger, green chilli, cumin seeds and about half a cup of water into a smooth, pourable batter.",
+      "Stir in the chopped onion, coriander leaves and salt; the batter should be slightly thicker than dosa batter.",
+      "Heat a nonstick tawa on medium flame and grease lightly with oil.",
+      "Pour a ladle of batter in the centre and spread outward in a spiral to form a thin round cheela.",
+      "Drizzle a few drops of oil around the edges and cook 2 to 3 minutes until the base turns golden.",
+      "Flip and cook the other side for 1 to 2 minutes, then repeat with the remaining batter.",
+      "Serve hot with mint chutney or plain curd."
+    ],
+    "nutritionPerServing": {
+      "calories": 280,
+      "proteinG": 16,
+      "carbsG": 40,
+      "fatG": 6,
+      "fiberG": 8,
+      "micronutrients": { "ironMg": 3.2, "potassiumMg": 520, "folateMcg": 210 }
+    },
+    "image": {
+      "alt": "Golden moong dal cheelas folded on a plate with green mint chutney on the side",
+      "keywords": "moong dal cheela lentil pancake indian breakfast chutney",
+      "url": null
+    }
+  },
+  {
+    "id": "feta-cheese-salad-bowl",
+    "name": "Feta Cheese Salad Bowl",
+    "cuisine": "indian",
+    "mealTimes": ["lunch", "dinner", "snack"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 0,
+    "dietTags": ["vegetarian", "gluten-free", "low-calorie", "high-fiber"],
+    "allergens": ["dairy"],
+    "ingredients": [
+      { "item": "cucumber", "quantity": 1, "unit": "cup", "note": "diced" },
+      { "item": "tomato", "quantity": 1, "unit": "cup", "note": "deseeded and diced" },
+      { "item": "boiled chickpeas", "quantity": 1, "unit": "cup" },
+      { "item": "feta cheese", "quantity": 80, "unit": "g", "note": "crumbled" },
+      { "item": "red onion", "quantity": 0.25, "unit": "cup", "note": "thinly sliced" },
+      { "item": "olive oil", "quantity": 1, "unit": "tbsp" },
+      { "item": "lemon juice", "quantity": 1, "unit": "tbsp" },
+      { "item": "roasted cumin powder", "quantity": 0.5, "unit": "tsp" },
+      { "item": "black pepper", "quantity": 0.25, "unit": "tsp" },
+      { "item": "salt", "quantity": 0.25, "unit": "tsp", "note": "feta is already salty" },
+      { "item": "coriander leaves", "quantity": 2, "unit": "tbsp", "note": "chopped", "optional": true }
+    ],
+    "steps": [
+      "Add the diced cucumber, tomato, boiled chickpeas and sliced onion to a large mixing bowl.",
+      "Whisk the olive oil, lemon juice, roasted cumin powder, pepper and salt into a quick dressing.",
+      "Pour the dressing over the vegetables and toss gently until evenly coated.",
+      "Crumble the feta cheese over the top and fold in lightly so the cubes stay intact.",
+      "Finish with chopped coriander and serve immediately, chilled if possible."
+    ],
+    "nutritionPerServing": {
+      "calories": 310,
+      "proteinG": 13,
+      "carbsG": 28,
+      "fatG": 16,
+      "fiberG": 8,
+      "micronutrients": { "calciumMg": 260, "vitaminCMg": 24, "potassiumMg": 480, "folateMcg": 140 }
+    },
+    "image": {
+      "alt": "Colourful salad bowl with cucumber, tomato, chickpeas and crumbled feta cheese",
+      "keywords": "feta salad bowl chickpea cucumber tomato healthy lunch",
+      "url": null
+    }
+  },
+  {
+    "id": "feta-cheese-toast",
+    "name": "Feta Cheese Toast",
+    "cuisine": "indian",
+    "mealTimes": ["breakfast", "snack"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 6,
+    "dietTags": ["vegetarian", "high-protein"],
+    "allergens": ["dairy", "gluten"],
+    "ingredients": [
+      { "item": "whole wheat bread", "quantity": 4, "unit": "piece", "note": "slices" },
+      { "item": "feta cheese", "quantity": 100, "unit": "g", "note": "crumbled" },
+      { "item": "hung curd", "quantity": 2, "unit": "tbsp" },
+      { "item": "tomato", "quantity": 0.5, "unit": "cup", "note": "finely chopped" },
+      { "item": "green chilli", "quantity": 1, "unit": "piece", "note": "finely chopped", "optional": true },
+      { "item": "coriander leaves", "quantity": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "chilli flakes", "quantity": 0.5, "unit": "tsp" },
+      { "item": "black pepper", "quantity": 0.25, "unit": "tsp" },
+      { "item": "butter", "quantity": 2, "unit": "tsp", "note": "for toasting" }
+    ],
+    "steps": [
+      "Mash the crumbled feta with hung curd into a rough, spreadable mixture.",
+      "Fold in the chopped tomato, green chilli, coriander, chilli flakes and black pepper.",
+      "Toast the bread slices on a buttered tawa until golden and crisp on both sides.",
+      "Spread the feta mixture generously over the hot toasts.",
+      "Return the toasts to the pan for a minute so the topping warms through slightly.",
+      "Cut diagonally and serve immediately while crisp."
+    ],
+    "nutritionPerServing": {
+      "calories": 330,
+      "proteinG": 14,
+      "carbsG": 34,
+      "fatG": 15,
+      "fiberG": 5,
+      "micronutrients": { "calciumMg": 320, "ironMg": 2.1, "vitaminAMcg": 110 }
+    },
+    "image": {
+      "alt": "Crisp whole wheat toasts topped with herbed feta, chopped tomato and chilli flakes",
+      "keywords": "feta toast whole wheat bread breakfast open sandwich",
+      "url": null
+    }
+  },
+  {
+    "id": "sattu-drink",
+    "name": "Sattu Drink (Sattu Sharbat)",
+    "cuisine": "indian",
+    "mealTimes": ["breakfast", "snack"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 0,
+    "dietTags": ["vegetarian", "vegan", "dairy-free", "high-protein", "high-fiber", "low-calorie"],
+    "allergens": [],
+    "ingredients": [
+      { "item": "sattu", "quantity": 6, "unit": "tbsp", "note": "roasted chana flour" },
+      { "item": "cold water", "quantity": 500, "unit": "ml" },
+      { "item": "lemon juice", "quantity": 2, "unit": "tbsp" },
+      { "item": "black salt", "quantity": 0.5, "unit": "tsp" },
+      { "item": "roasted cumin powder", "quantity": 0.5, "unit": "tsp" },
+      { "item": "green chilli", "quantity": 0.5, "unit": "piece", "note": "minced", "optional": true },
+      { "item": "mint leaves", "quantity": 8, "unit": "piece", "optional": true }
+    ],
+    "steps": [
+      "Whisk the sattu with half a cup of water into a smooth lump-free paste.",
+      "Add the remaining cold water and stir well until fully combined.",
+      "Season with lemon juice, black salt and roasted cumin powder.",
+      "Stir in minced green chilli and torn mint leaves if using.",
+      "Pour into tall glasses over ice and serve immediately, stirring once before drinking."
+    ],
+    "nutritionPerServing": {
+      "calories": 130,
+      "proteinG": 7,
+      "carbsG": 20,
+      "fatG": 2,
+      "fiberG": 5,
+      "micronutrients": { "ironMg": 2.5, "potassiumMg": 310, "vitaminCMg": 10 }
+    },
+    "image": {
+      "alt": "Glass of savoury sattu drink garnished with mint and a lemon wedge",
+      "keywords": "sattu sharbat drink bihari protein summer cooler",
+      "url": null
+    }
+  },
+  {
+    "id": "seasoned-veg-salad",
+    "name": "Seasoned Veg Salad",
+    "cuisine": "indian",
+    "mealTimes": ["lunch", "dinner", "snack"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 5,
+    "dietTags": ["vegetarian", "vegan", "gluten-free", "dairy-free", "low-calorie", "high-fiber"],
+    "allergens": ["mustard"],
+    "ingredients": [
+      { "item": "carrot", "quantity": 1, "unit": "cup", "note": "grated or julienned" },
+      { "item": "cucumber", "quantity": 1, "unit": "cup", "note": "diced" },
+      { "item": "cabbage", "quantity": 1, "unit": "cup", "note": "finely shredded" },
+      { "item": "bell pepper", "quantity": 0.5, "unit": "cup", "note": "thinly sliced" },
+      { "item": "oil", "quantity": 2, "unit": "tsp" },
+      { "item": "mustard seeds", "quantity": 0.5, "unit": "tsp" },
+      { "item": "curry leaves", "quantity": 6, "unit": "piece" },
+      { "item": "green chilli", "quantity": 1, "unit": "piece", "note": "slit" },
+      { "item": "lemon juice", "quantity": 1, "unit": "tbsp" },
+      { "item": "salt", "quantity": 0.5, "unit": "tsp" },
+      { "item": "peanuts", "quantity": 2, "unit": "tbsp", "note": "roasted", "optional": true }
+    ],
+    "steps": [
+      "Combine the carrot, cucumber, cabbage and bell pepper in a large salad bowl.",
+      "Heat the oil in a small pan and crackle the mustard seeds.",
+      "Add curry leaves and slit green chilli, fry for 20 seconds, then take off the heat.",
+      "Pour the hot tempering over the vegetables and toss well.",
+      "Season with lemon juice and salt, then toss again to coat evenly.",
+      "Top with roasted peanuts if using and serve fresh."
+    ],
+    "nutritionPerServing": {
+      "calories": 120,
+      "proteinG": 3,
+      "carbsG": 13,
+      "fatG": 7,
+      "fiberG": 5,
+      "micronutrients": { "vitaminCMg": 55, "vitaminAMcg": 420, "potassiumMg": 380 }
+    },
+    "image": {
+      "alt": "Fresh vegetable salad with carrot, cabbage and cucumber topped with a curry leaf tempering",
+      "keywords": "indian kachumber salad tempered vegetables curry leaves healthy",
+      "url": null
+    }
+  },
+  {
+    "id": "overnight-soaked-oats",
+    "name": "Overnight Soaked Oats",
+    "cuisine": "indian",
+    "mealTimes": ["breakfast"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 0,
+    "dietTags": ["vegetarian", "high-fiber", "high-protein"],
+    "allergens": ["dairy", "nuts", "gluten"],
+    "ingredients": [
+      { "item": "rolled oats", "quantity": 1, "unit": "cup" },
+      { "item": "milk", "quantity": 1.5, "unit": "cup" },
+      { "item": "curd", "quantity": 0.5, "unit": "cup", "note": "plain yogurt" },
+      { "item": "chia seeds", "quantity": 1, "unit": "tbsp" },
+      { "item": "honey", "quantity": 1, "unit": "tbsp" },
+      { "item": "banana", "quantity": 1, "unit": "piece", "note": "sliced" },
+      { "item": "almonds", "quantity": 8, "unit": "piece", "note": "chopped" },
+      { "item": "cinnamon powder", "quantity": 0.25, "unit": "tsp", "optional": true }
+    ],
+    "steps": [
+      "Divide the oats and chia seeds between two jars or bowls.",
+      "Pour in the milk, add the curd and honey, and stir until everything is well mixed.",
+      "Cover the jars and refrigerate overnight, or for at least 6 hours.",
+      "In the morning, stir the oats and loosen with a splash of milk if too thick.",
+      "Top with sliced banana, chopped almonds and a dusting of cinnamon before serving cold."
+    ],
+    "nutritionPerServing": {
+      "calories": 380,
+      "proteinG": 14,
+      "carbsG": 58,
+      "fatG": 11,
+      "fiberG": 8,
+      "micronutrients": { "calciumMg": 320, "potassiumMg": 620, "ironMg": 2.4 }
+    },
+    "image": {
+      "alt": "Jar of creamy overnight oats topped with banana slices, almonds and chia seeds",
+      "keywords": "overnight oats jar banana almonds chia healthy breakfast",
+      "url": null
+    }
+  },
+  {
+    "id": "ragi-chilla",
+    "name": "Ragi Chilla",
+    "cuisine": "indian",
+    "mealTimes": ["breakfast", "snack"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "dietTags": ["vegetarian", "vegan", "gluten-free", "dairy-free", "high-fiber", "low-calorie"],
+    "allergens": [],
+    "ingredients": [
+      { "item": "ragi flour", "quantity": 1, "unit": "cup", "note": "finger millet flour" },
+      { "item": "onion", "quantity": 0.5, "unit": "cup", "note": "finely chopped" },
+      { "item": "tomato", "quantity": 0.5, "unit": "cup", "note": "finely chopped" },
+      { "item": "green chilli", "quantity": 1, "unit": "piece", "note": "finely chopped" },
+      { "item": "ginger", "quantity": 1, "unit": "tsp", "note": "grated" },
+      { "item": "cumin seeds", "quantity": 0.5, "unit": "tsp" },
+      { "item": "coriander leaves", "quantity": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "salt", "quantity": 0.75, "unit": "tsp" },
+      { "item": "water", "quantity": 1.25, "unit": "cup" },
+      { "item": "oil", "quantity": 2, "unit": "tsp" }
+    ],
+    "steps": [
+      "Whisk the ragi flour with water into a smooth, lump-free batter of pouring consistency.",
+      "Mix in the onion, tomato, green chilli, ginger, cumin seeds, coriander and salt.",
+      "Rest the batter for 10 minutes, then stir once more.",
+      "Heat a nonstick tawa on medium and lightly grease with oil.",
+      "Pour a ladle of batter and spread into a thin circle.",
+      "Cook 2 to 3 minutes until the edges lift, flip and cook another 2 minutes.",
+      "Repeat with the remaining batter and serve hot with chutney."
+    ],
+    "nutritionPerServing": {
+      "calories": 260,
+      "proteinG": 6,
+      "carbsG": 48,
+      "fatG": 5,
+      "fiberG": 7,
+      "micronutrients": { "calciumMg": 220, "ironMg": 2.8, "potassiumMg": 280 }
+    },
+    "image": {
+      "alt": "Dark brown ragi chilla pancakes with onion and coriander, served with green chutney",
+      "keywords": "ragi chilla finger millet pancake healthy indian breakfast",
+      "url": null
+    }
+  },
+  {
+    "id": "ragi-bajra-roti",
+    "name": "Ragi & Bajra Roti",
+    "cuisine": "indian",
+    "mealTimes": ["lunch", "dinner"],
+    "complexity": "medium",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 20,
+    "dietTags": ["vegetarian", "vegan", "gluten-free", "dairy-free", "high-fiber"],
+    "allergens": [],
+    "ingredients": [
+      { "item": "ragi flour", "quantity": 0.75, "unit": "cup" },
+      { "item": "bajra flour", "quantity": 0.75, "unit": "cup", "note": "pearl millet flour" },
+      { "item": "hot water", "quantity": 0.75, "unit": "cup", "note": "adjust as needed" },
+      { "item": "salt", "quantity": 0.5, "unit": "tsp" },
+      { "item": "carom seeds", "quantity": 0.25, "unit": "tsp", "optional": true },
+      { "item": "ghee", "quantity": 2, "unit": "tsp", "note": "skip for vegan", "optional": true }
+    ],
+    "steps": [
+      "Mix the ragi and bajra flours with salt and carom seeds in a wide bowl.",
+      "Add hot water gradually and knead into a soft, pliable dough; millet doughs need warm water to bind.",
+      "Rest the dough covered for 10 minutes, then divide into 6 equal balls.",
+      "Pat or roll each ball between sheets of parchment into a 15 cm disc, dusting with dry flour.",
+      "Cook on a hot tawa for about a minute until spots appear, then flip.",
+      "Press gently with a cloth so the roti puffs, cooking another minute.",
+      "Smear with ghee if using and serve hot with sabzi or dal."
+    ],
+    "nutritionPerServing": {
+      "calories": 300,
+      "proteinG": 8,
+      "carbsG": 58,
+      "fatG": 4,
+      "fiberG": 9,
+      "micronutrients": { "calciumMg": 190, "ironMg": 4.2, "potassiumMg": 320, "folateMcg": 60 }
+    },
+    "image": {
+      "alt": "Stack of rustic dark millet rotis made from ragi and bajra flour on a cloth-lined plate",
+      "keywords": "ragi bajra roti millet flatbread gluten free indian",
+      "url": null
+    }
+  },
+  {
+    "id": "dal-tadka",
+    "name": "Dal Tadka",
+    "cuisine": "indian",
+    "mealTimes": ["lunch", "dinner"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 30,
+    "dietTags": ["vegetarian", "gluten-free", "high-protein", "high-fiber"],
+    "allergens": ["dairy"],
+    "ingredients": [
+      { "item": "toor dal", "quantity": 0.75, "unit": "cup", "note": "rinsed" },
+      { "item": "water", "quantity": 2.5, "unit": "cup" },
+      { "item": "turmeric powder", "quantity": 0.5, "unit": "tsp" },
+      { "item": "salt", "quantity": 1, "unit": "tsp" },
+      { "item": "ghee", "quantity": 1.5, "unit": "tbsp" },
+      { "item": "cumin seeds", "quantity": 1, "unit": "tsp" },
+      { "item": "garlic", "quantity": 4, "unit": "piece", "note": "cloves, sliced" },
+      { "item": "dried red chilli", "quantity": 2, "unit": "piece" },
+      { "item": "onion", "quantity": 0.5, "unit": "cup", "note": "chopped" },
+      { "item": "tomato", "quantity": 0.5, "unit": "cup", "note": "chopped" },
+      { "item": "red chilli powder", "quantity": 0.5, "unit": "tsp" },
+      { "item": "coriander leaves", "quantity": 2, "unit": "tbsp", "note": "chopped" }
+    ],
+    "steps": [
+      "Pressure cook the toor dal with water, turmeric and salt for 4 whistles until soft and mashable.",
+      "Whisk the cooked dal lightly and simmer, adjusting consistency with hot water.",
+      "Heat ghee in a small pan and crackle the cumin seeds.",
+      "Add garlic and dried red chillies; fry until the garlic turns golden.",
+      "Add onion and saute until translucent, then add tomato and chilli powder and cook till soft.",
+      "Pour the sizzling tadka over the simmering dal and cover for 2 minutes.",
+      "Garnish with coriander and serve hot with rice or roti."
+    ],
+    "nutritionPerServing": {
+      "calories": 320,
+      "proteinG": 15,
+      "carbsG": 44,
+      "fatG": 10,
+      "fiberG": 10,
+      "micronutrients": { "ironMg": 3.6, "potassiumMg": 640, "folateMcg": 240 }
+    },
+    "image": {
+      "alt": "Bowl of yellow dal tadka topped with a sizzling ghee, garlic and red chilli tempering",
+      "keywords": "dal tadka yellow lentils tempering indian curry bowl",
+      "url": null
+    }
+  },
+  {
+    "id": "palak-paneer",
+    "name": "Palak Paneer",
+    "cuisine": "indian",
+    "mealTimes": ["lunch", "dinner"],
+    "complexity": "medium",
+    "servingsBase": 2,
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 25,
+    "dietTags": ["vegetarian", "gluten-free", "high-protein"],
+    "allergens": ["dairy"],
+    "ingredients": [
+      { "item": "spinach", "quantity": 300, "unit": "g", "note": "washed, stems trimmed" },
+      { "item": "paneer", "quantity": 200, "unit": "g", "note": "cubed" },
+      { "item": "onion", "quantity": 1, "unit": "cup", "note": "chopped" },
+      { "item": "tomato", "quantity": 0.5, "unit": "cup", "note": "chopped" },
+      { "item": "garlic", "quantity": 5, "unit": "piece", "note": "cloves" },
+      { "item": "ginger", "quantity": 1, "unit": "tsp", "note": "chopped" },
+      { "item": "green chilli", "quantity": 1, "unit": "piece" },
+      { "item": "cumin seeds", "quantity": 1, "unit": "tsp" },
+      { "item": "garam masala", "quantity": 0.5, "unit": "tsp" },
+      { "item": "oil", "quantity": 1, "unit": "tbsp" },
+      { "item": "fresh cream", "quantity": 2, "unit": "tbsp", "optional": true },
+      { "item": "salt", "quantity": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Blanch the spinach in boiling water for 2 minutes, then plunge into ice water to keep it green.",
+      "Blend the blanched spinach with green chilli into a smooth puree.",
+      "Heat oil in a kadhai and crackle the cumin seeds.",
+      "Saute garlic, ginger and onion until golden, then add tomato and cook until soft.",
+      "Pour in the spinach puree, add salt and simmer for 5 minutes on low heat.",
+      "Add the paneer cubes and garam masala, and simmer gently for 3 to 4 minutes.",
+      "Finish with cream if using and serve hot with roti or rice."
+    ],
+    "nutritionPerServing": {
+      "calories": 380,
+      "proteinG": 19,
+      "carbsG": 16,
+      "fatG": 27,
+      "fiberG": 5,
+      "micronutrients": { "calciumMg": 520, "ironMg": 4.5, "vitaminAMcg": 480, "folateMcg": 190 }
+    },
+    "image": {
+      "alt": "Creamy green palak paneer curry with soft paneer cubes and a swirl of cream",
+      "keywords": "palak paneer spinach curry indian cottage cheese",
+      "url": null
+    }
+  },
+  {
+    "id": "chana-masala",
+    "name": "Chana Masala",
+    "cuisine": "indian",
+    "mealTimes": ["lunch", "dinner"],
+    "complexity": "medium",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 35,
+    "dietTags": ["vegetarian", "vegan", "gluten-free", "dairy-free", "high-protein", "high-fiber"],
+    "allergens": [],
+    "ingredients": [
+      { "item": "chickpeas", "quantity": 1, "unit": "cup", "note": "dried, soaked overnight" },
+      { "item": "onion", "quantity": 1, "unit": "cup", "note": "finely chopped" },
+      { "item": "tomato", "quantity": 1, "unit": "cup", "note": "pureed" },
+      { "item": "ginger garlic paste", "quantity": 1, "unit": "tbsp" },
+      { "item": "oil", "quantity": 1.5, "unit": "tbsp" },
+      { "item": "cumin seeds", "quantity": 1, "unit": "tsp" },
+      { "item": "coriander powder", "quantity": 2, "unit": "tsp" },
+      { "item": "red chilli powder", "quantity": 0.75, "unit": "tsp" },
+      { "item": "turmeric powder", "quantity": 0.5, "unit": "tsp" },
+      { "item": "chana masala powder", "quantity": 2, "unit": "tsp" },
+      { "item": "salt", "quantity": 1, "unit": "tsp" },
+      { "item": "coriander leaves", "quantity": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "lemon juice", "quantity": 1, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Pressure cook the soaked chickpeas with salt and 2.5 cups water for 6 to 7 whistles until tender; reserve the cooking liquid.",
+      "Heat oil in a pan and crackle the cumin seeds.",
+      "Saute the onion until deep golden, then add ginger garlic paste and fry for a minute.",
+      "Add the tomato puree with coriander, chilli and turmeric powders; cook until the oil separates.",
+      "Add the boiled chickpeas with a cup of their liquid and the chana masala powder.",
+      "Simmer for 12 to 15 minutes, mashing a few chickpeas to thicken the gravy.",
+      "Finish with lemon juice and coriander leaves; serve with rice or roti."
+    ],
+    "nutritionPerServing": {
+      "calories": 390,
+      "proteinG": 17,
+      "carbsG": 55,
+      "fatG": 12,
+      "fiberG": 14,
+      "micronutrients": { "ironMg": 5.2, "potassiumMg": 720, "folateMcg": 280, "vitaminCMg": 18 }
+    },
+    "image": {
+      "alt": "Rustic bowl of chana masala in a spiced tomato gravy garnished with coriander and lemon",
+      "keywords": "chana masala chickpea curry punjabi chole",
+      "url": null
+    }
+  },
+  {
+    "id": "vegetable-poha",
+    "name": "Vegetable Poha",
+    "cuisine": "indian",
+    "mealTimes": ["breakfast", "snack"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "dietTags": ["vegetarian", "vegan", "gluten-free", "dairy-free", "low-calorie"],
+    "allergens": ["peanuts", "mustard"],
+    "ingredients": [
+      { "item": "poha", "quantity": 1.5, "unit": "cup", "note": "thick flattened rice" },
+      { "item": "oil", "quantity": 1, "unit": "tbsp" },
+      { "item": "mustard seeds", "quantity": 0.5, "unit": "tsp" },
+      { "item": "curry leaves", "quantity": 8, "unit": "piece" },
+      { "item": "peanuts", "quantity": 2, "unit": "tbsp", "note": "raw" },
+      { "item": "onion", "quantity": 0.5, "unit": "cup", "note": "chopped" },
+      { "item": "green peas", "quantity": 0.25, "unit": "cup" },
+      { "item": "carrot", "quantity": 0.25, "unit": "cup", "note": "finely diced" },
+      { "item": "green chilli", "quantity": 1, "unit": "piece", "note": "chopped" },
+      { "item": "turmeric powder", "quantity": 0.5, "unit": "tsp" },
+      { "item": "salt", "quantity": 0.75, "unit": "tsp" },
+      { "item": "sugar", "quantity": 0.5, "unit": "tsp", "optional": true },
+      { "item": "lemon juice", "quantity": 1, "unit": "tbsp" },
+      { "item": "coriander leaves", "quantity": 2, "unit": "tbsp", "note": "chopped" }
+    ],
+    "steps": [
+      "Rinse the poha in a colander under running water until soft, then drain and set aside.",
+      "Heat oil in a kadhai, crackle the mustard seeds and fry the peanuts until crunchy.",
+      "Add curry leaves, green chilli and onion; saute until the onion softens.",
+      "Add carrot and peas with a splash of water and cook covered for 3 minutes.",
+      "Stir in turmeric, salt and sugar, then add the drained poha and mix gently.",
+      "Cover and steam on low for 2 minutes so the flavours blend.",
+      "Finish with lemon juice and coriander and serve warm."
+    ],
+    "nutritionPerServing": {
+      "calories": 300,
+      "proteinG": 7,
+      "carbsG": 48,
+      "fatG": 9,
+      "fiberG": 4,
+      "micronutrients": { "ironMg": 3.8, "vitaminCMg": 16, "potassiumMg": 290 }
+    },
+    "image": {
+      "alt": "Fluffy yellow poha with green peas, peanuts and curry leaves in a bowl",
+      "keywords": "poha flattened rice indian breakfast peanuts curry leaves",
+      "url": null
+    }
+  },
+  {
+    "id": "idli-sambar",
+    "name": "Idli with Sambar",
+    "cuisine": "indian",
+    "mealTimes": ["breakfast", "lunch", "dinner"],
+    "complexity": "advanced",
+    "servingsBase": 2,
+    "prepTimeMinutes": 40,
+    "cookTimeMinutes": 45,
+    "dietTags": ["vegetarian", "vegan", "gluten-free", "dairy-free", "high-fiber"],
+    "allergens": ["mustard"],
+    "ingredients": [
+      { "item": "idli rice", "quantity": 1, "unit": "cup", "note": "soaked 6 hours" },
+      { "item": "urad dal", "quantity": 0.5, "unit": "cup", "note": "soaked 6 hours" },
+      { "item": "fenugreek seeds", "quantity": 0.5, "unit": "tsp", "note": "soaked with the dal" },
+      { "item": "salt", "quantity": 1.5, "unit": "tsp" },
+      { "item": "toor dal", "quantity": 0.5, "unit": "cup", "note": "for sambar" },
+      { "item": "tamarind", "quantity": 1, "unit": "tbsp", "note": "soaked in warm water" },
+      { "item": "sambar powder", "quantity": 1.5, "unit": "tbsp" },
+      { "item": "mixed vegetables", "quantity": 1.5, "unit": "cup", "note": "drumstick, pumpkin, carrot, shallots" },
+      { "item": "turmeric powder", "quantity": 0.5, "unit": "tsp" },
+      { "item": "oil", "quantity": 1, "unit": "tbsp" },
+      { "item": "mustard seeds", "quantity": 0.5, "unit": "tsp" },
+      { "item": "curry leaves", "quantity": 8, "unit": "piece" },
+      { "item": "dried red chilli", "quantity": 2, "unit": "piece" }
+    ],
+    "steps": [
+      "Grind the soaked urad dal and fenugreek to a fluffy batter, then grind the rice coarsely and combine both with salt.",
+      "Ferment the batter in a warm place for 8 to 12 hours until doubled and airy.",
+      "Grease idli moulds, fill three-quarters with batter and steam for 12 minutes; rest 2 minutes before unmoulding.",
+      "For the sambar, pressure cook toor dal with turmeric until completely soft, then mash.",
+      "Simmer the mixed vegetables in tamarind water with sambar powder and salt until tender.",
+      "Add the mashed dal and simmer the sambar for 10 minutes to thicken.",
+      "Temper mustard seeds, dried red chillies and curry leaves in hot oil and pour over the sambar.",
+      "Serve the hot idlis submerged in sambar with coconut chutney on the side."
+    ],
+    "nutritionPerServing": {
+      "calories": 420,
+      "proteinG": 16,
+      "carbsG": 78,
+      "fatG": 6,
+      "fiberG": 11,
+      "micronutrients": { "ironMg": 4.1, "potassiumMg": 680, "folateMcg": 220, "vitaminCMg": 20 }
+    },
+    "image": {
+      "alt": "Soft white steamed idlis served in a bowl of hot vegetable sambar with curry leaves",
+      "keywords": "idli sambar south indian breakfast steamed rice cakes lentil stew",
+      "url": null
+    }
+  },
+  {
+    "id": "besan-chilla",
+    "name": "Besan Chilla",
+    "cuisine": "indian",
+    "mealTimes": ["breakfast", "snack"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "dietTags": ["vegetarian", "vegan", "gluten-free", "dairy-free", "high-protein", "low-calorie"],
+    "allergens": [],
+    "ingredients": [
+      { "item": "besan", "quantity": 1, "unit": "cup", "note": "gram flour" },
+      { "item": "water", "quantity": 1, "unit": "cup", "note": "adjust for pouring consistency" },
+      { "item": "onion", "quantity": 0.5, "unit": "cup", "note": "finely chopped" },
+      { "item": "tomato", "quantity": 0.5, "unit": "cup", "note": "finely chopped" },
+      { "item": "green chilli", "quantity": 1, "unit": "piece", "note": "finely chopped" },
+      { "item": "carom seeds", "quantity": 0.25, "unit": "tsp" },
+      { "item": "turmeric powder", "quantity": 0.25, "unit": "tsp" },
+      { "item": "red chilli powder", "quantity": 0.25, "unit": "tsp" },
+      { "item": "salt", "quantity": 0.75, "unit": "tsp" },
+      { "item": "coriander leaves", "quantity": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "oil", "quantity": 2, "unit": "tsp" }
+    ],
+    "steps": [
+      "Whisk the besan with water into a smooth, lump-free batter.",
+      "Stir in the onion, tomato, green chilli, carom seeds, spices, salt and coriander.",
+      "Heat a nonstick tawa on medium and grease lightly with oil.",
+      "Pour a ladle of batter and spread into a thin round chilla.",
+      "Cook 2 to 3 minutes until golden underneath, drizzle a little oil, flip and cook 2 more minutes.",
+      "Repeat with remaining batter and serve hot with green chutney or ketchup."
+    ],
+    "nutritionPerServing": {
+      "calories": 260,
+      "proteinG": 12,
+      "carbsG": 34,
+      "fatG": 8,
+      "fiberG": 6,
+      "micronutrients": { "ironMg": 3, "folateMcg": 180, "potassiumMg": 420 }
+    },
+    "image": {
+      "alt": "Thin golden besan chilla with vegetables served folded with green chutney",
+      "keywords": "besan chilla gram flour pancake savoury indian breakfast",
+      "url": null
+    }
+  },
+  {
+    "id": "curd-rice",
+    "name": "Curd Rice",
+    "cuisine": "indian",
+    "mealTimes": ["lunch", "dinner"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "dietTags": ["vegetarian", "gluten-free", "low-calorie"],
+    "allergens": ["dairy", "mustard"],
+    "ingredients": [
+      { "item": "rice", "quantity": 0.75, "unit": "cup", "note": "short grain, cooked soft" },
+      { "item": "curd", "quantity": 1.5, "unit": "cup", "note": "fresh, whisked" },
+      { "item": "milk", "quantity": 0.25, "unit": "cup", "note": "keeps it from turning sour" },
+      { "item": "salt", "quantity": 0.75, "unit": "tsp" },
+      { "item": "oil", "quantity": 2, "unit": "tsp" },
+      { "item": "mustard seeds", "quantity": 0.5, "unit": "tsp" },
+      { "item": "urad dal", "quantity": 1, "unit": "tsp" },
+      { "item": "curry leaves", "quantity": 8, "unit": "piece" },
+      { "item": "ginger", "quantity": 1, "unit": "tsp", "note": "finely chopped" },
+      { "item": "green chilli", "quantity": 1, "unit": "piece", "note": "chopped" },
+      { "item": "pomegranate seeds", "quantity": 2, "unit": "tbsp", "optional": true }
+    ],
+    "steps": [
+      "Cook the rice until very soft, then mash lightly and let it cool to room temperature.",
+      "Mix in the whisked curd, milk and salt until creamy.",
+      "Heat oil in a small pan and crackle the mustard seeds.",
+      "Add urad dal, curry leaves, ginger and green chilli; fry until the dal turns golden.",
+      "Pour the tempering over the curd rice and mix through.",
+      "Top with pomegranate seeds and serve at room temperature or chilled with pickle."
+    ],
+    "nutritionPerServing": {
+      "calories": 330,
+      "proteinG": 10,
+      "carbsG": 52,
+      "fatG": 9,
+      "fiberG": 2,
+      "micronutrients": { "calciumMg": 280, "potassiumMg": 380 }
+    },
+    "image": {
+      "alt": "Creamy south indian curd rice topped with a mustard seed and curry leaf tempering and pomegranate",
+      "keywords": "curd rice thayir sadam yogurt rice south indian comfort food",
+      "url": null
+    }
+  },
+  {
+    "id": "moong-dal-khichdi",
+    "name": "Moong Dal Khichdi",
+    "cuisine": "indian",
+    "mealTimes": ["lunch", "dinner"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 25,
+    "dietTags": ["vegetarian", "gluten-free", "high-protein", "high-fiber"],
+    "allergens": ["dairy"],
+    "ingredients": [
+      { "item": "rice", "quantity": 0.5, "unit": "cup", "note": "rinsed" },
+      { "item": "moong dal", "quantity": 0.5, "unit": "cup", "note": "yellow split, rinsed" },
+      { "item": "water", "quantity": 3.5, "unit": "cup" },
+      { "item": "ghee", "quantity": 1, "unit": "tbsp" },
+      { "item": "cumin seeds", "quantity": 1, "unit": "tsp" },
+      { "item": "ginger", "quantity": 1, "unit": "tsp", "note": "grated" },
+      { "item": "turmeric powder", "quantity": 0.5, "unit": "tsp" },
+      { "item": "asafoetida", "quantity": 1, "unit": "pinch" },
+      { "item": "mixed vegetables", "quantity": 1, "unit": "cup", "note": "carrot, peas, beans", "optional": true },
+      { "item": "salt", "quantity": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Heat ghee in a pressure cooker and crackle the cumin seeds with asafoetida.",
+      "Add grated ginger and saute for 30 seconds until fragrant.",
+      "Add the rinsed rice, moong dal and mixed vegetables; stir for a minute.",
+      "Add water, turmeric and salt, and pressure cook for 4 whistles.",
+      "Let the pressure release naturally, then stir; the khichdi should be soft and porridge-like.",
+      "Adjust consistency with hot water, top with extra ghee and serve with curd or pickle."
+    ],
+    "nutritionPerServing": {
+      "calories": 360,
+      "proteinG": 14,
+      "carbsG": 58,
+      "fatG": 9,
+      "fiberG": 8,
+      "micronutrients": { "ironMg": 2.9, "potassiumMg": 480, "folateMcg": 190, "vitaminAMcg": 260 }
+    },
+    "image": {
+      "alt": "Comforting bowl of soft yellow moong dal khichdi with vegetables and a spoon of ghee",
+      "keywords": "moong dal khichdi rice lentil one pot indian comfort food",
+      "url": null
+    }
+  },
+  {
+    "id": "sprouts-salad",
+    "name": "Moong Sprouts Salad",
+    "cuisine": "indian",
+    "mealTimes": ["breakfast", "snack", "lunch"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 5,
+    "dietTags": ["vegetarian", "vegan", "gluten-free", "dairy-free", "high-protein", "high-fiber", "low-calorie"],
+    "allergens": [],
+    "ingredients": [
+      { "item": "moong sprouts", "quantity": 2, "unit": "cup", "note": "sprouted 2 days" },
+      { "item": "onion", "quantity": 0.25, "unit": "cup", "note": "finely chopped" },
+      { "item": "tomato", "quantity": 0.5, "unit": "cup", "note": "finely chopped" },
+      { "item": "cucumber", "quantity": 0.5, "unit": "cup", "note": "diced" },
+      { "item": "green chilli", "quantity": 1, "unit": "piece", "note": "finely chopped" },
+      { "item": "chaat masala", "quantity": 0.75, "unit": "tsp" },
+      { "item": "roasted cumin powder", "quantity": 0.5, "unit": "tsp" },
+      { "item": "lemon juice", "quantity": 1.5, "unit": "tbsp" },
+      { "item": "salt", "quantity": 0.5, "unit": "tsp" },
+      { "item": "coriander leaves", "quantity": 2, "unit": "tbsp", "note": "chopped" }
+    ],
+    "steps": [
+      "Steam or blanch the moong sprouts for 3 to 4 minutes so they stay crunchy but lose rawness; cool completely.",
+      "Combine the sprouts with onion, tomato, cucumber and green chilli in a bowl.",
+      "Sprinkle chaat masala, roasted cumin powder and salt over the salad.",
+      "Add lemon juice and toss everything well.",
+      "Garnish with coriander leaves and serve fresh."
+    ],
+    "nutritionPerServing": {
+      "calories": 150,
+      "proteinG": 9,
+      "carbsG": 26,
+      "fatG": 1,
+      "fiberG": 8,
+      "micronutrients": { "ironMg": 2.2, "vitaminCMg": 30, "folateMcg": 160, "potassiumMg": 420 }
+    },
+    "image": {
+      "alt": "Bowl of crunchy moong bean sprouts salad with tomato, cucumber, onion and lemon",
+      "keywords": "moong sprouts salad healthy indian protein chaat",
+      "url": null
+    }
+  },
+  {
+    "id": "paneer-bhurji",
+    "name": "Paneer Bhurji",
+    "cuisine": "indian",
+    "mealTimes": ["breakfast", "lunch", "dinner"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "dietTags": ["vegetarian", "gluten-free", "high-protein", "low-calorie"],
+    "allergens": ["dairy"],
+    "ingredients": [
+      { "item": "paneer", "quantity": 200, "unit": "g", "note": "crumbled" },
+      { "item": "oil", "quantity": 1, "unit": "tbsp" },
+      { "item": "cumin seeds", "quantity": 0.5, "unit": "tsp" },
+      { "item": "onion", "quantity": 0.75, "unit": "cup", "note": "finely chopped" },
+      { "item": "green chilli", "quantity": 1, "unit": "piece", "note": "chopped" },
+      { "item": "ginger", "quantity": 1, "unit": "tsp", "note": "grated" },
+      { "item": "tomato", "quantity": 0.75, "unit": "cup", "note": "finely chopped" },
+      { "item": "turmeric powder", "quantity": 0.25, "unit": "tsp" },
+      { "item": "red chilli powder", "quantity": 0.5, "unit": "tsp" },
+      { "item": "garam masala", "quantity": 0.25, "unit": "tsp" },
+      { "item": "salt", "quantity": 0.75, "unit": "tsp" },
+      { "item": "coriander leaves", "quantity": 2, "unit": "tbsp", "note": "chopped" }
+    ],
+    "steps": [
+      "Heat oil in a pan and crackle the cumin seeds.",
+      "Saute the onion, green chilli and ginger until the onion turns light golden.",
+      "Add the tomato with turmeric, red chilli powder and salt; cook until soft and jammy.",
+      "Fold in the crumbled paneer and cook on medium for 2 to 3 minutes, stirring gently.",
+      "Sprinkle garam masala and toss once more.",
+      "Garnish with coriander and serve hot with roti or toast."
+    ],
+    "nutritionPerServing": {
+      "calories": 320,
+      "proteinG": 18,
+      "carbsG": 11,
+      "fatG": 23,
+      "fiberG": 3,
+      "micronutrients": { "calciumMg": 480, "vitaminCMg": 15, "vitaminAMcg": 150 }
+    },
+    "image": {
+      "alt": "Skillet of scrambled paneer bhurji with onion, tomato and fresh coriander",
+      "keywords": "paneer bhurji scrambled cottage cheese indian high protein",
+      "url": null
+    }
+  },
+  {
+    "id": "masala-oats",
+    "name": "Masala Oats",
+    "cuisine": "indian",
+    "mealTimes": ["breakfast", "snack"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 12,
+    "dietTags": ["vegetarian", "vegan", "dairy-free", "high-fiber", "low-calorie"],
+    "allergens": ["gluten", "mustard"],
+    "ingredients": [
+      { "item": "rolled oats", "quantity": 1, "unit": "cup" },
+      { "item": "oil", "quantity": 2, "unit": "tsp" },
+      { "item": "mustard seeds", "quantity": 0.5, "unit": "tsp" },
+      { "item": "cumin seeds", "quantity": 0.5, "unit": "tsp" },
+      { "item": "curry leaves", "quantity": 6, "unit": "piece" },
+      { "item": "onion", "quantity": 0.5, "unit": "cup", "note": "chopped" },
+      { "item": "carrot", "quantity": 0.25, "unit": "cup", "note": "finely diced" },
+      { "item": "green peas", "quantity": 0.25, "unit": "cup" },
+      { "item": "tomato", "quantity": 0.5, "unit": "cup", "note": "chopped" },
+      { "item": "turmeric powder", "quantity": 0.25, "unit": "tsp" },
+      { "item": "red chilli powder", "quantity": 0.25, "unit": "tsp" },
+      { "item": "salt", "quantity": 0.75, "unit": "tsp" },
+      { "item": "water", "quantity": 2, "unit": "cup" },
+      { "item": "lemon juice", "quantity": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Dry roast the oats in a pan for 2 minutes until lightly fragrant; set aside.",
+      "Heat oil in the same pan, crackle the mustard and cumin seeds, then add curry leaves.",
+      "Saute the onion until soft, then add carrot, peas and tomato and cook 3 minutes.",
+      "Stir in turmeric, chilli powder and salt.",
+      "Add water and bring to a boil, then tip in the roasted oats.",
+      "Simmer 3 to 4 minutes, stirring, until the oats are cooked and slightly porridgy.",
+      "Finish with lemon juice and serve hot."
+    ],
+    "nutritionPerServing": {
+      "calories": 240,
+      "proteinG": 8,
+      "carbsG": 38,
+      "fatG": 7,
+      "fiberG": 6,
+      "micronutrients": { "ironMg": 2.6, "vitaminAMcg": 240, "potassiumMg": 340 }
+    },
+    "image": {
+      "alt": "Savoury masala oats porridge with carrots, peas and curry leaves in a bowl",
+      "keywords": "masala oats savoury porridge indian vegetables healthy",
+      "url": null
+    }
+  },
+  {
+    "id": "home-style-chicken-curry",
+    "name": "Home-Style Chicken Curry",
+    "cuisine": "indian",
+    "mealTimes": ["lunch", "dinner"],
+    "complexity": "advanced",
+    "servingsBase": 2,
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 40,
+    "dietTags": ["halal", "gluten-free", "dairy-free", "high-protein"],
+    "allergens": [],
+    "ingredients": [
+      { "item": "chicken", "quantity": 500, "unit": "g", "note": "bone-in, curry cut" },
+      { "item": "onion", "quantity": 1.5, "unit": "cup", "note": "thinly sliced" },
+      { "item": "tomato", "quantity": 1, "unit": "cup", "note": "pureed" },
+      { "item": "ginger garlic paste", "quantity": 1.5, "unit": "tbsp" },
+      { "item": "curd", "quantity": 3, "unit": "tbsp", "note": "whisked, for marination", "optional": true },
+      { "item": "oil", "quantity": 2, "unit": "tbsp" },
+      { "item": "bay leaf", "quantity": 1, "unit": "piece" },
+      { "item": "cinnamon", "quantity": 1, "unit": "piece", "note": "2.5 cm stick" },
+      { "item": "green cardamom", "quantity": 3, "unit": "piece" },
+      { "item": "cloves", "quantity": 3, "unit": "piece" },
+      { "item": "coriander powder", "quantity": 2, "unit": "tsp" },
+      { "item": "red chilli powder", "quantity": 1, "unit": "tsp" },
+      { "item": "turmeric powder", "quantity": 0.5, "unit": "tsp" },
+      { "item": "garam masala", "quantity": 0.75, "unit": "tsp" },
+      { "item": "salt", "quantity": 1.25, "unit": "tsp" },
+      { "item": "coriander leaves", "quantity": 3, "unit": "tbsp", "note": "chopped" }
+    ],
+    "steps": [
+      "Marinate the chicken with half the ginger garlic paste, turmeric, half the chilli powder and salt for 30 minutes; add curd for a richer gravy if using.",
+      "Heat oil in a heavy kadhai and bloom the bay leaf, cinnamon, cardamom and cloves for 30 seconds.",
+      "Add the sliced onions and fry patiently on medium until deep golden brown, about 12 minutes.",
+      "Add the remaining ginger garlic paste and fry for a minute, then add the tomato puree with coriander powder and remaining chilli powder.",
+      "Cook the masala until the oil separates at the edges.",
+      "Add the marinated chicken and sear on high for 5 minutes, coating it in the masala.",
+      "Add 1 cup hot water, cover and simmer 20 to 25 minutes until the chicken is tender.",
+      "Finish with garam masala and coriander leaves; rest 5 minutes before serving with rice or roti."
+    ],
+    "nutritionPerServing": {
+      "calories": 460,
+      "proteinG": 40,
+      "carbsG": 16,
+      "fatG": 26,
+      "fiberG": 4,
+      "micronutrients": { "ironMg": 3.4, "potassiumMg": 720, "vitaminCMg": 14 }
+    },
+    "image": {
+      "alt": "Rustic bowl of home-style chicken curry with bone-in pieces in a rich onion tomato gravy",
+      "keywords": "indian chicken curry desi gravy home style masala",
+      "url": null
+    }
+  }
+]

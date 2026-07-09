@@ -1,0 +1,1083 @@
+[
+  {
+    "id": "greek-salad",
+    "name": "Classic Greek Salad",
+    "cuisine": "european",
+    "mealTimes": [
+      "lunch",
+      "snack"
+    ],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 0,
+    "dietTags": [
+      "vegetarian",
+      "gluten-free",
+      "low-calorie"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "ingredients": [
+      {
+        "item": "tomato",
+        "quantity": 3,
+        "unit": "piece",
+        "note": "ripe, cut into wedges"
+      },
+      {
+        "item": "cucumber",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "thickly sliced"
+      },
+      {
+        "item": "red onion",
+        "quantity": 0.5,
+        "unit": "piece",
+        "note": "thinly sliced"
+      },
+      {
+        "item": "green bell pepper",
+        "quantity": 0.5,
+        "unit": "piece",
+        "note": "cut into rings"
+      },
+      {
+        "item": "feta cheese",
+        "quantity": 100,
+        "unit": "g",
+        "note": "in one slab or crumbled"
+      },
+      {
+        "item": "kalamata olives",
+        "quantity": 12,
+        "unit": "piece"
+      },
+      {
+        "item": "extra virgin olive oil",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "red wine vinegar",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "dried oregano",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "salt",
+        "quantity": 1,
+        "unit": "pinch"
+      }
+    ],
+    "steps": [
+      "Cut the tomatoes into wedges and thickly slice the cucumber; place both in a wide salad bowl.",
+      "Add the thinly sliced red onion, bell pepper rings, and kalamata olives.",
+      "Whisk the olive oil with the red wine vinegar and a pinch of salt, then pour over the vegetables and toss gently.",
+      "Top with the feta cheese, sprinkle with dried oregano, and finish with an extra drizzle of olive oil.",
+      "Serve immediately at room temperature so the tomatoes stay juicy and flavorful."
+    ],
+    "nutritionPerServing": {
+      "calories": 285,
+      "proteinG": 8,
+      "carbsG": 13,
+      "fatG": 23,
+      "fiberG": 4,
+      "micronutrients": {
+        "calciumMg": 260,
+        "potassiumMg": 520,
+        "vitaminCMg": 45,
+        "vitaminAMcg": 95,
+        "folateMcg": 55
+      }
+    },
+    "image": {
+      "alt": "Colorful Greek salad with tomato wedges, cucumber, red onion, kalamata olives, and a slab of feta topped with oregano",
+      "keywords": "greek salad feta olives tomato cucumber mediterranean bowl",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "mushroom-risotto",
+    "name": "Creamy Mushroom Risotto",
+    "cuisine": "european",
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "complexity": "advanced",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 35,
+    "dietTags": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "ingredients": [
+      {
+        "item": "arborio rice",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "item": "mixed mushrooms",
+        "quantity": 250,
+        "unit": "g",
+        "note": "cremini and porcini, sliced"
+      },
+      {
+        "item": "vegetable stock",
+        "quantity": 900,
+        "unit": "ml",
+        "note": "kept warm on the stove"
+      },
+      {
+        "item": "dry white wine",
+        "quantity": 100,
+        "unit": "ml",
+        "optional": true
+      },
+      {
+        "item": "shallot",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "finely chopped"
+      },
+      {
+        "item": "garlic",
+        "quantity": 2,
+        "unit": "piece",
+        "note": "cloves, minced"
+      },
+      {
+        "item": "butter",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "parmesan cheese",
+        "quantity": 40,
+        "unit": "g",
+        "note": "finely grated"
+      },
+      {
+        "item": "olive oil",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "fresh parsley",
+        "quantity": 2,
+        "unit": "tbsp",
+        "note": "chopped"
+      },
+      {
+        "item": "salt",
+        "quantity": 1,
+        "unit": "to-taste"
+      },
+      {
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "to-taste"
+      }
+    ],
+    "steps": [
+      "Heat the olive oil and half the butter in a wide pan and saute the mushrooms over high heat until golden; season, remove, and set aside.",
+      "In the same pan, soften the chopped shallot and garlic over medium heat for 3 minutes without browning.",
+      "Add the arborio rice and toast for 2 minutes, stirring, until the grains look translucent at the edges.",
+      "Pour in the white wine if using and stir until fully absorbed.",
+      "Add the warm stock one ladle at a time, stirring frequently and waiting until each ladle is absorbed before adding the next, about 18-20 minutes total.",
+      "When the rice is creamy but still has a slight bite, fold in the sauteed mushrooms.",
+      "Remove from the heat and beat in the remaining butter and the grated parmesan until glossy.",
+      "Season with salt and pepper, scatter with parsley, and serve immediately."
+    ],
+    "nutritionPerServing": {
+      "calories": 520,
+      "proteinG": 15,
+      "carbsG": 78,
+      "fatG": 16,
+      "fiberG": 4,
+      "micronutrients": {
+        "calciumMg": 220,
+        "potassiumMg": 640,
+        "ironMg": 2.1,
+        "folateMcg": 45
+      }
+    },
+    "image": {
+      "alt": "Creamy mushroom risotto in a shallow bowl garnished with parsley and shaved parmesan",
+      "keywords": "mushroom risotto creamy arborio italian parmesan bowl rustic",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "ratatouille",
+    "name": "Provencal Ratatouille",
+    "cuisine": "european",
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "complexity": "medium",
+    "servingsBase": 2,
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 40,
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-calorie",
+      "high-fiber"
+    ],
+    "allergens": [],
+    "ingredients": [
+      {
+        "item": "eggplant",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "medium, diced"
+      },
+      {
+        "item": "zucchini",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "diced"
+      },
+      {
+        "item": "red bell pepper",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "diced"
+      },
+      {
+        "item": "tomato",
+        "quantity": 4,
+        "unit": "piece",
+        "note": "ripe, roughly chopped"
+      },
+      {
+        "item": "onion",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "chopped"
+      },
+      {
+        "item": "garlic",
+        "quantity": 3,
+        "unit": "piece",
+        "note": "cloves, sliced"
+      },
+      {
+        "item": "olive oil",
+        "quantity": 3,
+        "unit": "tbsp"
+      },
+      {
+        "item": "fresh thyme",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "fresh basil",
+        "quantity": 6,
+        "unit": "piece",
+        "note": "leaves, torn"
+      },
+      {
+        "item": "salt",
+        "quantity": 1,
+        "unit": "to-taste"
+      },
+      {
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "to-taste"
+      }
+    ],
+    "steps": [
+      "Heat 1 tablespoon of olive oil in a heavy pot and saute the eggplant until lightly browned; remove and set aside.",
+      "Add another tablespoon of oil and cook the zucchini and bell pepper for 5 minutes until just softened; remove and set aside with the eggplant.",
+      "In the remaining oil, cook the onion and garlic over medium heat until soft and fragrant, about 5 minutes.",
+      "Add the chopped tomatoes and thyme, season with salt and pepper, and simmer for 10 minutes until saucy.",
+      "Return all the vegetables to the pot, cover, and simmer gently for 15-20 minutes, stirring occasionally.",
+      "Taste and adjust seasoning, then stir through the torn basil leaves.",
+      "Rest for 10 minutes before serving warm, or serve at room temperature with crusty bread or rice."
+    ],
+    "nutritionPerServing": {
+      "calories": 260,
+      "proteinG": 5,
+      "carbsG": 25,
+      "fatG": 17,
+      "fiberG": 9,
+      "micronutrients": {
+        "potassiumMg": 980,
+        "vitaminCMg": 110,
+        "vitaminAMcg": 140,
+        "folateMcg": 80,
+        "ironMg": 1.8
+      }
+    },
+    "image": {
+      "alt": "Rustic pot of ratatouille with chunks of eggplant, zucchini, peppers, and tomatoes topped with fresh basil",
+      "keywords": "ratatouille french provencal vegetable stew eggplant zucchini rustic",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "spanish-tortilla",
+    "name": "Spanish Potato Omelette (Tortilla Espanola)",
+    "cuisine": "european",
+    "mealTimes": [
+      "breakfast",
+      "lunch",
+      "snack"
+    ],
+    "complexity": "medium",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 30,
+    "dietTags": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "high-protein"
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "ingredients": [
+      {
+        "item": "potato",
+        "quantity": 3,
+        "unit": "piece",
+        "note": "medium, peeled and thinly sliced"
+      },
+      {
+        "item": "egg",
+        "quantity": 5,
+        "unit": "piece"
+      },
+      {
+        "item": "onion",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "thinly sliced"
+      },
+      {
+        "item": "olive oil",
+        "quantity": 4,
+        "unit": "tbsp"
+      },
+      {
+        "item": "salt",
+        "quantity": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Heat the olive oil in a 20 cm non-stick skillet and gently cook the sliced potatoes and onion over medium-low heat for 15-18 minutes until tender but not browned.",
+      "Drain the potatoes and onion in a colander set over a bowl, reserving the oil, and let them cool slightly.",
+      "Beat the eggs with the salt in a large bowl, then fold in the warm potatoes and onion and rest for 5 minutes.",
+      "Return 1 tablespoon of the reserved oil to the skillet over medium heat and pour in the egg mixture, shaping the edges with a spatula.",
+      "Cook for 4-5 minutes until the base is set and golden, then place a large plate over the pan and confidently flip the tortilla onto it.",
+      "Slide the tortilla back into the pan and cook the second side for 3-4 minutes until just set but still slightly juicy inside.",
+      "Rest for 5 minutes, then cut into wedges and serve warm or at room temperature."
+    ],
+    "nutritionPerServing": {
+      "calories": 470,
+      "proteinG": 19,
+      "carbsG": 38,
+      "fatG": 27,
+      "fiberG": 4,
+      "micronutrients": {
+        "potassiumMg": 1050,
+        "ironMg": 2.5,
+        "vitaminCMg": 30,
+        "folateMcg": 70
+      }
+    },
+    "image": {
+      "alt": "Golden wedge of Spanish potato omelette on a plate, thick and set with layers of potato visible",
+      "keywords": "spanish tortilla espanola potato omelette wedge tapas rustic",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "minestrone-soup",
+    "name": "Hearty Minestrone Soup",
+    "cuisine": "european",
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 30,
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "dairy-free",
+      "high-fiber",
+      "low-calorie"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "item": "onion",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "chopped"
+      },
+      {
+        "item": "carrot",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "diced"
+      },
+      {
+        "item": "celery",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "stalk, diced"
+      },
+      {
+        "item": "garlic",
+        "quantity": 2,
+        "unit": "piece",
+        "note": "cloves, minced"
+      },
+      {
+        "item": "zucchini",
+        "quantity": 0.5,
+        "unit": "piece",
+        "note": "diced"
+      },
+      {
+        "item": "canned chopped tomatoes",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "item": "cannellini beans",
+        "quantity": 240,
+        "unit": "g",
+        "note": "canned, drained and rinsed"
+      },
+      {
+        "item": "small pasta",
+        "quantity": 60,
+        "unit": "g",
+        "note": "ditalini or macaroni"
+      },
+      {
+        "item": "vegetable stock",
+        "quantity": 750,
+        "unit": "ml"
+      },
+      {
+        "item": "olive oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "item": "dried oregano",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "baby spinach",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "item": "salt",
+        "quantity": 1,
+        "unit": "to-taste"
+      },
+      {
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "to-taste"
+      }
+    ],
+    "steps": [
+      "Heat the olive oil in a soup pot and saute the onion, carrot, and celery over medium heat for 6-7 minutes until softened.",
+      "Stir in the garlic, zucchini, and oregano and cook for another 2 minutes until fragrant.",
+      "Add the chopped tomatoes and vegetable stock, bring to a boil, then simmer for 10 minutes.",
+      "Add the pasta and cannellini beans and simmer for 8-10 minutes until the pasta is al dente.",
+      "Stir in the baby spinach and cook for 1 minute until just wilted.",
+      "Season with salt and pepper and serve hot with a drizzle of olive oil."
+    ],
+    "nutritionPerServing": {
+      "calories": 380,
+      "proteinG": 15,
+      "carbsG": 58,
+      "fatG": 11,
+      "fiberG": 12,
+      "micronutrients": {
+        "ironMg": 4.2,
+        "potassiumMg": 900,
+        "vitaminCMg": 35,
+        "vitaminAMcg": 320,
+        "folateMcg": 130,
+        "calciumMg": 130
+      }
+    },
+    "image": {
+      "alt": "Steaming bowl of minestrone soup loaded with vegetables, beans, and small pasta",
+      "keywords": "minestrone soup italian vegetable bean pasta bowl hearty",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "grilled-salmon-with-vegetables",
+    "name": "Grilled Salmon with Roasted Vegetables",
+    "cuisine": "european",
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 25,
+    "dietTags": [
+      "high-protein",
+      "gluten-free",
+      "dairy-free",
+      "low-calorie",
+      "halal"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "ingredients": [
+      {
+        "item": "salmon fillet",
+        "quantity": 2,
+        "unit": "piece",
+        "note": "about 150 g each, skin on"
+      },
+      {
+        "item": "broccoli",
+        "quantity": 200,
+        "unit": "g",
+        "note": "cut into florets"
+      },
+      {
+        "item": "cherry tomatoes",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "item": "red bell pepper",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "cut into strips"
+      },
+      {
+        "item": "olive oil",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "lemon",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "half juiced, half in wedges"
+      },
+      {
+        "item": "garlic",
+        "quantity": 2,
+        "unit": "piece",
+        "note": "cloves, minced"
+      },
+      {
+        "item": "dried dill",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "salt",
+        "quantity": 1,
+        "unit": "to-taste"
+      },
+      {
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "to-taste"
+      }
+    ],
+    "steps": [
+      "Preheat the oven to 200 C and toss the broccoli, cherry tomatoes, and pepper strips with 1 tablespoon of olive oil, salt, and pepper on a baking tray.",
+      "Roast the vegetables for 12 minutes while you prepare the salmon.",
+      "Rub the salmon fillets with the remaining olive oil, minced garlic, dill, lemon juice, salt, and pepper.",
+      "Heat a grill pan over medium-high heat and cook the salmon skin-side down for 4-5 minutes until the skin is crisp.",
+      "Flip carefully and cook for another 2-3 minutes until the fish flakes easily but is still moist inside.",
+      "Plate the salmon over the roasted vegetables and serve with lemon wedges."
+    ],
+    "nutritionPerServing": {
+      "calories": 430,
+      "proteinG": 36,
+      "carbsG": 12,
+      "fatG": 27,
+      "fiberG": 5,
+      "micronutrients": {
+        "potassiumMg": 1100,
+        "vitaminCMg": 120,
+        "vitaminAMcg": 130,
+        "calciumMg": 80,
+        "folateMcg": 95
+      }
+    },
+    "image": {
+      "alt": "Grilled salmon fillet with crisp skin served over roasted broccoli, cherry tomatoes, and red pepper with lemon wedges",
+      "keywords": "grilled salmon roasted vegetables lemon dill healthy dinner plate",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "pasta-aglio-e-olio",
+    "name": "Spaghetti Aglio e Olio",
+    "cuisine": "european",
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 15,
+    "dietTags": [
+      "vegan",
+      "vegetarian",
+      "dairy-free"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "item": "spaghetti",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "item": "garlic",
+        "quantity": 5,
+        "unit": "piece",
+        "note": "cloves, thinly sliced"
+      },
+      {
+        "item": "extra virgin olive oil",
+        "quantity": 4,
+        "unit": "tbsp"
+      },
+      {
+        "item": "red chilli flakes",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "fresh parsley",
+        "quantity": 3,
+        "unit": "tbsp",
+        "note": "finely chopped"
+      },
+      {
+        "item": "salt",
+        "quantity": 1,
+        "unit": "to-taste"
+      },
+      {
+        "item": "lemon zest",
+        "quantity": 0.5,
+        "unit": "tsp",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Cook the spaghetti in generously salted boiling water until 1 minute short of al dente, reserving a cup of the pasta water.",
+      "Meanwhile, warm the olive oil in a wide pan over low heat and gently cook the sliced garlic until pale golden and fragrant, about 3 minutes.",
+      "Add the chilli flakes to the oil and remove the pan from the heat so the garlic does not burn.",
+      "Transfer the drained spaghetti to the pan with a splash of pasta water and toss vigorously over medium heat until the sauce turns silky and clings to the strands.",
+      "Stir through the chopped parsley and lemon zest if using, taste for salt, and serve immediately."
+    ],
+    "nutritionPerServing": {
+      "calories": 560,
+      "proteinG": 13,
+      "carbsG": 74,
+      "fatG": 24,
+      "fiberG": 4,
+      "micronutrients": {
+        "ironMg": 2.0,
+        "potassiumMg": 320,
+        "vitaminCMg": 12,
+        "folateMcg": 40
+      }
+    },
+    "image": {
+      "alt": "Twirled spaghetti aglio e olio glistening with garlic oil, flecked with parsley and chilli flakes",
+      "keywords": "spaghetti aglio olio garlic olive oil chilli parsley italian pasta",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "mediterranean-baked-eggs",
+    "name": "Mediterranean Baked Eggs in Tomato Sauce",
+    "cuisine": "european",
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "dietTags": [
+      "vegetarian",
+      "gluten-free",
+      "high-protein",
+      "low-calorie"
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "ingredients": [
+      {
+        "item": "egg",
+        "quantity": 4,
+        "unit": "piece"
+      },
+      {
+        "item": "canned chopped tomatoes",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "item": "onion",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "finely chopped"
+      },
+      {
+        "item": "red bell pepper",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "diced"
+      },
+      {
+        "item": "garlic",
+        "quantity": 2,
+        "unit": "piece",
+        "note": "cloves, minced"
+      },
+      {
+        "item": "olive oil",
+        "quantity": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "item": "smoked paprika",
+        "quantity": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "ground cumin",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "fresh parsley",
+        "quantity": 2,
+        "unit": "tbsp",
+        "note": "chopped"
+      },
+      {
+        "item": "salt",
+        "quantity": 1,
+        "unit": "to-taste"
+      },
+      {
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "to-taste"
+      }
+    ],
+    "steps": [
+      "Heat the olive oil in a skillet and saute the onion and bell pepper over medium heat for 6 minutes until soft.",
+      "Add the garlic, smoked paprika, and cumin and cook for 1 minute until fragrant.",
+      "Pour in the chopped tomatoes, season with salt and pepper, and simmer for 8 minutes until slightly thickened.",
+      "Make four wells in the sauce and crack an egg into each one.",
+      "Cover the pan and cook gently for 5-7 minutes until the whites are set but the yolks are still soft.",
+      "Scatter with parsley and serve straight from the pan with bread on the side if desired."
+    ],
+    "nutritionPerServing": {
+      "calories": 310,
+      "proteinG": 17,
+      "carbsG": 17,
+      "fatG": 20,
+      "fiberG": 5,
+      "micronutrients": {
+        "ironMg": 3.0,
+        "potassiumMg": 750,
+        "vitaminCMg": 85,
+        "vitaminAMcg": 200,
+        "folateMcg": 90
+      }
+    },
+    "image": {
+      "alt": "Skillet of baked eggs nestled in rich tomato and pepper sauce, sprinkled with parsley",
+      "keywords": "baked eggs shakshuka tomato sauce skillet breakfast mediterranean",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "overnight-bircher-muesli",
+    "name": "Overnight Bircher Muesli",
+    "cuisine": "european",
+    "mealTimes": [
+      "breakfast",
+      "snack"
+    ],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 0,
+    "dietTags": [
+      "vegetarian",
+      "high-fiber"
+    ],
+    "allergens": [
+      "dairy",
+      "nuts",
+      "gluten"
+    ],
+    "ingredients": [
+      {
+        "item": "rolled oats",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "item": "milk",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "item": "plain yogurt",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "item": "apple",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "grated with skin on"
+      },
+      {
+        "item": "honey",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "almonds",
+        "quantity": 20,
+        "unit": "g",
+        "note": "roughly chopped"
+      },
+      {
+        "item": "raisins",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "cinnamon",
+        "quantity": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "fresh berries",
+        "quantity": 80,
+        "unit": "g",
+        "optional": true
+      }
+    ],
+    "steps": [
+      "Combine the rolled oats, milk, yogurt, honey, raisins, and cinnamon in a bowl or jar.",
+      "Grate the apple directly into the mixture and stir well to combine.",
+      "Cover and refrigerate overnight, or for at least 4 hours, so the oats soften fully.",
+      "In the morning, stir and loosen with a splash of milk if the muesli is too thick.",
+      "Divide between two bowls and top with chopped almonds and fresh berries before serving."
+    ],
+    "nutritionPerServing": {
+      "calories": 400,
+      "proteinG": 13,
+      "carbsG": 62,
+      "fatG": 12,
+      "fiberG": 8,
+      "micronutrients": {
+        "calciumMg": 250,
+        "ironMg": 2.2,
+        "potassiumMg": 480,
+        "vitaminCMg": 8
+      }
+    },
+    "image": {
+      "alt": "Glass jar of creamy bircher muesli topped with grated apple, chopped almonds, and fresh berries",
+      "keywords": "bircher muesli overnight oats apple almonds berries jar breakfast",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "chicken-paprikash",
+    "name": "Hungarian Chicken Paprikash",
+    "cuisine": "european",
+    "mealTimes": [
+      "dinner"
+    ],
+    "complexity": "advanced",
+    "servingsBase": 2,
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 45,
+    "dietTags": [
+      "high-protein",
+      "halal",
+      "gluten-free"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "ingredients": [
+      {
+        "item": "chicken thigh",
+        "quantity": 4,
+        "unit": "piece",
+        "note": "bone-in, skin removed"
+      },
+      {
+        "item": "onion",
+        "quantity": 2,
+        "unit": "piece",
+        "note": "finely chopped"
+      },
+      {
+        "item": "sweet hungarian paprika",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "tomato",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "chopped"
+      },
+      {
+        "item": "green bell pepper",
+        "quantity": 1,
+        "unit": "piece",
+        "note": "sliced"
+      },
+      {
+        "item": "chicken stock",
+        "quantity": 300,
+        "unit": "ml"
+      },
+      {
+        "item": "sour cream",
+        "quantity": 100,
+        "unit": "g",
+        "note": "full fat, at room temperature"
+      },
+      {
+        "item": "cornstarch",
+        "quantity": 1,
+        "unit": "tbsp"
+      },
+      {
+        "item": "sunflower oil",
+        "quantity": 2,
+        "unit": "tbsp"
+      },
+      {
+        "item": "garlic",
+        "quantity": 2,
+        "unit": "piece",
+        "note": "cloves, minced"
+      },
+      {
+        "item": "salt",
+        "quantity": 1,
+        "unit": "to-taste"
+      },
+      {
+        "item": "black pepper",
+        "quantity": 1,
+        "unit": "to-taste"
+      }
+    ],
+    "steps": [
+      "Season the chicken thighs with salt and pepper and brown them in the oil over medium-high heat, about 4 minutes per side; remove and set aside.",
+      "Lower the heat and cook the chopped onions in the same pot for 8-10 minutes until soft and golden.",
+      "Stir in the garlic, then remove the pot from the heat and stir in the paprika so it blooms without burning.",
+      "Add the chopped tomato, sliced pepper, and stock, scraping up the browned bits from the bottom of the pot.",
+      "Return the chicken to the pot, cover, and simmer gently for 30-35 minutes until the chicken is tender and cooked through.",
+      "Whisk the sour cream with the cornstarch and a ladle of the hot sauce to temper it, then stir the mixture back into the pot off the heat.",
+      "Warm through gently without boiling until the sauce is creamy and coats a spoon.",
+      "Taste, adjust the seasoning, and serve over egg noodles, rice, or steamed potatoes."
+    ],
+    "nutritionPerServing": {
+      "calories": 540,
+      "proteinG": 42,
+      "carbsG": 20,
+      "fatG": 33,
+      "fiberG": 4,
+      "micronutrients": {
+        "ironMg": 3.2,
+        "potassiumMg": 950,
+        "vitaminCMg": 60,
+        "vitaminAMcg": 260,
+        "calciumMg": 120
+      }
+    },
+    "image": {
+      "alt": "Chicken thighs simmered in a creamy red paprika sauce, served in a rustic bowl",
+      "keywords": "chicken paprikash hungarian paprika sour cream stew rustic bowl",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  }
+]

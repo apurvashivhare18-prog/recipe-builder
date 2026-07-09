@@ -1,0 +1,6593 @@
+[
+ {
+  "id": "greek-salad",
+  "name": "Classic Greek Salad",
+  "cuisine": "european",
+  "mealTimes": [
+   "lunch",
+   "snack"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 0,
+  "dietTags": [
+   "vegetarian",
+   "gluten-free",
+   "low-calorie"
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "ingredients": [
+   {
+    "item": "tomato",
+    "quantity": 3,
+    "unit": "piece",
+    "note": "ripe, cut into wedges"
+   },
+   {
+    "item": "cucumber",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "thickly sliced"
+   },
+   {
+    "item": "red onion",
+    "quantity": 0.5,
+    "unit": "piece",
+    "note": "thinly sliced"
+   },
+   {
+    "item": "green bell pepper",
+    "quantity": 0.5,
+    "unit": "piece",
+    "note": "cut into rings"
+   },
+   {
+    "item": "feta cheese",
+    "quantity": 100,
+    "unit": "g",
+    "note": "in one slab or crumbled"
+   },
+   {
+    "item": "kalamata olives",
+    "quantity": 12,
+    "unit": "piece"
+   },
+   {
+    "item": "extra virgin olive oil",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "red wine vinegar",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "dried oregano",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "pinch"
+   }
+  ],
+  "steps": [
+   "Cut the tomatoes into wedges and thickly slice the cucumber; place both in a wide salad bowl.",
+   "Add the thinly sliced red onion, bell pepper rings, and kalamata olives.",
+   "Whisk the olive oil with the red wine vinegar and a pinch of salt, then pour over the vegetables and toss gently.",
+   "Top with the feta cheese, sprinkle with dried oregano, and finish with an extra drizzle of olive oil.",
+   "Serve immediately at room temperature so the tomatoes stay juicy and flavorful."
+  ],
+  "nutritionPerServing": {
+   "calories": 285,
+   "proteinG": 8,
+   "carbsG": 13,
+   "fatG": 23,
+   "fiberG": 4,
+   "micronutrients": {
+    "calciumMg": 260,
+    "potassiumMg": 520,
+    "vitaminCMg": 45,
+    "vitaminAMcg": 95,
+    "folateMcg": 55
+   }
+  },
+  "image": {
+   "alt": "Colorful Greek salad with tomato wedges, cucumber, red onion, kalamata olives, and a slab of feta topped with oregano",
+   "keywords": "greek salad feta olives tomato cucumber mediterranean bowl",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "mushroom-risotto",
+  "name": "Creamy Mushroom Risotto",
+  "cuisine": "european",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "advanced",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 35,
+  "dietTags": [
+   "vegetarian",
+   "gluten-free"
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "ingredients": [
+   {
+    "item": "arborio rice",
+    "quantity": 180,
+    "unit": "g"
+   },
+   {
+    "item": "mixed mushrooms",
+    "quantity": 250,
+    "unit": "g",
+    "note": "cremini and porcini, sliced"
+   },
+   {
+    "item": "vegetable stock",
+    "quantity": 900,
+    "unit": "ml",
+    "note": "kept warm on the stove"
+   },
+   {
+    "item": "dry white wine",
+    "quantity": 100,
+    "unit": "ml",
+    "optional": true
+   },
+   {
+    "item": "shallot",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "finely chopped"
+   },
+   {
+    "item": "garlic",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "cloves, minced"
+   },
+   {
+    "item": "butter",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "parmesan cheese",
+    "quantity": 40,
+    "unit": "g",
+    "note": "finely grated"
+   },
+   {
+    "item": "olive oil",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "fresh parsley",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped"
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   },
+   {
+    "item": "black pepper",
+    "quantity": 1,
+    "unit": "to-taste"
+   }
+  ],
+  "steps": [
+   "Heat the olive oil and half the butter in a wide pan and saute the mushrooms over high heat until golden; season, remove, and set aside.",
+   "In the same pan, soften the chopped shallot and garlic over medium heat for 3 minutes without browning.",
+   "Add the arborio rice and toast for 2 minutes, stirring, until the grains look translucent at the edges.",
+   "Pour in the white wine if using and stir until fully absorbed.",
+   "Add the warm stock one ladle at a time, stirring frequently and waiting until each ladle is absorbed before adding the next, about 18-20 minutes total.",
+   "When the rice is creamy but still has a slight bite, fold in the sauteed mushrooms.",
+   "Remove from the heat and beat in the remaining butter and the grated parmesan until glossy.",
+   "Season with salt and pepper, scatter with parsley, and serve immediately."
+  ],
+  "nutritionPerServing": {
+   "calories": 520,
+   "proteinG": 15,
+   "carbsG": 78,
+   "fatG": 16,
+   "fiberG": 4,
+   "micronutrients": {
+    "calciumMg": 220,
+    "potassiumMg": 640,
+    "ironMg": 2.1,
+    "folateMcg": 45
+   }
+  },
+  "image": {
+   "alt": "Creamy mushroom risotto in a shallow bowl garnished with parsley and shaved parmesan",
+   "keywords": "mushroom risotto creamy arborio italian parmesan bowl rustic",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "ratatouille",
+  "name": "Provencal Ratatouille",
+  "cuisine": "european",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "medium",
+  "servingsBase": 2,
+  "prepTimeMinutes": 20,
+  "cookTimeMinutes": 40,
+  "dietTags": [
+   "vegan",
+   "vegetarian",
+   "gluten-free",
+   "dairy-free",
+   "low-calorie",
+   "high-fiber"
+  ],
+  "allergens": [],
+  "ingredients": [
+   {
+    "item": "eggplant",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "medium, diced"
+   },
+   {
+    "item": "zucchini",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "diced"
+   },
+   {
+    "item": "red bell pepper",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "diced"
+   },
+   {
+    "item": "tomato",
+    "quantity": 4,
+    "unit": "piece",
+    "note": "ripe, roughly chopped"
+   },
+   {
+    "item": "onion",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "chopped"
+   },
+   {
+    "item": "garlic",
+    "quantity": 3,
+    "unit": "piece",
+    "note": "cloves, sliced"
+   },
+   {
+    "item": "olive oil",
+    "quantity": 3,
+    "unit": "tbsp"
+   },
+   {
+    "item": "fresh thyme",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "fresh basil",
+    "quantity": 6,
+    "unit": "piece",
+    "note": "leaves, torn"
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   },
+   {
+    "item": "black pepper",
+    "quantity": 1,
+    "unit": "to-taste"
+   }
+  ],
+  "steps": [
+   "Heat 1 tablespoon of olive oil in a heavy pot and saute the eggplant until lightly browned; remove and set aside.",
+   "Add another tablespoon of oil and cook the zucchini and bell pepper for 5 minutes until just softened; remove and set aside with the eggplant.",
+   "In the remaining oil, cook the onion and garlic over medium heat until soft and fragrant, about 5 minutes.",
+   "Add the chopped tomatoes and thyme, season with salt and pepper, and simmer for 10 minutes until saucy.",
+   "Return all the vegetables to the pot, cover, and simmer gently for 15-20 minutes, stirring occasionally.",
+   "Taste and adjust seasoning, then stir through the torn basil leaves.",
+   "Rest for 10 minutes before serving warm, or serve at room temperature with crusty bread or rice."
+  ],
+  "nutritionPerServing": {
+   "calories": 260,
+   "proteinG": 5,
+   "carbsG": 25,
+   "fatG": 17,
+   "fiberG": 9,
+   "micronutrients": {
+    "potassiumMg": 980,
+    "vitaminCMg": 110,
+    "vitaminAMcg": 140,
+    "folateMcg": 80,
+    "ironMg": 1.8
+   }
+  },
+  "image": {
+   "alt": "Rustic pot of ratatouille with chunks of eggplant, zucchini, peppers, and tomatoes topped with fresh basil",
+   "keywords": "ratatouille french provencal vegetable stew eggplant zucchini rustic",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "spanish-tortilla",
+  "name": "Spanish Potato Omelette (Tortilla Espanola)",
+  "cuisine": "european",
+  "mealTimes": [
+   "breakfast",
+   "lunch",
+   "snack"
+  ],
+  "complexity": "medium",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 30,
+  "dietTags": [
+   "vegetarian",
+   "gluten-free",
+   "dairy-free",
+   "high-protein"
+  ],
+  "allergens": [
+   "egg"
+  ],
+  "ingredients": [
+   {
+    "item": "potato",
+    "quantity": 3,
+    "unit": "piece",
+    "note": "medium, peeled and thinly sliced"
+   },
+   {
+    "item": "egg",
+    "quantity": 5,
+    "unit": "piece"
+   },
+   {
+    "item": "onion",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "thinly sliced"
+   },
+   {
+    "item": "olive oil",
+    "quantity": 4,
+    "unit": "tbsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 0.5,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Heat the olive oil in a 20 cm non-stick skillet and gently cook the sliced potatoes and onion over medium-low heat for 15-18 minutes until tender but not browned.",
+   "Drain the potatoes and onion in a colander set over a bowl, reserving the oil, and let them cool slightly.",
+   "Beat the eggs with the salt in a large bowl, then fold in the warm potatoes and onion and rest for 5 minutes.",
+   "Return 1 tablespoon of the reserved oil to the skillet over medium heat and pour in the egg mixture, shaping the edges with a spatula.",
+   "Cook for 4-5 minutes until the base is set and golden, then place a large plate over the pan and confidently flip the tortilla onto it.",
+   "Slide the tortilla back into the pan and cook the second side for 3-4 minutes until just set but still slightly juicy inside.",
+   "Rest for 5 minutes, then cut into wedges and serve warm or at room temperature."
+  ],
+  "nutritionPerServing": {
+   "calories": 470,
+   "proteinG": 19,
+   "carbsG": 38,
+   "fatG": 27,
+   "fiberG": 4,
+   "micronutrients": {
+    "potassiumMg": 1050,
+    "ironMg": 2.5,
+    "vitaminCMg": 30,
+    "folateMcg": 70
+   }
+  },
+  "image": {
+   "alt": "Golden wedge of Spanish potato omelette on a plate, thick and set with layers of potato visible",
+   "keywords": "spanish tortilla espanola potato omelette wedge tapas rustic",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "minestrone-soup",
+  "name": "Hearty Minestrone Soup",
+  "cuisine": "european",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 30,
+  "dietTags": [
+   "vegan",
+   "vegetarian",
+   "dairy-free",
+   "high-fiber",
+   "low-calorie"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "ingredients": [
+   {
+    "item": "onion",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "chopped"
+   },
+   {
+    "item": "carrot",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "diced"
+   },
+   {
+    "item": "celery",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "stalk, diced"
+   },
+   {
+    "item": "garlic",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "cloves, minced"
+   },
+   {
+    "item": "zucchini",
+    "quantity": 0.5,
+    "unit": "piece",
+    "note": "diced"
+   },
+   {
+    "item": "canned chopped tomatoes",
+    "quantity": 400,
+    "unit": "g"
+   },
+   {
+    "item": "cannellini beans",
+    "quantity": 240,
+    "unit": "g",
+    "note": "canned, drained and rinsed"
+   },
+   {
+    "item": "small pasta",
+    "quantity": 60,
+    "unit": "g",
+    "note": "ditalini or macaroni"
+   },
+   {
+    "item": "vegetable stock",
+    "quantity": 750,
+    "unit": "ml"
+   },
+   {
+    "item": "olive oil",
+    "quantity": 1.5,
+    "unit": "tbsp"
+   },
+   {
+    "item": "dried oregano",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "baby spinach",
+    "quantity": 60,
+    "unit": "g"
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   },
+   {
+    "item": "black pepper",
+    "quantity": 1,
+    "unit": "to-taste"
+   }
+  ],
+  "steps": [
+   "Heat the olive oil in a soup pot and saute the onion, carrot, and celery over medium heat for 6-7 minutes until softened.",
+   "Stir in the garlic, zucchini, and oregano and cook for another 2 minutes until fragrant.",
+   "Add the chopped tomatoes and vegetable stock, bring to a boil, then simmer for 10 minutes.",
+   "Add the pasta and cannellini beans and simmer for 8-10 minutes until the pasta is al dente.",
+   "Stir in the baby spinach and cook for 1 minute until just wilted.",
+   "Season with salt and pepper and serve hot with a drizzle of olive oil."
+  ],
+  "nutritionPerServing": {
+   "calories": 380,
+   "proteinG": 15,
+   "carbsG": 58,
+   "fatG": 11,
+   "fiberG": 12,
+   "micronutrients": {
+    "ironMg": 4.2,
+    "potassiumMg": 900,
+    "vitaminCMg": 35,
+    "vitaminAMcg": 320,
+    "folateMcg": 130,
+    "calciumMg": 130
+   }
+  },
+  "image": {
+   "alt": "Steaming bowl of minestrone soup loaded with vegetables, beans, and small pasta",
+   "keywords": "minestrone soup italian vegetable bean pasta bowl hearty",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "grilled-salmon-with-vegetables",
+  "name": "Grilled Salmon with Roasted Vegetables",
+  "cuisine": "european",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 25,
+  "dietTags": [
+   "high-protein",
+   "gluten-free",
+   "dairy-free",
+   "low-calorie",
+   "halal"
+  ],
+  "allergens": [
+   "fish"
+  ],
+  "ingredients": [
+   {
+    "item": "salmon fillet",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "about 150 g each, skin on"
+   },
+   {
+    "item": "broccoli",
+    "quantity": 200,
+    "unit": "g",
+    "note": "cut into florets"
+   },
+   {
+    "item": "cherry tomatoes",
+    "quantity": 150,
+    "unit": "g"
+   },
+   {
+    "item": "red bell pepper",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "cut into strips"
+   },
+   {
+    "item": "olive oil",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "lemon",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "half juiced, half in wedges"
+   },
+   {
+    "item": "garlic",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "cloves, minced"
+   },
+   {
+    "item": "dried dill",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   },
+   {
+    "item": "black pepper",
+    "quantity": 1,
+    "unit": "to-taste"
+   }
+  ],
+  "steps": [
+   "Preheat the oven to 200 C and toss the broccoli, cherry tomatoes, and pepper strips with 1 tablespoon of olive oil, salt, and pepper on a baking tray.",
+   "Roast the vegetables for 12 minutes while you prepare the salmon.",
+   "Rub the salmon fillets with the remaining olive oil, minced garlic, dill, lemon juice, salt, and pepper.",
+   "Heat a grill pan over medium-high heat and cook the salmon skin-side down for 4-5 minutes until the skin is crisp.",
+   "Flip carefully and cook for another 2-3 minutes until the fish flakes easily but is still moist inside.",
+   "Plate the salmon over the roasted vegetables and serve with lemon wedges."
+  ],
+  "nutritionPerServing": {
+   "calories": 430,
+   "proteinG": 36,
+   "carbsG": 12,
+   "fatG": 27,
+   "fiberG": 5,
+   "micronutrients": {
+    "potassiumMg": 1100,
+    "vitaminCMg": 120,
+    "vitaminAMcg": 130,
+    "calciumMg": 80,
+    "folateMcg": 95
+   }
+  },
+  "image": {
+   "alt": "Grilled salmon fillet with crisp skin served over roasted broccoli, cherry tomatoes, and red pepper with lemon wedges",
+   "keywords": "grilled salmon roasted vegetables lemon dill healthy dinner plate",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "pasta-aglio-e-olio",
+  "name": "Spaghetti Aglio e Olio",
+  "cuisine": "european",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 5,
+  "cookTimeMinutes": 15,
+  "dietTags": [
+   "vegan",
+   "vegetarian",
+   "dairy-free"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "ingredients": [
+   {
+    "item": "spaghetti",
+    "quantity": 200,
+    "unit": "g"
+   },
+   {
+    "item": "garlic",
+    "quantity": 5,
+    "unit": "piece",
+    "note": "cloves, thinly sliced"
+   },
+   {
+    "item": "extra virgin olive oil",
+    "quantity": 4,
+    "unit": "tbsp"
+   },
+   {
+    "item": "red chilli flakes",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "fresh parsley",
+    "quantity": 3,
+    "unit": "tbsp",
+    "note": "finely chopped"
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   },
+   {
+    "item": "lemon zest",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Cook the spaghetti in generously salted boiling water until 1 minute short of al dente, reserving a cup of the pasta water.",
+   "Meanwhile, warm the olive oil in a wide pan over low heat and gently cook the sliced garlic until pale golden and fragrant, about 3 minutes.",
+   "Add the chilli flakes to the oil and remove the pan from the heat so the garlic does not burn.",
+   "Transfer the drained spaghetti to the pan with a splash of pasta water and toss vigorously over medium heat until the sauce turns silky and clings to the strands.",
+   "Stir through the chopped parsley and lemon zest if using, taste for salt, and serve immediately."
+  ],
+  "nutritionPerServing": {
+   "calories": 560,
+   "proteinG": 13,
+   "carbsG": 74,
+   "fatG": 24,
+   "fiberG": 4,
+   "micronutrients": {
+    "ironMg": 2.0,
+    "potassiumMg": 320,
+    "vitaminCMg": 12,
+    "folateMcg": 40
+   }
+  },
+  "image": {
+   "alt": "Twirled spaghetti aglio e olio glistening with garlic oil, flecked with parsley and chilli flakes",
+   "keywords": "spaghetti aglio olio garlic olive oil chilli parsley italian pasta",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "mediterranean-baked-eggs",
+  "name": "Mediterranean Baked Eggs in Tomato Sauce",
+  "cuisine": "european",
+  "mealTimes": [
+   "breakfast",
+   "lunch"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 20,
+  "dietTags": [
+   "vegetarian",
+   "gluten-free",
+   "high-protein",
+   "low-calorie"
+  ],
+  "allergens": [
+   "egg"
+  ],
+  "ingredients": [
+   {
+    "item": "egg",
+    "quantity": 4,
+    "unit": "piece"
+   },
+   {
+    "item": "canned chopped tomatoes",
+    "quantity": 400,
+    "unit": "g"
+   },
+   {
+    "item": "onion",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "finely chopped"
+   },
+   {
+    "item": "red bell pepper",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "diced"
+   },
+   {
+    "item": "garlic",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "cloves, minced"
+   },
+   {
+    "item": "olive oil",
+    "quantity": 1.5,
+    "unit": "tbsp"
+   },
+   {
+    "item": "smoked paprika",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "ground cumin",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "fresh parsley",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped"
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   },
+   {
+    "item": "black pepper",
+    "quantity": 1,
+    "unit": "to-taste"
+   }
+  ],
+  "steps": [
+   "Heat the olive oil in a skillet and saute the onion and bell pepper over medium heat for 6 minutes until soft.",
+   "Add the garlic, smoked paprika, and cumin and cook for 1 minute until fragrant.",
+   "Pour in the chopped tomatoes, season with salt and pepper, and simmer for 8 minutes until slightly thickened.",
+   "Make four wells in the sauce and crack an egg into each one.",
+   "Cover the pan and cook gently for 5-7 minutes until the whites are set but the yolks are still soft.",
+   "Scatter with parsley and serve straight from the pan with bread on the side if desired."
+  ],
+  "nutritionPerServing": {
+   "calories": 310,
+   "proteinG": 17,
+   "carbsG": 17,
+   "fatG": 20,
+   "fiberG": 5,
+   "micronutrients": {
+    "ironMg": 3.0,
+    "potassiumMg": 750,
+    "vitaminCMg": 85,
+    "vitaminAMcg": 200,
+    "folateMcg": 90
+   }
+  },
+  "image": {
+   "alt": "Skillet of baked eggs nestled in rich tomato and pepper sauce, sprinkled with parsley",
+   "keywords": "baked eggs shakshuka tomato sauce skillet breakfast mediterranean",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "overnight-bircher-muesli",
+  "name": "Overnight Bircher Muesli",
+  "cuisine": "european",
+  "mealTimes": [
+   "breakfast",
+   "snack"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 0,
+  "dietTags": [
+   "vegetarian",
+   "high-fiber"
+  ],
+  "allergens": [
+   "dairy",
+   "nuts",
+   "gluten"
+  ],
+  "ingredients": [
+   {
+    "item": "rolled oats",
+    "quantity": 100,
+    "unit": "g"
+   },
+   {
+    "item": "milk",
+    "quantity": 200,
+    "unit": "ml"
+   },
+   {
+    "item": "plain yogurt",
+    "quantity": 100,
+    "unit": "g"
+   },
+   {
+    "item": "apple",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "grated with skin on"
+   },
+   {
+    "item": "honey",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "almonds",
+    "quantity": 20,
+    "unit": "g",
+    "note": "roughly chopped"
+   },
+   {
+    "item": "raisins",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "cinnamon",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "fresh berries",
+    "quantity": 80,
+    "unit": "g",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Combine the rolled oats, milk, yogurt, honey, raisins, and cinnamon in a bowl or jar.",
+   "Grate the apple directly into the mixture and stir well to combine.",
+   "Cover and refrigerate overnight, or for at least 4 hours, so the oats soften fully.",
+   "In the morning, stir and loosen with a splash of milk if the muesli is too thick.",
+   "Divide between two bowls and top with chopped almonds and fresh berries before serving."
+  ],
+  "nutritionPerServing": {
+   "calories": 400,
+   "proteinG": 13,
+   "carbsG": 62,
+   "fatG": 12,
+   "fiberG": 8,
+   "micronutrients": {
+    "calciumMg": 250,
+    "ironMg": 2.2,
+    "potassiumMg": 480,
+    "vitaminCMg": 8
+   }
+  },
+  "image": {
+   "alt": "Glass jar of creamy bircher muesli topped with grated apple, chopped almonds, and fresh berries",
+   "keywords": "bircher muesli overnight oats apple almonds berries jar breakfast",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "chicken-paprikash",
+  "name": "Hungarian Chicken Paprikash",
+  "cuisine": "european",
+  "mealTimes": [
+   "dinner"
+  ],
+  "complexity": "advanced",
+  "servingsBase": 2,
+  "prepTimeMinutes": 20,
+  "cookTimeMinutes": 45,
+  "dietTags": [
+   "high-protein",
+   "halal",
+   "gluten-free"
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "ingredients": [
+   {
+    "item": "chicken thigh",
+    "quantity": 4,
+    "unit": "piece",
+    "note": "bone-in, skin removed"
+   },
+   {
+    "item": "onion",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "finely chopped"
+   },
+   {
+    "item": "sweet hungarian paprika",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "tomato",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "chopped"
+   },
+   {
+    "item": "green bell pepper",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "sliced"
+   },
+   {
+    "item": "chicken stock",
+    "quantity": 300,
+    "unit": "ml"
+   },
+   {
+    "item": "sour cream",
+    "quantity": 100,
+    "unit": "g",
+    "note": "full fat, at room temperature"
+   },
+   {
+    "item": "cornstarch",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "sunflower oil",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "garlic",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "cloves, minced"
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   },
+   {
+    "item": "black pepper",
+    "quantity": 1,
+    "unit": "to-taste"
+   }
+  ],
+  "steps": [
+   "Season the chicken thighs with salt and pepper and brown them in the oil over medium-high heat, about 4 minutes per side; remove and set aside.",
+   "Lower the heat and cook the chopped onions in the same pot for 8-10 minutes until soft and golden.",
+   "Stir in the garlic, then remove the pot from the heat and stir in the paprika so it blooms without burning.",
+   "Add the chopped tomato, sliced pepper, and stock, scraping up the browned bits from the bottom of the pot.",
+   "Return the chicken to the pot, cover, and simmer gently for 30-35 minutes until the chicken is tender and cooked through.",
+   "Whisk the sour cream with the cornstarch and a ladle of the hot sauce to temper it, then stir the mixture back into the pot off the heat.",
+   "Warm through gently without boiling until the sauce is creamy and coats a spoon.",
+   "Taste, adjust the seasoning, and serve over egg noodles, rice, or steamed potatoes."
+  ],
+  "nutritionPerServing": {
+   "calories": 540,
+   "proteinG": 42,
+   "carbsG": 20,
+   "fatG": 33,
+   "fiberG": 4,
+   "micronutrients": {
+    "ironMg": 3.2,
+    "potassiumMg": 950,
+    "vitaminCMg": 60,
+    "vitaminAMcg": 260,
+    "calciumMg": 120
+   }
+  },
+  "image": {
+   "alt": "Chicken thighs simmered in a creamy red paprika sauce, served in a rustic bowl",
+   "keywords": "chicken paprikash hungarian paprika sour cream stew rustic bowl",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "moong-dal-cheela",
+  "name": "Moong Dal Cheela",
+  "cuisine": "indian",
+  "mealTimes": [
+   "breakfast",
+   "snack"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 20,
+  "dietTags": [
+   "vegetarian",
+   "vegan",
+   "gluten-free",
+   "high-protein",
+   "dairy-free"
+  ],
+  "allergens": [],
+  "ingredients": [
+   {
+    "item": "moong dal",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "soaked 4 hours, drained"
+   },
+   {
+    "item": "ginger",
+    "quantity": 1,
+    "unit": "tsp",
+    "note": "roughly chopped"
+   },
+   {
+    "item": "green chilli",
+    "quantity": 1,
+    "unit": "piece"
+   },
+   {
+    "item": "cumin seeds",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "onion",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "finely chopped"
+   },
+   {
+    "item": "coriander leaves",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped"
+   },
+   {
+    "item": "salt",
+    "quantity": 0.75,
+    "unit": "tsp"
+   },
+   {
+    "item": "oil",
+    "quantity": 2,
+    "unit": "tsp",
+    "note": "for greasing the pan"
+   }
+  ],
+  "steps": [
+   "Blend the soaked moong dal with ginger, green chilli, cumin seeds and about half a cup of water into a smooth, pourable batter.",
+   "Stir in the chopped onion, coriander leaves and salt; the batter should be slightly thicker than dosa batter.",
+   "Heat a nonstick tawa on medium flame and grease lightly with oil.",
+   "Pour a ladle of batter in the centre and spread outward in a spiral to form a thin round cheela.",
+   "Drizzle a few drops of oil around the edges and cook 2 to 3 minutes until the base turns golden.",
+   "Flip and cook the other side for 1 to 2 minutes, then repeat with the remaining batter.",
+   "Serve hot with mint chutney or plain curd."
+  ],
+  "nutritionPerServing": {
+   "calories": 280,
+   "proteinG": 16,
+   "carbsG": 40,
+   "fatG": 6,
+   "fiberG": 8,
+   "micronutrients": {
+    "ironMg": 3.2,
+    "potassiumMg": 520,
+    "folateMcg": 210
+   }
+  },
+  "image": {
+   "alt": "Golden moong dal cheelas folded on a plate with green mint chutney on the side",
+   "keywords": "moong dal cheela lentil pancake indian breakfast chutney",
+   "url": null
+  }
+ },
+ {
+  "id": "feta-cheese-salad-bowl",
+  "name": "Feta Cheese Salad Bowl",
+  "cuisine": "indian",
+  "mealTimes": [
+   "lunch",
+   "dinner",
+   "snack"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 0,
+  "dietTags": [
+   "vegetarian",
+   "gluten-free",
+   "low-calorie",
+   "high-fiber"
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "ingredients": [
+   {
+    "item": "cucumber",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "diced"
+   },
+   {
+    "item": "tomato",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "deseeded and diced"
+   },
+   {
+    "item": "boiled chickpeas",
+    "quantity": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "feta cheese",
+    "quantity": 80,
+    "unit": "g",
+    "note": "crumbled"
+   },
+   {
+    "item": "red onion",
+    "quantity": 0.25,
+    "unit": "cup",
+    "note": "thinly sliced"
+   },
+   {
+    "item": "olive oil",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "lemon juice",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "roasted cumin powder",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "black pepper",
+    "quantity": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 0.25,
+    "unit": "tsp",
+    "note": "feta is already salty"
+   },
+   {
+    "item": "coriander leaves",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Add the diced cucumber, tomato, boiled chickpeas and sliced onion to a large mixing bowl.",
+   "Whisk the olive oil, lemon juice, roasted cumin powder, pepper and salt into a quick dressing.",
+   "Pour the dressing over the vegetables and toss gently until evenly coated.",
+   "Crumble the feta cheese over the top and fold in lightly so the cubes stay intact.",
+   "Finish with chopped coriander and serve immediately, chilled if possible."
+  ],
+  "nutritionPerServing": {
+   "calories": 310,
+   "proteinG": 13,
+   "carbsG": 28,
+   "fatG": 16,
+   "fiberG": 8,
+   "micronutrients": {
+    "calciumMg": 260,
+    "vitaminCMg": 24,
+    "potassiumMg": 480,
+    "folateMcg": 140
+   }
+  },
+  "image": {
+   "alt": "Colourful salad bowl with cucumber, tomato, chickpeas and crumbled feta cheese",
+   "keywords": "feta salad bowl chickpea cucumber tomato healthy lunch",
+   "url": null
+  }
+ },
+ {
+  "id": "feta-cheese-toast",
+  "name": "Feta Cheese Toast",
+  "cuisine": "indian",
+  "mealTimes": [
+   "breakfast",
+   "snack"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 6,
+  "dietTags": [
+   "vegetarian",
+   "high-protein"
+  ],
+  "allergens": [
+   "dairy",
+   "gluten"
+  ],
+  "ingredients": [
+   {
+    "item": "whole wheat bread",
+    "quantity": 4,
+    "unit": "piece",
+    "note": "slices"
+   },
+   {
+    "item": "feta cheese",
+    "quantity": 100,
+    "unit": "g",
+    "note": "crumbled"
+   },
+   {
+    "item": "hung curd",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "tomato",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "finely chopped"
+   },
+   {
+    "item": "green chilli",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "finely chopped",
+    "optional": true
+   },
+   {
+    "item": "coriander leaves",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped"
+   },
+   {
+    "item": "chilli flakes",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "black pepper",
+    "quantity": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "butter",
+    "quantity": 2,
+    "unit": "tsp",
+    "note": "for toasting"
+   }
+  ],
+  "steps": [
+   "Mash the crumbled feta with hung curd into a rough, spreadable mixture.",
+   "Fold in the chopped tomato, green chilli, coriander, chilli flakes and black pepper.",
+   "Toast the bread slices on a buttered tawa until golden and crisp on both sides.",
+   "Spread the feta mixture generously over the hot toasts.",
+   "Return the toasts to the pan for a minute so the topping warms through slightly.",
+   "Cut diagonally and serve immediately while crisp."
+  ],
+  "nutritionPerServing": {
+   "calories": 330,
+   "proteinG": 14,
+   "carbsG": 34,
+   "fatG": 15,
+   "fiberG": 5,
+   "micronutrients": {
+    "calciumMg": 320,
+    "ironMg": 2.1,
+    "vitaminAMcg": 110
+   }
+  },
+  "image": {
+   "alt": "Crisp whole wheat toasts topped with herbed feta, chopped tomato and chilli flakes",
+   "keywords": "feta toast whole wheat bread breakfast open sandwich",
+   "url": null
+  }
+ },
+ {
+  "id": "sattu-drink",
+  "name": "Sattu Drink (Sattu Sharbat)",
+  "cuisine": "indian",
+  "mealTimes": [
+   "breakfast",
+   "snack"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 5,
+  "cookTimeMinutes": 0,
+  "dietTags": [
+   "vegetarian",
+   "vegan",
+   "dairy-free",
+   "high-protein",
+   "high-fiber",
+   "low-calorie"
+  ],
+  "allergens": [],
+  "ingredients": [
+   {
+    "item": "sattu",
+    "quantity": 6,
+    "unit": "tbsp",
+    "note": "roasted chana flour"
+   },
+   {
+    "item": "cold water",
+    "quantity": 500,
+    "unit": "ml"
+   },
+   {
+    "item": "lemon juice",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "black salt",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "roasted cumin powder",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "green chilli",
+    "quantity": 0.5,
+    "unit": "piece",
+    "note": "minced",
+    "optional": true
+   },
+   {
+    "item": "mint leaves",
+    "quantity": 8,
+    "unit": "piece",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Whisk the sattu with half a cup of water into a smooth lump-free paste.",
+   "Add the remaining cold water and stir well until fully combined.",
+   "Season with lemon juice, black salt and roasted cumin powder.",
+   "Stir in minced green chilli and torn mint leaves if using.",
+   "Pour into tall glasses over ice and serve immediately, stirring once before drinking."
+  ],
+  "nutritionPerServing": {
+   "calories": 130,
+   "proteinG": 7,
+   "carbsG": 20,
+   "fatG": 2,
+   "fiberG": 5,
+   "micronutrients": {
+    "ironMg": 2.5,
+    "potassiumMg": 310,
+    "vitaminCMg": 10
+   }
+  },
+  "image": {
+   "alt": "Glass of savoury sattu drink garnished with mint and a lemon wedge",
+   "keywords": "sattu sharbat drink bihari protein summer cooler",
+   "url": null
+  }
+ },
+ {
+  "id": "seasoned-veg-salad",
+  "name": "Seasoned Veg Salad",
+  "cuisine": "indian",
+  "mealTimes": [
+   "lunch",
+   "dinner",
+   "snack"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 5,
+  "dietTags": [
+   "vegetarian",
+   "vegan",
+   "gluten-free",
+   "dairy-free",
+   "low-calorie",
+   "high-fiber"
+  ],
+  "allergens": [
+   "mustard"
+  ],
+  "ingredients": [
+   {
+    "item": "carrot",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "grated or julienned"
+   },
+   {
+    "item": "cucumber",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "diced"
+   },
+   {
+    "item": "cabbage",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "finely shredded"
+   },
+   {
+    "item": "bell pepper",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "thinly sliced"
+   },
+   {
+    "item": "oil",
+    "quantity": 2,
+    "unit": "tsp"
+   },
+   {
+    "item": "mustard seeds",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "curry leaves",
+    "quantity": 6,
+    "unit": "piece"
+   },
+   {
+    "item": "green chilli",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "slit"
+   },
+   {
+    "item": "lemon juice",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "peanuts",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "roasted",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Combine the carrot, cucumber, cabbage and bell pepper in a large salad bowl.",
+   "Heat the oil in a small pan and crackle the mustard seeds.",
+   "Add curry leaves and slit green chilli, fry for 20 seconds, then take off the heat.",
+   "Pour the hot tempering over the vegetables and toss well.",
+   "Season with lemon juice and salt, then toss again to coat evenly.",
+   "Top with roasted peanuts if using and serve fresh."
+  ],
+  "nutritionPerServing": {
+   "calories": 120,
+   "proteinG": 3,
+   "carbsG": 13,
+   "fatG": 7,
+   "fiberG": 5,
+   "micronutrients": {
+    "vitaminCMg": 55,
+    "vitaminAMcg": 420,
+    "potassiumMg": 380
+   }
+  },
+  "image": {
+   "alt": "Fresh vegetable salad with carrot, cabbage and cucumber topped with a curry leaf tempering",
+   "keywords": "indian kachumber salad tempered vegetables curry leaves healthy",
+   "url": null
+  }
+ },
+ {
+  "id": "overnight-soaked-oats",
+  "name": "Overnight Soaked Oats",
+  "cuisine": "indian",
+  "mealTimes": [
+   "breakfast"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 0,
+  "dietTags": [
+   "vegetarian",
+   "high-fiber",
+   "high-protein"
+  ],
+  "allergens": [
+   "dairy",
+   "nuts",
+   "gluten"
+  ],
+  "ingredients": [
+   {
+    "item": "rolled oats",
+    "quantity": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "milk",
+    "quantity": 1.5,
+    "unit": "cup"
+   },
+   {
+    "item": "curd",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "plain yogurt"
+   },
+   {
+    "item": "chia seeds",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "honey",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "banana",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "sliced"
+   },
+   {
+    "item": "almonds",
+    "quantity": 8,
+    "unit": "piece",
+    "note": "chopped"
+   },
+   {
+    "item": "cinnamon powder",
+    "quantity": 0.25,
+    "unit": "tsp",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Divide the oats and chia seeds between two jars or bowls.",
+   "Pour in the milk, add the curd and honey, and stir until everything is well mixed.",
+   "Cover the jars and refrigerate overnight, or for at least 6 hours.",
+   "In the morning, stir the oats and loosen with a splash of milk if too thick.",
+   "Top with sliced banana, chopped almonds and a dusting of cinnamon before serving cold."
+  ],
+  "nutritionPerServing": {
+   "calories": 380,
+   "proteinG": 14,
+   "carbsG": 58,
+   "fatG": 11,
+   "fiberG": 8,
+   "micronutrients": {
+    "calciumMg": 320,
+    "potassiumMg": 620,
+    "ironMg": 2.4
+   }
+  },
+  "image": {
+   "alt": "Jar of creamy overnight oats topped with banana slices, almonds and chia seeds",
+   "keywords": "overnight oats jar banana almonds chia healthy breakfast",
+   "url": null
+  }
+ },
+ {
+  "id": "ragi-chilla",
+  "name": "Ragi Chilla",
+  "cuisine": "indian",
+  "mealTimes": [
+   "breakfast",
+   "snack"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 20,
+  "dietTags": [
+   "vegetarian",
+   "vegan",
+   "gluten-free",
+   "dairy-free",
+   "high-fiber",
+   "low-calorie"
+  ],
+  "allergens": [],
+  "ingredients": [
+   {
+    "item": "ragi flour",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "finger millet flour"
+   },
+   {
+    "item": "onion",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "finely chopped"
+   },
+   {
+    "item": "tomato",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "finely chopped"
+   },
+   {
+    "item": "green chilli",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "finely chopped"
+   },
+   {
+    "item": "ginger",
+    "quantity": 1,
+    "unit": "tsp",
+    "note": "grated"
+   },
+   {
+    "item": "cumin seeds",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "coriander leaves",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped"
+   },
+   {
+    "item": "salt",
+    "quantity": 0.75,
+    "unit": "tsp"
+   },
+   {
+    "item": "water",
+    "quantity": 1.25,
+    "unit": "cup"
+   },
+   {
+    "item": "oil",
+    "quantity": 2,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Whisk the ragi flour with water into a smooth, lump-free batter of pouring consistency.",
+   "Mix in the onion, tomato, green chilli, ginger, cumin seeds, coriander and salt.",
+   "Rest the batter for 10 minutes, then stir once more.",
+   "Heat a nonstick tawa on medium and lightly grease with oil.",
+   "Pour a ladle of batter and spread into a thin circle.",
+   "Cook 2 to 3 minutes until the edges lift, flip and cook another 2 minutes.",
+   "Repeat with the remaining batter and serve hot with chutney."
+  ],
+  "nutritionPerServing": {
+   "calories": 260,
+   "proteinG": 6,
+   "carbsG": 48,
+   "fatG": 5,
+   "fiberG": 7,
+   "micronutrients": {
+    "calciumMg": 220,
+    "ironMg": 2.8,
+    "potassiumMg": 280
+   }
+  },
+  "image": {
+   "alt": "Dark brown ragi chilla pancakes with onion and coriander, served with green chutney",
+   "keywords": "ragi chilla finger millet pancake healthy indian breakfast",
+   "url": null
+  }
+ },
+ {
+  "id": "ragi-bajra-roti",
+  "name": "Ragi & Bajra Roti",
+  "cuisine": "indian",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "medium",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 20,
+  "dietTags": [
+   "vegetarian",
+   "vegan",
+   "gluten-free",
+   "dairy-free",
+   "high-fiber"
+  ],
+  "allergens": [],
+  "ingredients": [
+   {
+    "item": "ragi flour",
+    "quantity": 0.75,
+    "unit": "cup"
+   },
+   {
+    "item": "bajra flour",
+    "quantity": 0.75,
+    "unit": "cup",
+    "note": "pearl millet flour"
+   },
+   {
+    "item": "hot water",
+    "quantity": 0.75,
+    "unit": "cup",
+    "note": "adjust as needed"
+   },
+   {
+    "item": "salt",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "carom seeds",
+    "quantity": 0.25,
+    "unit": "tsp",
+    "optional": true
+   },
+   {
+    "item": "ghee",
+    "quantity": 2,
+    "unit": "tsp",
+    "note": "skip for vegan",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Mix the ragi and bajra flours with salt and carom seeds in a wide bowl.",
+   "Add hot water gradually and knead into a soft, pliable dough; millet doughs need warm water to bind.",
+   "Rest the dough covered for 10 minutes, then divide into 6 equal balls.",
+   "Pat or roll each ball between sheets of parchment into a 15 cm disc, dusting with dry flour.",
+   "Cook on a hot tawa for about a minute until spots appear, then flip.",
+   "Press gently with a cloth so the roti puffs, cooking another minute.",
+   "Smear with ghee if using and serve hot with sabzi or dal."
+  ],
+  "nutritionPerServing": {
+   "calories": 300,
+   "proteinG": 8,
+   "carbsG": 58,
+   "fatG": 4,
+   "fiberG": 9,
+   "micronutrients": {
+    "calciumMg": 190,
+    "ironMg": 4.2,
+    "potassiumMg": 320,
+    "folateMcg": 60
+   }
+  },
+  "image": {
+   "alt": "Stack of rustic dark millet rotis made from ragi and bajra flour on a cloth-lined plate",
+   "keywords": "ragi bajra roti millet flatbread gluten free indian",
+   "url": null
+  }
+ },
+ {
+  "id": "dal-tadka",
+  "name": "Dal Tadka",
+  "cuisine": "indian",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 30,
+  "dietTags": [
+   "vegetarian",
+   "gluten-free",
+   "high-protein",
+   "high-fiber"
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "ingredients": [
+   {
+    "item": "toor dal",
+    "quantity": 0.75,
+    "unit": "cup",
+    "note": "rinsed"
+   },
+   {
+    "item": "water",
+    "quantity": 2.5,
+    "unit": "cup"
+   },
+   {
+    "item": "turmeric powder",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "ghee",
+    "quantity": 1.5,
+    "unit": "tbsp"
+   },
+   {
+    "item": "cumin seeds",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "garlic",
+    "quantity": 4,
+    "unit": "piece",
+    "note": "cloves, sliced"
+   },
+   {
+    "item": "dried red chilli",
+    "quantity": 2,
+    "unit": "piece"
+   },
+   {
+    "item": "onion",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "chopped"
+   },
+   {
+    "item": "tomato",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "chopped"
+   },
+   {
+    "item": "red chilli powder",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "coriander leaves",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped"
+   }
+  ],
+  "steps": [
+   "Pressure cook the toor dal with water, turmeric and salt for 4 whistles until soft and mashable.",
+   "Whisk the cooked dal lightly and simmer, adjusting consistency with hot water.",
+   "Heat ghee in a small pan and crackle the cumin seeds.",
+   "Add garlic and dried red chillies; fry until the garlic turns golden.",
+   "Add onion and saute until translucent, then add tomato and chilli powder and cook till soft.",
+   "Pour the sizzling tadka over the simmering dal and cover for 2 minutes.",
+   "Garnish with coriander and serve hot with rice or roti."
+  ],
+  "nutritionPerServing": {
+   "calories": 320,
+   "proteinG": 15,
+   "carbsG": 44,
+   "fatG": 10,
+   "fiberG": 10,
+   "micronutrients": {
+    "ironMg": 3.6,
+    "potassiumMg": 640,
+    "folateMcg": 240
+   }
+  },
+  "image": {
+   "alt": "Bowl of yellow dal tadka topped with a sizzling ghee, garlic and red chilli tempering",
+   "keywords": "dal tadka yellow lentils tempering indian curry bowl",
+   "url": null
+  }
+ },
+ {
+  "id": "palak-paneer",
+  "name": "Palak Paneer",
+  "cuisine": "indian",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "medium",
+  "servingsBase": 2,
+  "prepTimeMinutes": 20,
+  "cookTimeMinutes": 25,
+  "dietTags": [
+   "vegetarian",
+   "gluten-free",
+   "high-protein"
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "ingredients": [
+   {
+    "item": "spinach",
+    "quantity": 300,
+    "unit": "g",
+    "note": "washed, stems trimmed"
+   },
+   {
+    "item": "paneer",
+    "quantity": 200,
+    "unit": "g",
+    "note": "cubed"
+   },
+   {
+    "item": "onion",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "chopped"
+   },
+   {
+    "item": "tomato",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "chopped"
+   },
+   {
+    "item": "garlic",
+    "quantity": 5,
+    "unit": "piece",
+    "note": "cloves"
+   },
+   {
+    "item": "ginger",
+    "quantity": 1,
+    "unit": "tsp",
+    "note": "chopped"
+   },
+   {
+    "item": "green chilli",
+    "quantity": 1,
+    "unit": "piece"
+   },
+   {
+    "item": "cumin seeds",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "garam masala",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "oil",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "fresh cream",
+    "quantity": 2,
+    "unit": "tbsp",
+    "optional": true
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Blanch the spinach in boiling water for 2 minutes, then plunge into ice water to keep it green.",
+   "Blend the blanched spinach with green chilli into a smooth puree.",
+   "Heat oil in a kadhai and crackle the cumin seeds.",
+   "Saute garlic, ginger and onion until golden, then add tomato and cook until soft.",
+   "Pour in the spinach puree, add salt and simmer for 5 minutes on low heat.",
+   "Add the paneer cubes and garam masala, and simmer gently for 3 to 4 minutes.",
+   "Finish with cream if using and serve hot with roti or rice."
+  ],
+  "nutritionPerServing": {
+   "calories": 380,
+   "proteinG": 19,
+   "carbsG": 16,
+   "fatG": 27,
+   "fiberG": 5,
+   "micronutrients": {
+    "calciumMg": 520,
+    "ironMg": 4.5,
+    "vitaminAMcg": 480,
+    "folateMcg": 190
+   }
+  },
+  "image": {
+   "alt": "Creamy green palak paneer curry with soft paneer cubes and a swirl of cream",
+   "keywords": "palak paneer spinach curry indian cottage cheese",
+   "url": null
+  }
+ },
+ {
+  "id": "chana-masala",
+  "name": "Chana Masala",
+  "cuisine": "indian",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "medium",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 35,
+  "dietTags": [
+   "vegetarian",
+   "vegan",
+   "gluten-free",
+   "dairy-free",
+   "high-protein",
+   "high-fiber"
+  ],
+  "allergens": [],
+  "ingredients": [
+   {
+    "item": "chickpeas",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "dried, soaked overnight"
+   },
+   {
+    "item": "onion",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "finely chopped"
+   },
+   {
+    "item": "tomato",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "pureed"
+   },
+   {
+    "item": "ginger garlic paste",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "oil",
+    "quantity": 1.5,
+    "unit": "tbsp"
+   },
+   {
+    "item": "cumin seeds",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "coriander powder",
+    "quantity": 2,
+    "unit": "tsp"
+   },
+   {
+    "item": "red chilli powder",
+    "quantity": 0.75,
+    "unit": "tsp"
+   },
+   {
+    "item": "turmeric powder",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "chana masala powder",
+    "quantity": 2,
+    "unit": "tsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "coriander leaves",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped"
+   },
+   {
+    "item": "lemon juice",
+    "quantity": 1,
+    "unit": "tbsp"
+   }
+  ],
+  "steps": [
+   "Pressure cook the soaked chickpeas with salt and 2.5 cups water for 6 to 7 whistles until tender; reserve the cooking liquid.",
+   "Heat oil in a pan and crackle the cumin seeds.",
+   "Saute the onion until deep golden, then add ginger garlic paste and fry for a minute.",
+   "Add the tomato puree with coriander, chilli and turmeric powders; cook until the oil separates.",
+   "Add the boiled chickpeas with a cup of their liquid and the chana masala powder.",
+   "Simmer for 12 to 15 minutes, mashing a few chickpeas to thicken the gravy.",
+   "Finish with lemon juice and coriander leaves; serve with rice or roti."
+  ],
+  "nutritionPerServing": {
+   "calories": 390,
+   "proteinG": 17,
+   "carbsG": 55,
+   "fatG": 12,
+   "fiberG": 14,
+   "micronutrients": {
+    "ironMg": 5.2,
+    "potassiumMg": 720,
+    "folateMcg": 280,
+    "vitaminCMg": 18
+   }
+  },
+  "image": {
+   "alt": "Rustic bowl of chana masala in a spiced tomato gravy garnished with coriander and lemon",
+   "keywords": "chana masala chickpea curry punjabi chole",
+   "url": null
+  }
+ },
+ {
+  "id": "vegetable-poha",
+  "name": "Vegetable Poha",
+  "cuisine": "indian",
+  "mealTimes": [
+   "breakfast",
+   "snack"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 15,
+  "dietTags": [
+   "vegetarian",
+   "vegan",
+   "gluten-free",
+   "dairy-free",
+   "low-calorie"
+  ],
+  "allergens": [
+   "peanuts",
+   "mustard"
+  ],
+  "ingredients": [
+   {
+    "item": "poha",
+    "quantity": 1.5,
+    "unit": "cup",
+    "note": "thick flattened rice"
+   },
+   {
+    "item": "oil",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "mustard seeds",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "curry leaves",
+    "quantity": 8,
+    "unit": "piece"
+   },
+   {
+    "item": "peanuts",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "raw"
+   },
+   {
+    "item": "onion",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "chopped"
+   },
+   {
+    "item": "green peas",
+    "quantity": 0.25,
+    "unit": "cup"
+   },
+   {
+    "item": "carrot",
+    "quantity": 0.25,
+    "unit": "cup",
+    "note": "finely diced"
+   },
+   {
+    "item": "green chilli",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "chopped"
+   },
+   {
+    "item": "turmeric powder",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 0.75,
+    "unit": "tsp"
+   },
+   {
+    "item": "sugar",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "optional": true
+   },
+   {
+    "item": "lemon juice",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "coriander leaves",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped"
+   }
+  ],
+  "steps": [
+   "Rinse the poha in a colander under running water until soft, then drain and set aside.",
+   "Heat oil in a kadhai, crackle the mustard seeds and fry the peanuts until crunchy.",
+   "Add curry leaves, green chilli and onion; saute until the onion softens.",
+   "Add carrot and peas with a splash of water and cook covered for 3 minutes.",
+   "Stir in turmeric, salt and sugar, then add the drained poha and mix gently.",
+   "Cover and steam on low for 2 minutes so the flavours blend.",
+   "Finish with lemon juice and coriander and serve warm."
+  ],
+  "nutritionPerServing": {
+   "calories": 300,
+   "proteinG": 7,
+   "carbsG": 48,
+   "fatG": 9,
+   "fiberG": 4,
+   "micronutrients": {
+    "ironMg": 3.8,
+    "vitaminCMg": 16,
+    "potassiumMg": 290
+   }
+  },
+  "image": {
+   "alt": "Fluffy yellow poha with green peas, peanuts and curry leaves in a bowl",
+   "keywords": "poha flattened rice indian breakfast peanuts curry leaves",
+   "url": null
+  }
+ },
+ {
+  "id": "idli-sambar",
+  "name": "Idli with Sambar",
+  "cuisine": "indian",
+  "mealTimes": [
+   "breakfast",
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "advanced",
+  "servingsBase": 2,
+  "prepTimeMinutes": 40,
+  "cookTimeMinutes": 45,
+  "dietTags": [
+   "vegetarian",
+   "vegan",
+   "gluten-free",
+   "dairy-free",
+   "high-fiber"
+  ],
+  "allergens": [
+   "mustard"
+  ],
+  "ingredients": [
+   {
+    "item": "idli rice",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "soaked 6 hours"
+   },
+   {
+    "item": "urad dal",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "soaked 6 hours"
+   },
+   {
+    "item": "fenugreek seeds",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "note": "soaked with the dal"
+   },
+   {
+    "item": "salt",
+    "quantity": 1.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "toor dal",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "for sambar"
+   },
+   {
+    "item": "tamarind",
+    "quantity": 1,
+    "unit": "tbsp",
+    "note": "soaked in warm water"
+   },
+   {
+    "item": "sambar powder",
+    "quantity": 1.5,
+    "unit": "tbsp"
+   },
+   {
+    "item": "mixed vegetables",
+    "quantity": 1.5,
+    "unit": "cup",
+    "note": "drumstick, pumpkin, carrot, shallots"
+   },
+   {
+    "item": "turmeric powder",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "oil",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "mustard seeds",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "curry leaves",
+    "quantity": 8,
+    "unit": "piece"
+   },
+   {
+    "item": "dried red chilli",
+    "quantity": 2,
+    "unit": "piece"
+   }
+  ],
+  "steps": [
+   "Grind the soaked urad dal and fenugreek to a fluffy batter, then grind the rice coarsely and combine both with salt.",
+   "Ferment the batter in a warm place for 8 to 12 hours until doubled and airy.",
+   "Grease idli moulds, fill three-quarters with batter and steam for 12 minutes; rest 2 minutes before unmoulding.",
+   "For the sambar, pressure cook toor dal with turmeric until completely soft, then mash.",
+   "Simmer the mixed vegetables in tamarind water with sambar powder and salt until tender.",
+   "Add the mashed dal and simmer the sambar for 10 minutes to thicken.",
+   "Temper mustard seeds, dried red chillies and curry leaves in hot oil and pour over the sambar.",
+   "Serve the hot idlis submerged in sambar with coconut chutney on the side."
+  ],
+  "nutritionPerServing": {
+   "calories": 420,
+   "proteinG": 16,
+   "carbsG": 78,
+   "fatG": 6,
+   "fiberG": 11,
+   "micronutrients": {
+    "ironMg": 4.1,
+    "potassiumMg": 680,
+    "folateMcg": 220,
+    "vitaminCMg": 20
+   }
+  },
+  "image": {
+   "alt": "Soft white steamed idlis served in a bowl of hot vegetable sambar with curry leaves",
+   "keywords": "idli sambar south indian breakfast steamed rice cakes lentil stew",
+   "url": null
+  }
+ },
+ {
+  "id": "besan-chilla",
+  "name": "Besan Chilla",
+  "cuisine": "indian",
+  "mealTimes": [
+   "breakfast",
+   "snack"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 15,
+  "dietTags": [
+   "vegetarian",
+   "vegan",
+   "gluten-free",
+   "dairy-free",
+   "high-protein",
+   "low-calorie"
+  ],
+  "allergens": [],
+  "ingredients": [
+   {
+    "item": "besan",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "gram flour"
+   },
+   {
+    "item": "water",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "adjust for pouring consistency"
+   },
+   {
+    "item": "onion",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "finely chopped"
+   },
+   {
+    "item": "tomato",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "finely chopped"
+   },
+   {
+    "item": "green chilli",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "finely chopped"
+   },
+   {
+    "item": "carom seeds",
+    "quantity": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "turmeric powder",
+    "quantity": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "red chilli powder",
+    "quantity": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 0.75,
+    "unit": "tsp"
+   },
+   {
+    "item": "coriander leaves",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped"
+   },
+   {
+    "item": "oil",
+    "quantity": 2,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Whisk the besan with water into a smooth, lump-free batter.",
+   "Stir in the onion, tomato, green chilli, carom seeds, spices, salt and coriander.",
+   "Heat a nonstick tawa on medium and grease lightly with oil.",
+   "Pour a ladle of batter and spread into a thin round chilla.",
+   "Cook 2 to 3 minutes until golden underneath, drizzle a little oil, flip and cook 2 more minutes.",
+   "Repeat with remaining batter and serve hot with green chutney or ketchup."
+  ],
+  "nutritionPerServing": {
+   "calories": 260,
+   "proteinG": 12,
+   "carbsG": 34,
+   "fatG": 8,
+   "fiberG": 6,
+   "micronutrients": {
+    "ironMg": 3,
+    "folateMcg": 180,
+    "potassiumMg": 420
+   }
+  },
+  "image": {
+   "alt": "Thin golden besan chilla with vegetables served folded with green chutney",
+   "keywords": "besan chilla gram flour pancake savoury indian breakfast",
+   "url": null
+  }
+ },
+ {
+  "id": "curd-rice",
+  "name": "Curd Rice",
+  "cuisine": "indian",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 20,
+  "dietTags": [
+   "vegetarian",
+   "gluten-free",
+   "low-calorie"
+  ],
+  "allergens": [
+   "dairy",
+   "mustard"
+  ],
+  "ingredients": [
+   {
+    "item": "rice",
+    "quantity": 0.75,
+    "unit": "cup",
+    "note": "short grain, cooked soft"
+   },
+   {
+    "item": "curd",
+    "quantity": 1.5,
+    "unit": "cup",
+    "note": "fresh, whisked"
+   },
+   {
+    "item": "milk",
+    "quantity": 0.25,
+    "unit": "cup",
+    "note": "keeps it from turning sour"
+   },
+   {
+    "item": "salt",
+    "quantity": 0.75,
+    "unit": "tsp"
+   },
+   {
+    "item": "oil",
+    "quantity": 2,
+    "unit": "tsp"
+   },
+   {
+    "item": "mustard seeds",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "urad dal",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "curry leaves",
+    "quantity": 8,
+    "unit": "piece"
+   },
+   {
+    "item": "ginger",
+    "quantity": 1,
+    "unit": "tsp",
+    "note": "finely chopped"
+   },
+   {
+    "item": "green chilli",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "chopped"
+   },
+   {
+    "item": "pomegranate seeds",
+    "quantity": 2,
+    "unit": "tbsp",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Cook the rice until very soft, then mash lightly and let it cool to room temperature.",
+   "Mix in the whisked curd, milk and salt until creamy.",
+   "Heat oil in a small pan and crackle the mustard seeds.",
+   "Add urad dal, curry leaves, ginger and green chilli; fry until the dal turns golden.",
+   "Pour the tempering over the curd rice and mix through.",
+   "Top with pomegranate seeds and serve at room temperature or chilled with pickle."
+  ],
+  "nutritionPerServing": {
+   "calories": 330,
+   "proteinG": 10,
+   "carbsG": 52,
+   "fatG": 9,
+   "fiberG": 2,
+   "micronutrients": {
+    "calciumMg": 280,
+    "potassiumMg": 380
+   }
+  },
+  "image": {
+   "alt": "Creamy south indian curd rice topped with a mustard seed and curry leaf tempering and pomegranate",
+   "keywords": "curd rice thayir sadam yogurt rice south indian comfort food",
+   "url": null
+  }
+ },
+ {
+  "id": "moong-dal-khichdi",
+  "name": "Moong Dal Khichdi",
+  "cuisine": "indian",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 25,
+  "dietTags": [
+   "vegetarian",
+   "gluten-free",
+   "high-protein",
+   "high-fiber"
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "ingredients": [
+   {
+    "item": "rice",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "rinsed"
+   },
+   {
+    "item": "moong dal",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "yellow split, rinsed"
+   },
+   {
+    "item": "water",
+    "quantity": 3.5,
+    "unit": "cup"
+   },
+   {
+    "item": "ghee",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "cumin seeds",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "ginger",
+    "quantity": 1,
+    "unit": "tsp",
+    "note": "grated"
+   },
+   {
+    "item": "turmeric powder",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "asafoetida",
+    "quantity": 1,
+    "unit": "pinch"
+   },
+   {
+    "item": "mixed vegetables",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "carrot, peas, beans",
+    "optional": true
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Heat ghee in a pressure cooker and crackle the cumin seeds with asafoetida.",
+   "Add grated ginger and saute for 30 seconds until fragrant.",
+   "Add the rinsed rice, moong dal and mixed vegetables; stir for a minute.",
+   "Add water, turmeric and salt, and pressure cook for 4 whistles.",
+   "Let the pressure release naturally, then stir; the khichdi should be soft and porridge-like.",
+   "Adjust consistency with hot water, top with extra ghee and serve with curd or pickle."
+  ],
+  "nutritionPerServing": {
+   "calories": 360,
+   "proteinG": 14,
+   "carbsG": 58,
+   "fatG": 9,
+   "fiberG": 8,
+   "micronutrients": {
+    "ironMg": 2.9,
+    "potassiumMg": 480,
+    "folateMcg": 190,
+    "vitaminAMcg": 260
+   }
+  },
+  "image": {
+   "alt": "Comforting bowl of soft yellow moong dal khichdi with vegetables and a spoon of ghee",
+   "keywords": "moong dal khichdi rice lentil one pot indian comfort food",
+   "url": null
+  }
+ },
+ {
+  "id": "sprouts-salad",
+  "name": "Moong Sprouts Salad",
+  "cuisine": "indian",
+  "mealTimes": [
+   "breakfast",
+   "snack",
+   "lunch"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 5,
+  "dietTags": [
+   "vegetarian",
+   "vegan",
+   "gluten-free",
+   "dairy-free",
+   "high-protein",
+   "high-fiber",
+   "low-calorie"
+  ],
+  "allergens": [],
+  "ingredients": [
+   {
+    "item": "moong sprouts",
+    "quantity": 2,
+    "unit": "cup",
+    "note": "sprouted 2 days"
+   },
+   {
+    "item": "onion",
+    "quantity": 0.25,
+    "unit": "cup",
+    "note": "finely chopped"
+   },
+   {
+    "item": "tomato",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "finely chopped"
+   },
+   {
+    "item": "cucumber",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "diced"
+   },
+   {
+    "item": "green chilli",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "finely chopped"
+   },
+   {
+    "item": "chaat masala",
+    "quantity": 0.75,
+    "unit": "tsp"
+   },
+   {
+    "item": "roasted cumin powder",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "lemon juice",
+    "quantity": 1.5,
+    "unit": "tbsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "coriander leaves",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped"
+   }
+  ],
+  "steps": [
+   "Steam or blanch the moong sprouts for 3 to 4 minutes so they stay crunchy but lose rawness; cool completely.",
+   "Combine the sprouts with onion, tomato, cucumber and green chilli in a bowl.",
+   "Sprinkle chaat masala, roasted cumin powder and salt over the salad.",
+   "Add lemon juice and toss everything well.",
+   "Garnish with coriander leaves and serve fresh."
+  ],
+  "nutritionPerServing": {
+   "calories": 150,
+   "proteinG": 9,
+   "carbsG": 26,
+   "fatG": 1,
+   "fiberG": 8,
+   "micronutrients": {
+    "ironMg": 2.2,
+    "vitaminCMg": 30,
+    "folateMcg": 160,
+    "potassiumMg": 420
+   }
+  },
+  "image": {
+   "alt": "Bowl of crunchy moong bean sprouts salad with tomato, cucumber, onion and lemon",
+   "keywords": "moong sprouts salad healthy indian protein chaat",
+   "url": null
+  }
+ },
+ {
+  "id": "paneer-bhurji",
+  "name": "Paneer Bhurji",
+  "cuisine": "indian",
+  "mealTimes": [
+   "breakfast",
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 15,
+  "dietTags": [
+   "vegetarian",
+   "gluten-free",
+   "high-protein",
+   "low-calorie"
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "ingredients": [
+   {
+    "item": "paneer",
+    "quantity": 200,
+    "unit": "g",
+    "note": "crumbled"
+   },
+   {
+    "item": "oil",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "cumin seeds",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "onion",
+    "quantity": 0.75,
+    "unit": "cup",
+    "note": "finely chopped"
+   },
+   {
+    "item": "green chilli",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "chopped"
+   },
+   {
+    "item": "ginger",
+    "quantity": 1,
+    "unit": "tsp",
+    "note": "grated"
+   },
+   {
+    "item": "tomato",
+    "quantity": 0.75,
+    "unit": "cup",
+    "note": "finely chopped"
+   },
+   {
+    "item": "turmeric powder",
+    "quantity": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "red chilli powder",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "garam masala",
+    "quantity": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 0.75,
+    "unit": "tsp"
+   },
+   {
+    "item": "coriander leaves",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped"
+   }
+  ],
+  "steps": [
+   "Heat oil in a pan and crackle the cumin seeds.",
+   "Saute the onion, green chilli and ginger until the onion turns light golden.",
+   "Add the tomato with turmeric, red chilli powder and salt; cook until soft and jammy.",
+   "Fold in the crumbled paneer and cook on medium for 2 to 3 minutes, stirring gently.",
+   "Sprinkle garam masala and toss once more.",
+   "Garnish with coriander and serve hot with roti or toast."
+  ],
+  "nutritionPerServing": {
+   "calories": 320,
+   "proteinG": 18,
+   "carbsG": 11,
+   "fatG": 23,
+   "fiberG": 3,
+   "micronutrients": {
+    "calciumMg": 480,
+    "vitaminCMg": 15,
+    "vitaminAMcg": 150
+   }
+  },
+  "image": {
+   "alt": "Skillet of scrambled paneer bhurji with onion, tomato and fresh coriander",
+   "keywords": "paneer bhurji scrambled cottage cheese indian high protein",
+   "url": null
+  }
+ },
+ {
+  "id": "masala-oats",
+  "name": "Masala Oats",
+  "cuisine": "indian",
+  "mealTimes": [
+   "breakfast",
+   "snack"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 12,
+  "dietTags": [
+   "vegetarian",
+   "vegan",
+   "dairy-free",
+   "high-fiber",
+   "low-calorie"
+  ],
+  "allergens": [
+   "gluten",
+   "mustard"
+  ],
+  "ingredients": [
+   {
+    "item": "rolled oats",
+    "quantity": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "oil",
+    "quantity": 2,
+    "unit": "tsp"
+   },
+   {
+    "item": "mustard seeds",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "cumin seeds",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "curry leaves",
+    "quantity": 6,
+    "unit": "piece"
+   },
+   {
+    "item": "onion",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "chopped"
+   },
+   {
+    "item": "carrot",
+    "quantity": 0.25,
+    "unit": "cup",
+    "note": "finely diced"
+   },
+   {
+    "item": "green peas",
+    "quantity": 0.25,
+    "unit": "cup"
+   },
+   {
+    "item": "tomato",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "chopped"
+   },
+   {
+    "item": "turmeric powder",
+    "quantity": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "red chilli powder",
+    "quantity": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 0.75,
+    "unit": "tsp"
+   },
+   {
+    "item": "water",
+    "quantity": 2,
+    "unit": "cup"
+   },
+   {
+    "item": "lemon juice",
+    "quantity": 1,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Dry roast the oats in a pan for 2 minutes until lightly fragrant; set aside.",
+   "Heat oil in the same pan, crackle the mustard and cumin seeds, then add curry leaves.",
+   "Saute the onion until soft, then add carrot, peas and tomato and cook 3 minutes.",
+   "Stir in turmeric, chilli powder and salt.",
+   "Add water and bring to a boil, then tip in the roasted oats.",
+   "Simmer 3 to 4 minutes, stirring, until the oats are cooked and slightly porridgy.",
+   "Finish with lemon juice and serve hot."
+  ],
+  "nutritionPerServing": {
+   "calories": 240,
+   "proteinG": 8,
+   "carbsG": 38,
+   "fatG": 7,
+   "fiberG": 6,
+   "micronutrients": {
+    "ironMg": 2.6,
+    "vitaminAMcg": 240,
+    "potassiumMg": 340
+   }
+  },
+  "image": {
+   "alt": "Savoury masala oats porridge with carrots, peas and curry leaves in a bowl",
+   "keywords": "masala oats savoury porridge indian vegetables healthy",
+   "url": null
+  }
+ },
+ {
+  "id": "home-style-chicken-curry",
+  "name": "Home-Style Chicken Curry",
+  "cuisine": "indian",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "advanced",
+  "servingsBase": 2,
+  "prepTimeMinutes": 25,
+  "cookTimeMinutes": 40,
+  "dietTags": [
+   "halal",
+   "gluten-free",
+   "dairy-free",
+   "high-protein"
+  ],
+  "allergens": [],
+  "ingredients": [
+   {
+    "item": "chicken",
+    "quantity": 500,
+    "unit": "g",
+    "note": "bone-in, curry cut"
+   },
+   {
+    "item": "onion",
+    "quantity": 1.5,
+    "unit": "cup",
+    "note": "thinly sliced"
+   },
+   {
+    "item": "tomato",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "pureed"
+   },
+   {
+    "item": "ginger garlic paste",
+    "quantity": 1.5,
+    "unit": "tbsp"
+   },
+   {
+    "item": "curd",
+    "quantity": 3,
+    "unit": "tbsp",
+    "note": "whisked, for marination",
+    "optional": true
+   },
+   {
+    "item": "oil",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "bay leaf",
+    "quantity": 1,
+    "unit": "piece"
+   },
+   {
+    "item": "cinnamon",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "2.5 cm stick"
+   },
+   {
+    "item": "green cardamom",
+    "quantity": 3,
+    "unit": "piece"
+   },
+   {
+    "item": "cloves",
+    "quantity": 3,
+    "unit": "piece"
+   },
+   {
+    "item": "coriander powder",
+    "quantity": 2,
+    "unit": "tsp"
+   },
+   {
+    "item": "red chilli powder",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "turmeric powder",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "garam masala",
+    "quantity": 0.75,
+    "unit": "tsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 1.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "coriander leaves",
+    "quantity": 3,
+    "unit": "tbsp",
+    "note": "chopped"
+   }
+  ],
+  "steps": [
+   "Marinate the chicken with half the ginger garlic paste, turmeric, half the chilli powder and salt for 30 minutes; add curd for a richer gravy if using.",
+   "Heat oil in a heavy kadhai and bloom the bay leaf, cinnamon, cardamom and cloves for 30 seconds.",
+   "Add the sliced onions and fry patiently on medium until deep golden brown, about 12 minutes.",
+   "Add the remaining ginger garlic paste and fry for a minute, then add the tomato puree with coriander powder and remaining chilli powder.",
+   "Cook the masala until the oil separates at the edges.",
+   "Add the marinated chicken and sear on high for 5 minutes, coating it in the masala.",
+   "Add 1 cup hot water, cover and simmer 20 to 25 minutes until the chicken is tender.",
+   "Finish with garam masala and coriander leaves; rest 5 minutes before serving with rice or roti."
+  ],
+  "nutritionPerServing": {
+   "calories": 460,
+   "proteinG": 40,
+   "carbsG": 16,
+   "fatG": 26,
+   "fiberG": 4,
+   "micronutrients": {
+    "ironMg": 3.4,
+    "potassiumMg": 720,
+    "vitaminCMg": 14
+   }
+  },
+  "image": {
+   "alt": "Rustic bowl of home-style chicken curry with bone-in pieces in a rich onion tomato gravy",
+   "keywords": "indian chicken curry desi gravy home style masala",
+   "url": null
+  }
+ },
+ {
+  "id": "miso-soup-with-tofu",
+  "name": "Miso Soup with Tofu and Wakame",
+  "cuisine": "japanese",
+  "mealTimes": [
+   "breakfast",
+   "dinner"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 5,
+  "cookTimeMinutes": 10,
+  "dietTags": [
+   "dairy-free",
+   "low-calorie"
+  ],
+  "allergens": [
+   "soy",
+   "fish"
+  ],
+  "ingredients": [
+   {
+    "item": "dashi stock",
+    "quantity": 500,
+    "unit": "ml",
+    "note": "made from kombu and bonito flakes"
+   },
+   {
+    "item": "miso paste",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "white or awase miso"
+   },
+   {
+    "item": "silken tofu",
+    "quantity": 150,
+    "unit": "g",
+    "note": "cut into 1 cm cubes"
+   },
+   {
+    "item": "dried wakame seaweed",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "spring onion",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "thinly sliced"
+   }
+  ],
+  "steps": [
+   "Soak the dried wakame in a small bowl of water for 5 minutes, then drain.",
+   "Bring the dashi stock to a gentle simmer in a saucepan over medium heat.",
+   "Add the tofu cubes and rehydrated wakame and simmer gently for 2 minutes.",
+   "Turn the heat to low, place the miso paste in a ladle and dissolve it into the soup; do not let it boil after adding miso.",
+   "Ladle into bowls, top with sliced spring onion and serve hot."
+  ],
+  "nutritionPerServing": {
+   "calories": 90,
+   "proteinG": 6,
+   "carbsG": 8,
+   "fatG": 4,
+   "fiberG": 1.5,
+   "micronutrients": {
+    "calciumMg": 120,
+    "potassiumMg": 260,
+    "ironMg": 1.2,
+    "folateMcg": 30
+   }
+  },
+  "image": {
+   "alt": "Steaming bowl of miso soup with cubes of silken tofu, wakame seaweed and sliced spring onion",
+   "keywords": "miso soup tofu wakame japanese bowl steam",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "teriyaki-chicken",
+  "name": "Classic Teriyaki Chicken",
+  "cuisine": "japanese",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 15,
+  "dietTags": [
+   "high-protein",
+   "dairy-free",
+   "halal"
+  ],
+  "allergens": [
+   "soy",
+   "gluten"
+  ],
+  "ingredients": [
+   {
+    "item": "chicken thigh",
+    "quantity": 400,
+    "unit": "g",
+    "note": "boneless, skin-on or skinless"
+   },
+   {
+    "item": "soy sauce",
+    "quantity": 3,
+    "unit": "tbsp"
+   },
+   {
+    "item": "mirin",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "sake",
+    "quantity": 2,
+    "unit": "tbsp",
+    "optional": true
+   },
+   {
+    "item": "sugar",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "vegetable oil",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "steamed rice",
+    "quantity": 1.5,
+    "unit": "cup",
+    "note": "cooked, for serving"
+   },
+   {
+    "item": "spring onion",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "sliced, for garnish",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Mix the soy sauce, mirin, sake and sugar in a small bowl until the sugar dissolves.",
+   "Pat the chicken dry and prick the skin lightly with a fork so the sauce penetrates.",
+   "Heat the oil in a frying pan over medium heat and cook the chicken skin-side down for 5-6 minutes until golden.",
+   "Flip the chicken, cover, and cook for another 4-5 minutes until cooked through.",
+   "Wipe excess fat from the pan, pour in the sauce and simmer for 2-3 minutes, turning the chicken to glaze it as the sauce thickens.",
+   "Slice the chicken, spoon the glaze over the top and serve with steamed rice and spring onion."
+  ],
+  "nutritionPerServing": {
+   "calories": 420,
+   "proteinG": 35,
+   "carbsG": 28,
+   "fatG": 17,
+   "fiberG": 1,
+   "micronutrients": {
+    "ironMg": 1.8,
+    "potassiumMg": 420
+   }
+  },
+  "image": {
+   "alt": "Glazed teriyaki chicken slices with glossy sauce served over steamed white rice",
+   "keywords": "teriyaki chicken glaze rice japanese dish",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "vegetable-yakisoba",
+  "name": "Vegetable Yakisoba Stir-Fried Noodles",
+  "cuisine": "japanese",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "medium",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 10,
+  "dietTags": [
+   "vegetarian",
+   "dairy-free",
+   "high-fiber"
+  ],
+  "allergens": [
+   "gluten",
+   "soy",
+   "sesame"
+  ],
+  "ingredients": [
+   {
+    "item": "yakisoba noodles",
+    "quantity": 300,
+    "unit": "g",
+    "note": "fresh or pre-steamed"
+   },
+   {
+    "item": "cabbage",
+    "quantity": 2,
+    "unit": "cup",
+    "note": "roughly chopped"
+   },
+   {
+    "item": "carrot",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "cut into thin strips"
+   },
+   {
+    "item": "shiitake mushrooms",
+    "quantity": 100,
+    "unit": "g",
+    "note": "sliced"
+   },
+   {
+    "item": "bean sprouts",
+    "quantity": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "soy sauce",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "worcestershire sauce",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "or yakisoba sauce"
+   },
+   {
+    "item": "sesame oil",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "toasted sesame seeds",
+    "quantity": 1,
+    "unit": "tsp",
+    "optional": true
+   },
+   {
+    "item": "pickled red ginger",
+    "quantity": 1,
+    "unit": "tbsp",
+    "note": "beni shoga, for garnish",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Loosen the yakisoba noodles under warm running water and drain well.",
+   "Whisk the soy sauce and worcestershire sauce together to make the stir-fry sauce.",
+   "Heat the sesame oil in a large wok over high heat and stir-fry the carrot and mushrooms for 2 minutes.",
+   "Add the cabbage and bean sprouts and stir-fry for another 2 minutes until just tender.",
+   "Add the noodles and sauce and toss everything together for 2-3 minutes until the noodles are coated and lightly charred.",
+   "Serve topped with sesame seeds and pickled red ginger."
+  ],
+  "nutritionPerServing": {
+   "calories": 380,
+   "proteinG": 12,
+   "carbsG": 62,
+   "fatG": 10,
+   "fiberG": 6,
+   "micronutrients": {
+    "vitaminCMg": 35,
+    "vitaminAMcg": 350,
+    "potassiumMg": 520,
+    "ironMg": 2.4,
+    "folateMcg": 80
+   }
+  },
+  "image": {
+   "alt": "Wok-fried yakisoba noodles tossed with cabbage, carrots, mushrooms and sesame seeds",
+   "keywords": "yakisoba vegetable noodles stir fry wok japanese",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "salmon-onigiri",
+  "name": "Salmon Onigiri Rice Balls",
+  "cuisine": "japanese",
+  "mealTimes": [
+   "snack",
+   "lunch"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 25,
+  "dietTags": [
+   "dairy-free",
+   "gluten-free"
+  ],
+  "allergens": [
+   "fish"
+  ],
+  "ingredients": [
+   {
+    "item": "japanese short-grain rice",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "rinsed until water runs clear"
+   },
+   {
+    "item": "water",
+    "quantity": 300,
+    "unit": "ml"
+   },
+   {
+    "item": "salmon fillet",
+    "quantity": 100,
+    "unit": "g"
+   },
+   {
+    "item": "salt",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "nori sheets",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "cut into strips"
+   }
+  ],
+  "steps": [
+   "Cook the rinsed rice with the water in a rice cooker or covered saucepan until tender, then let it rest for 10 minutes.",
+   "Season the salmon with a pinch of salt and grill or pan-fry for 3-4 minutes per side until cooked, then flake with a fork.",
+   "Wet your hands with water and rub a little salt on your palms to stop the rice sticking.",
+   "Scoop a portion of warm rice into your hand, press a spoonful of flaked salmon into the center and cover it with more rice.",
+   "Gently press and rotate the rice into a firm triangle shape.",
+   "Wrap each onigiri with a strip of nori and serve warm or at room temperature."
+  ],
+  "nutritionPerServing": {
+   "calories": 300,
+   "proteinG": 15,
+   "carbsG": 42,
+   "fatG": 7,
+   "fiberG": 1.5,
+   "micronutrients": {
+    "potassiumMg": 340,
+    "ironMg": 1.1
+   }
+  },
+  "image": {
+   "alt": "Triangle-shaped onigiri rice balls wrapped in nori with flaked grilled salmon filling",
+   "keywords": "onigiri rice ball nori salmon japanese snack",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "tamagoyaki",
+  "name": "Tamagoyaki Rolled Omelette",
+  "cuisine": "japanese",
+  "mealTimes": [
+   "breakfast",
+   "snack"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 5,
+  "cookTimeMinutes": 10,
+  "dietTags": [
+   "vegetarian",
+   "dairy-free",
+   "low-calorie",
+   "high-protein"
+  ],
+  "allergens": [
+   "egg",
+   "soy",
+   "gluten"
+  ],
+  "ingredients": [
+   {
+    "item": "eggs",
+    "quantity": 4,
+    "unit": "piece"
+   },
+   {
+    "item": "soy sauce",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "mirin",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "sugar",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "vegetable oil",
+    "quantity": 1,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Whisk the eggs with the soy sauce, mirin and sugar until just combined, avoiding too much foam.",
+   "Heat a lightly oiled rectangular or small frying pan over medium heat.",
+   "Pour in a thin layer of egg, let it set almost fully, then roll it toward one end of the pan.",
+   "Oil the empty part of the pan, pour in another thin layer, lifting the roll so the egg flows underneath, then roll again around the first roll.",
+   "Repeat until all the egg is used and the roll is golden on the outside.",
+   "Rest the roll for 2 minutes, slice into thick pieces and serve."
+  ],
+  "nutritionPerServing": {
+   "calories": 190,
+   "proteinG": 13,
+   "carbsG": 5,
+   "fatG": 13,
+   "fiberG": 0,
+   "micronutrients": {
+    "vitaminAMcg": 160,
+    "ironMg": 1.8,
+    "folateMcg": 45
+   }
+  },
+  "image": {
+   "alt": "Sliced golden tamagoyaki rolled omelette pieces arranged on a small plate",
+   "keywords": "tamagoyaki japanese rolled omelette egg breakfast",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "chicken-katsu-curry",
+  "name": "Chicken Katsu Curry",
+  "cuisine": "japanese",
+  "mealTimes": [
+   "dinner"
+  ],
+  "complexity": "advanced",
+  "servingsBase": 2,
+  "prepTimeMinutes": 25,
+  "cookTimeMinutes": 40,
+  "dietTags": [
+   "high-protein",
+   "dairy-free",
+   "halal"
+  ],
+  "allergens": [
+   "gluten",
+   "egg",
+   "soy"
+  ],
+  "ingredients": [
+   {
+    "item": "chicken breast",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "butterflied and lightly pounded"
+   },
+   {
+    "item": "plain flour",
+    "quantity": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "eggs",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "beaten"
+   },
+   {
+    "item": "panko breadcrumbs",
+    "quantity": 1.5,
+    "unit": "cup"
+   },
+   {
+    "item": "vegetable oil",
+    "quantity": 200,
+    "unit": "ml",
+    "note": "for shallow frying"
+   },
+   {
+    "item": "onion",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "sliced"
+   },
+   {
+    "item": "carrot",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "chopped"
+   },
+   {
+    "item": "potato",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "diced"
+   },
+   {
+    "item": "curry powder",
+    "quantity": 1.5,
+    "unit": "tbsp"
+   },
+   {
+    "item": "plain flour",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "for the curry roux"
+   },
+   {
+    "item": "soy sauce",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "chicken stock",
+    "quantity": 500,
+    "unit": "ml"
+   },
+   {
+    "item": "steamed rice",
+    "quantity": 1.5,
+    "unit": "cup",
+    "note": "cooked, for serving"
+   }
+  ],
+  "steps": [
+   "Saute the onion, carrot and potato in a tablespoon of oil over medium heat for 5 minutes until the onion softens.",
+   "Stir in 2 tablespoons of flour and the curry powder and cook for 1 minute to make a roux.",
+   "Gradually whisk in the chicken stock and soy sauce, then simmer for 15-20 minutes until the vegetables are tender and the sauce is thick; keep warm.",
+   "Season the chicken, then coat each piece in flour, dip in beaten egg and press firmly into the panko breadcrumbs.",
+   "Heat the oil to 170 C and shallow-fry the chicken for 3-4 minutes per side until deep golden and cooked through.",
+   "Drain the katsu on a rack, rest for 2 minutes, then slice into strips.",
+   "Plate the rice, arrange the sliced katsu alongside and ladle the curry sauce over the top."
+  ],
+  "nutritionPerServing": {
+   "calories": 650,
+   "proteinG": 38,
+   "carbsG": 70,
+   "fatG": 24,
+   "fiberG": 5,
+   "micronutrients": {
+    "ironMg": 3.2,
+    "potassiumMg": 780,
+    "vitaminAMcg": 320,
+    "vitaminCMg": 12
+   }
+  },
+  "image": {
+   "alt": "Crispy sliced chicken katsu over rice with rich Japanese curry sauce and vegetables",
+   "keywords": "chicken katsu curry panko rice japanese sauce",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "edamame-with-sea-salt",
+  "name": "Steamed Edamame with Sea Salt",
+  "cuisine": "japanese",
+  "mealTimes": [
+   "snack"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 2,
+  "cookTimeMinutes": 6,
+  "dietTags": [
+   "vegan",
+   "vegetarian",
+   "gluten-free",
+   "dairy-free",
+   "high-protein",
+   "high-fiber",
+   "low-calorie",
+   "halal"
+  ],
+  "allergens": [
+   "soy"
+  ],
+  "ingredients": [
+   {
+    "item": "edamame pods",
+    "quantity": 300,
+    "unit": "g",
+    "note": "fresh or frozen"
+   },
+   {
+    "item": "sea salt",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "water",
+    "quantity": 1000,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Bring the water to a rolling boil in a large saucepan.",
+   "Add the edamame pods and boil for 4-5 minutes until the beans are tender but still bright green.",
+   "Drain the pods well in a colander.",
+   "Toss the hot pods with the sea salt in a bowl and serve warm, squeezing the beans out of the pods to eat."
+  ],
+  "nutritionPerServing": {
+   "calories": 120,
+   "proteinG": 11,
+   "carbsG": 9,
+   "fatG": 5,
+   "fiberG": 5,
+   "micronutrients": {
+    "folateMcg": 240,
+    "ironMg": 2.3,
+    "potassiumMg": 430,
+    "calciumMg": 60,
+    "vitaminCMg": 6
+   }
+  },
+  "image": {
+   "alt": "Bowl of bright green steamed edamame pods sprinkled with flaky sea salt",
+   "keywords": "edamame pods sea salt bowl japanese snack",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "salmon-teriyaki-bowl",
+  "name": "Salmon Teriyaki Rice Bowl",
+  "cuisine": "japanese",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "medium",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 20,
+  "dietTags": [
+   "high-protein",
+   "dairy-free"
+  ],
+  "allergens": [
+   "fish",
+   "soy",
+   "gluten",
+   "sesame"
+  ],
+  "ingredients": [
+   {
+    "item": "salmon fillet",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "about 150 g each, skin on"
+   },
+   {
+    "item": "soy sauce",
+    "quantity": 3,
+    "unit": "tbsp"
+   },
+   {
+    "item": "mirin",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "honey",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "ginger",
+    "quantity": 1,
+    "unit": "tsp",
+    "note": "grated"
+   },
+   {
+    "item": "japanese short-grain rice",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "rinsed"
+   },
+   {
+    "item": "broccoli florets",
+    "quantity": 1.5,
+    "unit": "cup",
+    "note": "steamed"
+   },
+   {
+    "item": "toasted sesame seeds",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "vegetable oil",
+    "quantity": 1,
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Cook the rice according to package directions and keep warm.",
+   "Whisk the soy sauce, mirin, honey and grated ginger to make the teriyaki sauce.",
+   "Heat the oil in a non-stick pan over medium heat and cook the salmon skin-side down for 4 minutes until crisp.",
+   "Flip the salmon and cook for 2 minutes, then pour in the sauce and spoon it over the fish as it bubbles and thickens for 2-3 minutes.",
+   "Steam the broccoli florets until just tender while the salmon glazes.",
+   "Divide the rice between two bowls, top with the glazed salmon and broccoli, drizzle over the remaining pan sauce and sprinkle with sesame seeds."
+  ],
+  "nutritionPerServing": {
+   "calories": 560,
+   "proteinG": 34,
+   "carbsG": 58,
+   "fatG": 20,
+   "fiberG": 4,
+   "micronutrients": {
+    "potassiumMg": 850,
+    "vitaminCMg": 45,
+    "ironMg": 2.1,
+    "folateMcg": 90
+   }
+  },
+  "image": {
+   "alt": "Rice bowl topped with glazed teriyaki salmon fillet, steamed broccoli and sesame seeds",
+   "keywords": "salmon teriyaki bowl rice broccoli sesame japanese",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "veggie-sushi-rolls",
+  "name": "Vegetable Sushi Rolls",
+  "cuisine": "japanese",
+  "mealTimes": [
+   "lunch",
+   "snack"
+  ],
+  "complexity": "advanced",
+  "servingsBase": 2,
+  "prepTimeMinutes": 40,
+  "cookTimeMinutes": 20,
+  "dietTags": [
+   "vegan",
+   "vegetarian",
+   "dairy-free",
+   "low-calorie",
+   "high-fiber",
+   "halal"
+  ],
+  "allergens": [
+   "soy",
+   "gluten",
+   "sesame"
+  ],
+  "ingredients": [
+   {
+    "item": "japanese short-grain rice",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "rinsed"
+   },
+   {
+    "item": "rice vinegar",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "sugar",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "nori sheets",
+    "quantity": 3,
+    "unit": "piece"
+   },
+   {
+    "item": "cucumber",
+    "quantity": 0.5,
+    "unit": "piece",
+    "note": "cut into thin batons"
+   },
+   {
+    "item": "avocado",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "sliced"
+   },
+   {
+    "item": "carrot",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "cut into thin batons"
+   },
+   {
+    "item": "toasted sesame seeds",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "soy sauce",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "for dipping",
+    "optional": true
+   },
+   {
+    "item": "pickled ginger",
+    "quantity": 1,
+    "unit": "tbsp",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Cook the rice until tender, then transfer to a wide bowl.",
+   "Warm the rice vinegar, sugar and salt until dissolved, fold gently into the hot rice with a cutting motion and let the seasoned rice cool to room temperature.",
+   "Place a nori sheet shiny-side down on a bamboo rolling mat.",
+   "With wet hands, spread a thin, even layer of rice over the nori, leaving a 2 cm border at the top edge, and sprinkle with sesame seeds.",
+   "Lay cucumber, avocado and carrot batons in a line across the center of the rice.",
+   "Lift the near edge of the mat and roll firmly away from you, tucking the filling in as you go, then seal the border with a dab of water.",
+   "Rest the roll seam-side down for a minute, then slice into 8 pieces with a sharp, damp knife.",
+   "Repeat with the remaining sheets and serve with soy sauce and pickled ginger."
+  ],
+  "nutritionPerServing": {
+   "calories": 310,
+   "proteinG": 7,
+   "carbsG": 62,
+   "fatG": 4,
+   "fiberG": 6,
+   "micronutrients": {
+    "vitaminAMcg": 380,
+    "vitaminCMg": 10,
+    "potassiumMg": 480,
+    "folateMcg": 85,
+    "ironMg": 1.6
+   }
+  },
+  "image": {
+   "alt": "Sliced vegetable sushi rolls filled with avocado, cucumber and carrot on a wooden board",
+   "keywords": "vegetable sushi maki rolls avocado cucumber japanese",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "oyakodon",
+  "name": "Oyakodon Chicken and Egg Rice Bowl",
+  "cuisine": "japanese",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "medium",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 20,
+  "dietTags": [
+   "high-protein",
+   "dairy-free",
+   "halal"
+  ],
+  "allergens": [
+   "egg",
+   "soy",
+   "gluten",
+   "fish"
+  ],
+  "ingredients": [
+   {
+    "item": "chicken thigh",
+    "quantity": 300,
+    "unit": "g",
+    "note": "boneless, cut into bite-size pieces"
+   },
+   {
+    "item": "eggs",
+    "quantity": 3,
+    "unit": "piece",
+    "note": "lightly beaten"
+   },
+   {
+    "item": "onion",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "thinly sliced"
+   },
+   {
+    "item": "dashi stock",
+    "quantity": 200,
+    "unit": "ml"
+   },
+   {
+    "item": "soy sauce",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "mirin",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "sugar",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "steamed rice",
+    "quantity": 2,
+    "unit": "cup",
+    "note": "cooked, hot"
+   },
+   {
+    "item": "spring onion",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "sliced, for garnish",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Combine the dashi, soy sauce, mirin and sugar in a wide shallow pan and bring to a simmer.",
+   "Add the sliced onion and simmer for 3 minutes until softened.",
+   "Add the chicken pieces in a single layer and simmer for 6-8 minutes until cooked through.",
+   "Pour two-thirds of the beaten egg evenly over the chicken, cover and cook for 1 minute until barely set.",
+   "Drizzle in the remaining egg, cover and cook for 30 seconds more so the top stays silky and slightly runny.",
+   "Divide the hot rice between two deep bowls, slide the chicken and egg mixture with its sauce over the rice and top with spring onion."
+  ],
+  "nutritionPerServing": {
+   "calories": 550,
+   "proteinG": 36,
+   "carbsG": 60,
+   "fatG": 17,
+   "fiberG": 2,
+   "micronutrients": {
+    "ironMg": 2.6,
+    "potassiumMg": 560,
+    "vitaminAMcg": 130,
+    "folateMcg": 55
+   }
+  },
+  "image": {
+   "alt": "Oyakodon bowl of simmered chicken and softly set egg over steamed rice, garnished with spring onion",
+   "keywords": "oyakodon chicken egg rice bowl donburi japanese",
+   "url": null,
+   "credit": null,
+   "source": null
+  }
+ },
+ {
+  "id": "black-bean-tacos",
+  "name": "Black Bean Tacos with Cabbage Slaw",
+  "cuisine": "mexican",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 10,
+  "dietTags": [
+   "vegetarian",
+   "vegan",
+   "halal",
+   "gluten-free",
+   "dairy-free",
+   "high-fiber"
+  ],
+  "allergens": [],
+  "ingredients": [
+   {
+    "item": "black beans",
+    "quantity": 1.5,
+    "unit": "cup",
+    "note": "cooked or canned, drained and rinsed"
+   },
+   {
+    "item": "corn tortillas",
+    "quantity": 6,
+    "unit": "piece"
+   },
+   {
+    "item": "red cabbage",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "finely shredded"
+   },
+   {
+    "item": "lime",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "juiced"
+   },
+   {
+    "item": "ground cumin",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "smoked paprika",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "olive oil",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "garlic",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "cloves, minced"
+   },
+   {
+    "item": "fresh cilantro",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped"
+   },
+   {
+    "item": "avocado",
+    "quantity": 0.5,
+    "unit": "piece",
+    "note": "sliced",
+    "optional": true
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   }
+  ],
+  "steps": [
+   "Heat olive oil in a skillet over medium heat and saute the minced garlic for 30 seconds until fragrant.",
+   "Add the black beans, cumin, smoked paprika, and a splash of water; simmer for 5 minutes, mashing lightly with a spoon.",
+   "Toss the shredded cabbage with half the lime juice, a pinch of salt, and half the cilantro to make a quick slaw.",
+   "Warm the corn tortillas in a dry pan for about 30 seconds per side until soft and pliable.",
+   "Fill each tortilla with the spiced beans, top with slaw and avocado slices if using.",
+   "Finish with the remaining lime juice and cilantro, then serve immediately."
+  ],
+  "nutritionPerServing": {
+   "calories": 420,
+   "proteinG": 15,
+   "carbsG": 68,
+   "fatG": 11,
+   "fiberG": 17,
+   "micronutrients": {
+    "ironMg": 4.2,
+    "calciumMg": 140,
+    "potassiumMg": 780,
+    "vitaminCMg": 32,
+    "folateMcg": 180
+   }
+  },
+  "image": {
+   "alt": "Three black bean tacos on corn tortillas topped with shredded red cabbage slaw, avocado slices, and cilantro",
+   "keywords": "black bean tacos corn tortilla cabbage slaw avocado vegan mexican street food",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Black_bean_corn_tacos_at_Down_The_Rabbit_Hole_2018.jpg/960px-Black_bean_corn_tacos_at_Down_The_Rabbit_Hole_2018.jpg",
+   "credit": "Photo: FakirNL, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Black_bean_corn_tacos_at_Down_The_Rabbit_Hole_2018.jpg"
+  }
+ },
+ {
+  "id": "chicken-fajitas",
+  "name": "Skillet Chicken Fajitas",
+  "cuisine": "mexican",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 20,
+  "cookTimeMinutes": 15,
+  "dietTags": [
+   "halal",
+   "dairy-free",
+   "high-protein"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "ingredients": [
+   {
+    "item": "chicken breast",
+    "quantity": 350,
+    "unit": "g",
+    "note": "sliced into strips"
+   },
+   {
+    "item": "red bell pepper",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "sliced"
+   },
+   {
+    "item": "green bell pepper",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "sliced"
+   },
+   {
+    "item": "red onion",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "sliced"
+   },
+   {
+    "item": "flour tortillas",
+    "quantity": 4,
+    "unit": "piece"
+   },
+   {
+    "item": "olive oil",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "chili powder",
+    "quantity": 2,
+    "unit": "tsp"
+   },
+   {
+    "item": "ground cumin",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "garlic powder",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "dried oregano",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "lime",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "cut into wedges"
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   }
+  ],
+  "steps": [
+   "Toss the chicken strips with half the oil, chili powder, cumin, garlic powder, oregano, and salt; let sit for 10 minutes.",
+   "Heat a large skillet over high heat and cook the chicken in a single layer for 5-6 minutes, turning once, until browned and cooked through; set aside.",
+   "Add the remaining oil to the same skillet and sear the peppers and onion for 5-6 minutes until charred at the edges but still crisp.",
+   "Return the chicken to the pan, toss everything together, and squeeze over half the lime.",
+   "Warm the tortillas in a dry pan or directly over a low flame for a few seconds per side.",
+   "Serve the sizzling fajita mix with warm tortillas and lime wedges on the side."
+  ],
+  "nutritionPerServing": {
+   "calories": 560,
+   "proteinG": 45,
+   "carbsG": 48,
+   "fatG": 20,
+   "fiberG": 7,
+   "micronutrients": {
+    "ironMg": 3.5,
+    "calciumMg": 110,
+    "potassiumMg": 900,
+    "vitaminCMg": 120,
+    "vitaminAMcg": 160
+   }
+  },
+  "image": {
+   "alt": "Sizzling chicken fajitas with charred bell peppers and onions in a cast-iron skillet, served with warm tortillas and lime wedges",
+   "keywords": "chicken fajitas skillet bell peppers onions cast iron tortillas mexican dinner",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Chicken_fajitas_-_La_Hacienda_-_Sarah_Stierch.jpg/960px-Chicken_fajitas_-_La_Hacienda_-_Sarah_Stierch.jpg",
+   "credit": "Photo: Missvain, CC BY 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Chicken_fajitas_-_La_Hacienda_-_Sarah_Stierch.jpg"
+  }
+ },
+ {
+  "id": "huevos-rancheros",
+  "name": "Huevos Rancheros",
+  "cuisine": "mexican",
+  "mealTimes": [
+   "breakfast"
+  ],
+  "complexity": "medium",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 20,
+  "dietTags": [
+   "vegetarian",
+   "halal",
+   "gluten-free",
+   "high-protein"
+  ],
+  "allergens": [
+   "egg"
+  ],
+  "ingredients": [
+   {
+    "item": "eggs",
+    "quantity": 4,
+    "unit": "piece"
+   },
+   {
+    "item": "corn tortillas",
+    "quantity": 4,
+    "unit": "piece"
+   },
+   {
+    "item": "tomatoes",
+    "quantity": 3,
+    "unit": "piece",
+    "note": "roughly chopped"
+   },
+   {
+    "item": "white onion",
+    "quantity": 0.5,
+    "unit": "piece",
+    "note": "chopped"
+   },
+   {
+    "item": "jalapeno",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "deseeded for milder heat"
+   },
+   {
+    "item": "garlic",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "cloves"
+   },
+   {
+    "item": "refried black beans",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "warmed"
+   },
+   {
+    "item": "olive oil",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "fresh cilantro",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped"
+   },
+   {
+    "item": "queso fresco",
+    "quantity": 30,
+    "unit": "g",
+    "note": "crumbled",
+    "optional": true
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   }
+  ],
+  "steps": [
+   "Blend the tomatoes, onion, jalapeno, and garlic into a coarse puree for the ranchero sauce.",
+   "Simmer the sauce in a saucepan with a teaspoon of oil for 10 minutes until thickened; season with salt.",
+   "Lightly fry the corn tortillas in a little oil for about 30 seconds per side until just crisp; drain on paper towels.",
+   "Fry the eggs sunny-side up in the same pan until the whites are set but the yolks are still runny.",
+   "Spread warm refried beans over each tortilla and top with a fried egg.",
+   "Spoon the warm ranchero sauce around the eggs, scatter with cilantro and queso fresco if using, and serve at once."
+  ],
+  "nutritionPerServing": {
+   "calories": 520,
+   "proteinG": 24,
+   "carbsG": 52,
+   "fatG": 24,
+   "fiberG": 11,
+   "micronutrients": {
+    "ironMg": 4.8,
+    "calciumMg": 190,
+    "potassiumMg": 850,
+    "vitaminCMg": 28,
+    "vitaminAMcg": 220,
+    "folateMcg": 140
+   }
+  },
+  "image": {
+   "alt": "Huevos rancheros with two sunny-side-up eggs on crispy corn tortillas, covered in red ranchero sauce with refried beans and cilantro",
+   "keywords": "huevos rancheros fried eggs ranchero sauce corn tortilla mexican breakfast",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Huevos_rancheros_-_Pescadero.jpg/960px-Huevos_rancheros_-_Pescadero.jpg",
+   "credit": "Photo: Daderot, CC0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Huevos_rancheros_-_Pescadero.jpg"
+  }
+ },
+ {
+  "id": "guacamole-veggie-sticks",
+  "name": "Guacamole with Veggie Sticks",
+  "cuisine": "mexican",
+  "mealTimes": [
+   "snack"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 0,
+  "dietTags": [
+   "vegetarian",
+   "vegan",
+   "halal",
+   "gluten-free",
+   "dairy-free",
+   "low-calorie",
+   "high-fiber"
+  ],
+  "allergens": [],
+  "ingredients": [
+   {
+    "item": "avocado",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "ripe"
+   },
+   {
+    "item": "lime",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "juiced"
+   },
+   {
+    "item": "roma tomato",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "deseeded and diced"
+   },
+   {
+    "item": "red onion",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "finely diced"
+   },
+   {
+    "item": "jalapeno",
+    "quantity": 0.5,
+    "unit": "piece",
+    "note": "minced",
+    "optional": true
+   },
+   {
+    "item": "fresh cilantro",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped"
+   },
+   {
+    "item": "carrot",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "cut into sticks"
+   },
+   {
+    "item": "cucumber",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "cut into sticks"
+   },
+   {
+    "item": "celery",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "stalks, cut into sticks"
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   }
+  ],
+  "steps": [
+   "Halve the avocados, remove the pits, and scoop the flesh into a bowl.",
+   "Mash the avocado with a fork, leaving some chunks for texture.",
+   "Fold in the lime juice, diced tomato, red onion, jalapeno if using, and cilantro.",
+   "Season with salt, taste, and adjust the lime and heat to your liking.",
+   "Arrange the carrot, cucumber, and celery sticks around the bowl and serve right away."
+  ],
+  "nutritionPerServing": {
+   "calories": 280,
+   "proteinG": 5,
+   "carbsG": 24,
+   "fatG": 20,
+   "fiberG": 13,
+   "micronutrients": {
+    "potassiumMg": 1050,
+    "vitaminCMg": 30,
+    "vitaminAMcg": 520,
+    "folateMcg": 130
+   }
+  },
+  "image": {
+   "alt": "Bowl of chunky guacamole garnished with cilantro, surrounded by carrot, cucumber, and celery sticks",
+   "keywords": "guacamole avocado dip vegetable sticks crudites healthy snack mexican",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Guacamole_in_a_bowl_by_Jon_Sullivan_%284_April_2004%29.jpg/960px-Guacamole_in_a_bowl_by_Jon_Sullivan_%284_April_2004%29.jpg",
+   "credit": "Photo: Jon Sullivan, Public domain, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Guacamole_in_a_bowl_by_Jon_Sullivan_(4_April_2004).jpg"
+  }
+ },
+ {
+  "id": "chicken-burrito-bowl",
+  "name": "Chicken Burrito Bowl",
+  "cuisine": "mexican",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "medium",
+  "servingsBase": 2,
+  "prepTimeMinutes": 20,
+  "cookTimeMinutes": 25,
+  "dietTags": [
+   "halal",
+   "gluten-free",
+   "high-protein",
+   "high-fiber"
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "ingredients": [
+   {
+    "item": "chicken thigh",
+    "quantity": 300,
+    "unit": "g",
+    "note": "boneless, skinless"
+   },
+   {
+    "item": "brown rice",
+    "quantity": 0.75,
+    "unit": "cup",
+    "note": "uncooked"
+   },
+   {
+    "item": "black beans",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "cooked, drained"
+   },
+   {
+    "item": "sweet corn",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "kernels"
+   },
+   {
+    "item": "romaine lettuce",
+    "quantity": 2,
+    "unit": "cup",
+    "note": "shredded"
+   },
+   {
+    "item": "avocado",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "diced"
+   },
+   {
+    "item": "chipotle in adobo",
+    "quantity": 1,
+    "unit": "tbsp",
+    "note": "minced"
+   },
+   {
+    "item": "lime",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "juiced"
+   },
+   {
+    "item": "ground cumin",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "olive oil",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "greek yogurt",
+    "quantity": 3,
+    "unit": "tbsp",
+    "note": "for drizzling",
+    "optional": true
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   }
+  ],
+  "steps": [
+   "Cook the brown rice in salted water according to package timing, then fluff and stir in half the lime juice.",
+   "Marinate the chicken with chipotle, cumin, oil, salt, and the remaining lime juice for at least 10 minutes.",
+   "Sear the chicken in a hot skillet for 5-6 minutes per side until cooked through, rest for 5 minutes, then slice.",
+   "Warm the black beans and corn in the same skillet, scraping up the flavorful browned bits.",
+   "Divide the rice between two bowls and arrange the chicken, beans, corn, lettuce, and avocado in sections on top.",
+   "Thin the yogurt with a little water if using, drizzle over the bowls, and serve."
+  ],
+  "nutritionPerServing": {
+   "calories": 680,
+   "proteinG": 44,
+   "carbsG": 72,
+   "fatG": 24,
+   "fiberG": 15,
+   "micronutrients": {
+    "ironMg": 4.5,
+    "calciumMg": 120,
+    "potassiumMg": 1200,
+    "vitaminCMg": 25,
+    "folateMcg": 210
+   }
+  },
+  "image": {
+   "alt": "Burrito bowl with sliced chipotle chicken, brown rice, black beans, corn, shredded lettuce, and diced avocado arranged in sections",
+   "keywords": "chicken burrito bowl brown rice black beans corn avocado meal prep mexican",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/2019-05-04_20_10_55_A_burrito_bowl_from_Chipotle_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg/960px-2019-05-04_20_10_55_A_burrito_bowl_from_Chipotle_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg",
+   "credit": "Photo: Famartin, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:2019-05-04_20_10_55_A_burrito_bowl_from_Chipotle_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg"
+  }
+ },
+ {
+  "id": "chilaquiles-verdes",
+  "name": "Chilaquiles Verdes with Fried Egg",
+  "cuisine": "mexican",
+  "mealTimes": [
+   "breakfast",
+   "lunch"
+  ],
+  "complexity": "advanced",
+  "servingsBase": 2,
+  "prepTimeMinutes": 20,
+  "cookTimeMinutes": 30,
+  "dietTags": [
+   "vegetarian",
+   "halal",
+   "gluten-free"
+  ],
+  "allergens": [
+   "egg",
+   "dairy"
+  ],
+  "ingredients": [
+   {
+    "item": "corn tortillas",
+    "quantity": 8,
+    "unit": "piece",
+    "note": "day-old, cut into wedges"
+   },
+   {
+    "item": "tomatillos",
+    "quantity": 400,
+    "unit": "g",
+    "note": "husked and rinsed"
+   },
+   {
+    "item": "jalapeno",
+    "quantity": 1,
+    "unit": "piece"
+   },
+   {
+    "item": "white onion",
+    "quantity": 0.5,
+    "unit": "piece",
+    "note": "half for sauce, rest sliced for garnish"
+   },
+   {
+    "item": "garlic",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "cloves"
+   },
+   {
+    "item": "vegetable broth",
+    "quantity": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "eggs",
+    "quantity": 2,
+    "unit": "piece"
+   },
+   {
+    "item": "vegetable oil",
+    "quantity": 3,
+    "unit": "tbsp"
+   },
+   {
+    "item": "queso fresco",
+    "quantity": 40,
+    "unit": "g",
+    "note": "crumbled"
+   },
+   {
+    "item": "mexican crema",
+    "quantity": 2,
+    "unit": "tbsp",
+    "optional": true
+   },
+   {
+    "item": "fresh cilantro",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped"
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   }
+  ],
+  "steps": [
+   "Simmer the tomatillos, jalapeno, onion half, and garlic in water for 8-10 minutes until the tomatillos turn olive green and soften.",
+   "Blend the boiled vegetables with the broth and salt into a smooth salsa verde.",
+   "Toss the tortilla wedges with 2 tablespoons of oil and bake at 200C for 10-12 minutes, or fry in batches, until golden and crisp.",
+   "Pour the salsa verde into a wide skillet and simmer for 5 minutes until slightly thickened.",
+   "Fold the crispy tortilla chips into the simmering salsa and cook for 1-2 minutes so they soften at the edges but keep some crunch.",
+   "Fry the eggs in the remaining oil until the whites are set and the yolks are still runny.",
+   "Plate the chilaquiles, top each portion with a fried egg, and finish with queso fresco, crema, sliced onion, and cilantro."
+  ],
+  "nutritionPerServing": {
+   "calories": 560,
+   "proteinG": 19,
+   "carbsG": 62,
+   "fatG": 27,
+   "fiberG": 10,
+   "micronutrients": {
+    "ironMg": 3.6,
+    "calciumMg": 260,
+    "potassiumMg": 720,
+    "vitaminCMg": 24,
+    "vitaminAMcg": 180
+   }
+  },
+  "image": {
+   "alt": "Plate of chilaquiles verdes with crispy tortilla chips coated in green salsa, topped with a fried egg, crumbled queso fresco, crema, and cilantro",
+   "keywords": "chilaquiles verdes salsa verde tortilla chips fried egg queso fresco mexican breakfast",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Chilaquiles_verdes.jpg/960px-Chilaquiles_verdes.jpg",
+   "credit": "Photo: Wotancito, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Chilaquiles_verdes.jpg"
+  }
+ },
+ {
+  "id": "pico-de-gallo-salad",
+  "name": "Pico de Gallo Salad",
+  "cuisine": "mexican",
+  "mealTimes": [
+   "snack",
+   "lunch"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 0,
+  "dietTags": [
+   "vegetarian",
+   "vegan",
+   "halal",
+   "gluten-free",
+   "dairy-free",
+   "low-calorie"
+  ],
+  "allergens": [],
+  "ingredients": [
+   {
+    "item": "roma tomato",
+    "quantity": 4,
+    "unit": "piece",
+    "note": "deseeded and diced"
+   },
+   {
+    "item": "cucumber",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "diced"
+   },
+   {
+    "item": "white onion",
+    "quantity": 0.5,
+    "unit": "piece",
+    "note": "finely diced"
+   },
+   {
+    "item": "jalapeno",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "minced, seeds removed"
+   },
+   {
+    "item": "fresh cilantro",
+    "quantity": 0.25,
+    "unit": "cup",
+    "note": "chopped"
+   },
+   {
+    "item": "lime",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "juiced"
+   },
+   {
+    "item": "olive oil",
+    "quantity": 1,
+    "unit": "tsp",
+    "optional": true
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   }
+  ],
+  "steps": [
+   "Combine the diced tomatoes, cucumber, onion, and jalapeno in a large bowl.",
+   "Add the chopped cilantro and pour over the lime juice and olive oil if using.",
+   "Season generously with salt and toss everything gently to combine.",
+   "Let the salad rest for 10 minutes so the flavors mingle and the juices release.",
+   "Taste, adjust the lime and salt, and serve chilled on its own or as a side."
+  ],
+  "nutritionPerServing": {
+   "calories": 90,
+   "proteinG": 3,
+   "carbsG": 16,
+   "fatG": 3,
+   "fiberG": 4,
+   "micronutrients": {
+    "potassiumMg": 620,
+    "vitaminCMg": 45,
+    "vitaminAMcg": 110,
+    "folateMcg": 60
+   }
+  },
+  "image": {
+   "alt": "Fresh pico de gallo salad with diced tomatoes, cucumber, onion, jalapeno, and cilantro tossed with lime juice in a bowl",
+   "keywords": "pico de gallo salad fresh tomato cucumber cilantro lime healthy mexican side",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Pico_de_Gallo_Homemade_2014.JPG/960px-Pico_de_Gallo_Homemade_2014.JPG",
+   "credit": "Photo: Lord Laitinen, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Pico_de_Gallo_Homemade_2014.JPG"
+  }
+ },
+ {
+  "id": "veggie-quesadilla",
+  "name": "Veggie and Bean Quesadilla",
+  "cuisine": "mexican",
+  "mealTimes": [
+   "lunch",
+   "snack",
+   "dinner"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 15,
+  "dietTags": [
+   "vegetarian",
+   "halal",
+   "high-fiber"
+  ],
+  "allergens": [
+   "dairy",
+   "gluten"
+  ],
+  "ingredients": [
+   {
+    "item": "flour tortillas",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "large"
+   },
+   {
+    "item": "cheddar cheese",
+    "quantity": 80,
+    "unit": "g",
+    "note": "grated"
+   },
+   {
+    "item": "black beans",
+    "quantity": 0.75,
+    "unit": "cup",
+    "note": "cooked, lightly mashed"
+   },
+   {
+    "item": "red bell pepper",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "thinly sliced"
+   },
+   {
+    "item": "red onion",
+    "quantity": 0.5,
+    "unit": "piece",
+    "note": "thinly sliced"
+   },
+   {
+    "item": "sweet corn",
+    "quantity": 0.25,
+    "unit": "cup",
+    "note": "kernels"
+   },
+   {
+    "item": "ground cumin",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "olive oil",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "salsa",
+    "quantity": 4,
+    "unit": "tbsp",
+    "note": "for serving",
+    "optional": true
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   }
+  ],
+  "steps": [
+   "Heat half the oil in a skillet and saute the pepper, onion, and corn with the cumin and salt for 4-5 minutes until softened.",
+   "Spread the mashed black beans over half of each tortilla.",
+   "Top the beans with the sauteed vegetables and grated cheese, then fold the tortillas over.",
+   "Cook each quesadilla in the lightly oiled skillet over medium heat for 2-3 minutes per side until golden and the cheese melts.",
+   "Rest for a minute, cut into wedges, and serve with salsa for dipping."
+  ],
+  "nutritionPerServing": {
+   "calories": 480,
+   "proteinG": 20,
+   "carbsG": 52,
+   "fatG": 22,
+   "fiberG": 9,
+   "micronutrients": {
+    "ironMg": 3.2,
+    "calciumMg": 340,
+    "potassiumMg": 560,
+    "vitaminCMg": 60
+   }
+  },
+  "image": {
+   "alt": "Golden toasted veggie quesadilla wedges filled with melted cheese, black beans, peppers, and corn, served with salsa",
+   "keywords": "veggie quesadilla melted cheese black beans peppers corn salsa mexican",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Quesadilla_plate%2C_New_Orleans_November_2016.jpg/960px-Quesadilla_plate%2C_New_Orleans_November_2016.jpg",
+   "credit": "Photo: pelican, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Quesadilla_plate,_New_Orleans_November_2016.jpg"
+  }
+ },
+ {
+  "id": "pozole-verde-chicken",
+  "name": "Chicken Pozole Verde",
+  "cuisine": "mexican",
+  "mealTimes": [
+   "dinner"
+  ],
+  "complexity": "advanced",
+  "servingsBase": 2,
+  "prepTimeMinutes": 25,
+  "cookTimeMinutes": 50,
+  "dietTags": [
+   "halal",
+   "gluten-free",
+   "dairy-free",
+   "high-protein",
+   "high-fiber"
+  ],
+  "allergens": [],
+  "ingredients": [
+   {
+    "item": "chicken thigh",
+    "quantity": 400,
+    "unit": "g",
+    "note": "bone-in, skinless"
+   },
+   {
+    "item": "hominy",
+    "quantity": 1.5,
+    "unit": "cup",
+    "note": "canned, drained and rinsed"
+   },
+   {
+    "item": "tomatillos",
+    "quantity": 300,
+    "unit": "g",
+    "note": "husked and rinsed"
+   },
+   {
+    "item": "poblano pepper",
+    "quantity": 1,
+    "unit": "piece"
+   },
+   {
+    "item": "jalapeno",
+    "quantity": 1,
+    "unit": "piece"
+   },
+   {
+    "item": "white onion",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "half for broth, half sliced for garnish"
+   },
+   {
+    "item": "garlic",
+    "quantity": 4,
+    "unit": "piece",
+    "note": "cloves"
+   },
+   {
+    "item": "pepitas",
+    "quantity": 3,
+    "unit": "tbsp",
+    "note": "raw pumpkin seeds"
+   },
+   {
+    "item": "dried oregano",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "chicken broth",
+    "quantity": 4,
+    "unit": "cup"
+   },
+   {
+    "item": "fresh cilantro",
+    "quantity": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "lime",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "cut into wedges"
+   },
+   {
+    "item": "radish",
+    "quantity": 3,
+    "unit": "piece",
+    "note": "thinly sliced, for garnish"
+   },
+   {
+    "item": "shredded cabbage",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "for garnish"
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   }
+  ],
+  "steps": [
+   "Simmer the chicken with half the onion, 2 garlic cloves, and the broth for 25-30 minutes until tender; skim any foam as it rises.",
+   "Meanwhile, roast the tomatillos, poblano, and jalapeno under a broiler or in a dry pan until blistered and softened.",
+   "Toast the pepitas in a dry skillet for 2-3 minutes until they begin to pop, then let them cool.",
+   "Blend the roasted vegetables, toasted pepitas, remaining garlic, cilantro, and a ladle of broth into a smooth green sauce.",
+   "Remove the chicken, shred the meat off the bones, and strain the broth back into the pot.",
+   "Fry the green sauce in the pot for 5 minutes, stirring, until it darkens slightly and smells nutty.",
+   "Return the broth, shredded chicken, hominy, and oregano to the pot and simmer for 15 minutes; season with salt.",
+   "Ladle into deep bowls and serve with sliced radish, cabbage, onion, and lime wedges for topping at the table."
+  ],
+  "nutritionPerServing": {
+   "calories": 540,
+   "proteinG": 46,
+   "carbsG": 42,
+   "fatG": 21,
+   "fiberG": 9,
+   "micronutrients": {
+    "ironMg": 5.1,
+    "calciumMg": 130,
+    "potassiumMg": 1100,
+    "vitaminCMg": 55,
+    "folateMcg": 90
+   }
+  },
+  "image": {
+   "alt": "Bowl of green chicken pozole with hominy and shredded chicken in verde broth, topped with sliced radish, cabbage, and lime",
+   "keywords": "pozole verde chicken hominy green broth radish cabbage lime mexican soup",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Pozole_verde_preparado_estilo_Guerrero.jpg/960px-Pozole_verde_preparado_estilo_Guerrero.jpg",
+   "credit": "Photo: Pabliotecario, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Pozole_verde_preparado_estilo_Guerrero.jpg"
+  }
+ },
+ {
+  "id": "elote-corn-salad",
+  "name": "Elote-Style Corn Salad (Esquites)",
+  "cuisine": "mexican",
+  "mealTimes": [
+   "snack",
+   "lunch"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 12,
+  "dietTags": [
+   "vegetarian",
+   "halal",
+   "gluten-free"
+  ],
+  "allergens": [
+   "dairy",
+   "egg"
+  ],
+  "ingredients": [
+   {
+    "item": "sweet corn",
+    "quantity": 3,
+    "unit": "cup",
+    "note": "kernels, fresh or frozen"
+   },
+   {
+    "item": "mayonnaise",
+    "quantity": 1.5,
+    "unit": "tbsp"
+   },
+   {
+    "item": "greek yogurt",
+    "quantity": 1.5,
+    "unit": "tbsp"
+   },
+   {
+    "item": "cotija cheese",
+    "quantity": 40,
+    "unit": "g",
+    "note": "crumbled, or use feta"
+   },
+   {
+    "item": "lime",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "juiced"
+   },
+   {
+    "item": "chili powder",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "smoked paprika",
+    "quantity": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "fresh cilantro",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "chopped"
+   },
+   {
+    "item": "butter",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 1,
+    "unit": "to-taste"
+   }
+  ],
+  "steps": [
+   "Melt the butter in a wide skillet over high heat until it just begins to brown.",
+   "Add the corn kernels in a single layer and char for 8-10 minutes, stirring only occasionally so they blister and brown.",
+   "Whisk the mayonnaise, yogurt, lime juice, chili powder, and a pinch of salt in a large bowl.",
+   "Tip the hot charred corn into the dressing and toss to coat.",
+   "Fold in most of the cotija and cilantro, then top with the rest and a final dusting of smoked paprika before serving warm."
+  ],
+  "nutritionPerServing": {
+   "calories": 340,
+   "proteinG": 11,
+   "carbsG": 42,
+   "fatG": 17,
+   "fiberG": 5,
+   "micronutrients": {
+    "calciumMg": 180,
+    "potassiumMg": 480,
+    "vitaminCMg": 14,
+    "folateMcg": 70
+   }
+  },
+  "image": {
+   "alt": "Warm elote-style corn salad with charred corn kernels coated in creamy lime dressing, topped with crumbled cotija cheese, cilantro, and chili powder",
+   "keywords": "esquites elote corn salad charred corn cotija cheese chili lime mexican street food",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Esquites_in_the_streets_of_Coyoacan%2C_Mexico.jpg/960px-Esquites_in_the_streets_of_Coyoacan%2C_Mexico.jpg",
+   "credit": "Photo: Melissa Guadalupe Huertas, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Esquites_in_the_streets_of_Coyoacan,_Mexico.jpg"
+  }
+ },
+ {
+  "id": "chicken-pad-thai",
+  "name": "Chicken Pad Thai",
+  "cuisine": "thai",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "medium",
+  "servingsBase": 2,
+  "prepTimeMinutes": 25,
+  "cookTimeMinutes": 15,
+  "dietTags": [
+   "high-protein",
+   "dairy-free",
+   "gluten-free"
+  ],
+  "allergens": [
+   "fish",
+   "peanuts",
+   "egg"
+  ],
+  "ingredients": [
+   {
+    "item": "flat rice noodles",
+    "quantity": 150,
+    "unit": "g",
+    "note": "soaked in warm water 30 minutes"
+   },
+   {
+    "item": "chicken breast",
+    "quantity": 200,
+    "unit": "g",
+    "note": "thinly sliced"
+   },
+   {
+    "item": "egg",
+    "quantity": 2,
+    "unit": "piece"
+   },
+   {
+    "item": "tamarind paste",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "fish sauce",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "palm sugar",
+    "quantity": 1.5,
+    "unit": "tbsp",
+    "note": "or brown sugar"
+   },
+   {
+    "item": "bean sprouts",
+    "quantity": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "garlic chives",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "cut into 3 cm lengths"
+   },
+   {
+    "item": "roasted peanuts",
+    "quantity": 3,
+    "unit": "tbsp",
+    "note": "crushed"
+   },
+   {
+    "item": "shallot",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "finely chopped"
+   },
+   {
+    "item": "vegetable oil",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "lime",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "cut into wedges"
+   },
+   {
+    "item": "dried chili flakes",
+    "quantity": 0.5,
+    "unit": "tsp",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Whisk tamarind paste, fish sauce and palm sugar in a small bowl until the sugar dissolves; set the sauce aside.",
+   "Heat 1 tbsp oil in a wok over high heat and stir-fry the chicken slices until just cooked through, about 3 minutes; remove to a plate.",
+   "Add the remaining oil and the shallots to the wok and stir-fry for 30 seconds until fragrant.",
+   "Push everything to one side, crack in the eggs and scramble until barely set.",
+   "Add the drained noodles and the sauce, tossing constantly for 2-3 minutes until the noodles are tender and coated.",
+   "Return the chicken and add bean sprouts and garlic chives; toss for 1 more minute so they stay crisp.",
+   "Serve topped with crushed peanuts, chili flakes and lime wedges to squeeze over."
+  ],
+  "nutritionPerServing": {
+   "calories": 560,
+   "proteinG": 34,
+   "carbsG": 68,
+   "fatG": 18,
+   "fiberG": 4,
+   "micronutrients": {
+    "ironMg": 3.2,
+    "calciumMg": 90,
+    "potassiumMg": 640,
+    "vitaminCMg": 14,
+    "folateMcg": 85
+   }
+  },
+  "image": {
+   "alt": "Plate of chicken pad thai with rice noodles, bean sprouts, crushed peanuts and a lime wedge",
+   "keywords": "pad thai chicken rice noodles peanuts lime thai street food",
+   "url": null
+  }
+ },
+ {
+  "id": "thai-green-curry-vegetables",
+  "name": "Thai Green Curry with Vegetables",
+  "cuisine": "thai",
+  "mealTimes": [
+   "dinner"
+  ],
+  "complexity": "advanced",
+  "servingsBase": 2,
+  "prepTimeMinutes": 35,
+  "cookTimeMinutes": 25,
+  "dietTags": [
+   "vegetarian",
+   "vegan",
+   "gluten-free",
+   "dairy-free",
+   "high-fiber",
+   "halal"
+  ],
+  "allergens": [
+   "soy"
+  ],
+  "ingredients": [
+   {
+    "item": "green bird's eye chilies",
+    "quantity": 6,
+    "unit": "piece",
+    "note": "deseed some for less heat"
+   },
+   {
+    "item": "lemongrass",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "tender inner part, sliced"
+   },
+   {
+    "item": "galangal",
+    "quantity": 15,
+    "unit": "g",
+    "note": "peeled and sliced"
+   },
+   {
+    "item": "kaffir lime zest",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "coriander root",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "or stems, washed well"
+   },
+   {
+    "item": "garlic",
+    "quantity": 4,
+    "unit": "piece"
+   },
+   {
+    "item": "shallot",
+    "quantity": 3,
+    "unit": "piece"
+   },
+   {
+    "item": "thai basil leaves",
+    "quantity": 1,
+    "unit": "cup"
+   },
+   {
+    "item": "coconut milk",
+    "quantity": 400,
+    "unit": "ml"
+   },
+   {
+    "item": "firm tofu",
+    "quantity": 200,
+    "unit": "g",
+    "note": "cubed"
+   },
+   {
+    "item": "thai eggplant",
+    "quantity": 4,
+    "unit": "piece",
+    "note": "quartered"
+   },
+   {
+    "item": "green beans",
+    "quantity": 100,
+    "unit": "g",
+    "note": "trimmed"
+   },
+   {
+    "item": "red bell pepper",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "sliced"
+   },
+   {
+    "item": "light soy sauce",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "palm sugar",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "kaffir lime leaves",
+    "quantity": 4,
+    "unit": "piece",
+    "note": "torn"
+   },
+   {
+    "item": "jasmine rice",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "uncooked, to serve"
+   }
+  ],
+  "steps": [
+   "Pound chilies, lemongrass, galangal, lime zest, coriander root, garlic and shallots in a mortar (or blitz in a small blender) into a smooth green curry paste, about 10 minutes of pounding.",
+   "Rinse the jasmine rice and set it to cook while you make the curry.",
+   "Skim the thick cream from the top of the coconut milk into a hot pot and simmer until it splits and smells fragrant, about 3 minutes.",
+   "Fry the curry paste in the coconut cream over medium heat for 3-4 minutes, stirring so it does not catch.",
+   "Pour in the remaining coconut milk plus 150 ml water and bring to a gentle simmer.",
+   "Add tofu, eggplant, green beans, bell pepper and lime leaves; simmer 8-10 minutes until the vegetables are tender.",
+   "Season with soy sauce and palm sugar, then taste and adjust for salty-sweet balance.",
+   "Turn off the heat, stir in the thai basil and serve over the steamed jasmine rice."
+  ],
+  "nutritionPerServing": {
+   "calories": 620,
+   "proteinG": 19,
+   "carbsG": 72,
+   "fatG": 30,
+   "fiberG": 9,
+   "micronutrients": {
+    "ironMg": 5.5,
+    "calciumMg": 260,
+    "potassiumMg": 920,
+    "vitaminCMg": 85,
+    "vitaminAMcg": 160,
+    "folateMcg": 110
+   }
+  },
+  "image": {
+   "alt": "Bowl of green curry with tofu, thai eggplant and basil in coconut sauce beside jasmine rice",
+   "keywords": "thai green curry vegetables tofu coconut milk basil jasmine rice",
+   "url": null
+  }
+ },
+ {
+  "id": "tom-yum-goong",
+  "name": "Tom Yum Goong (Hot and Sour Shrimp Soup)",
+  "cuisine": "thai",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 15,
+  "dietTags": [
+   "low-calorie",
+   "high-protein",
+   "gluten-free",
+   "dairy-free"
+  ],
+  "allergens": [
+   "shellfish",
+   "fish"
+  ],
+  "ingredients": [
+   {
+    "item": "shrimp",
+    "quantity": 250,
+    "unit": "g",
+    "note": "peeled, tails on, shells reserved"
+   },
+   {
+    "item": "lemongrass",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "bruised and cut into 5 cm pieces"
+   },
+   {
+    "item": "galangal",
+    "quantity": 6,
+    "unit": "piece",
+    "note": "thin slices"
+   },
+   {
+    "item": "kaffir lime leaves",
+    "quantity": 5,
+    "unit": "piece",
+    "note": "torn"
+   },
+   {
+    "item": "straw mushrooms",
+    "quantity": 150,
+    "unit": "g",
+    "note": "halved; button mushrooms work too"
+   },
+   {
+    "item": "bird's eye chilies",
+    "quantity": 3,
+    "unit": "piece",
+    "note": "lightly crushed"
+   },
+   {
+    "item": "fish sauce",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "lime juice",
+    "quantity": 3,
+    "unit": "tbsp"
+   },
+   {
+    "item": "thai chili paste",
+    "quantity": 1,
+    "unit": "tbsp",
+    "note": "nam prik pao",
+    "optional": true
+   },
+   {
+    "item": "cherry tomatoes",
+    "quantity": 6,
+    "unit": "piece",
+    "note": "halved"
+   },
+   {
+    "item": "fresh coriander",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "roughly chopped"
+   },
+   {
+    "item": "water",
+    "quantity": 750,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Simmer the shrimp shells in the water for 5 minutes to make a quick stock, then strain and return the liquid to the pot.",
+   "Add lemongrass, galangal, lime leaves and crushed chilies and simmer for 3 minutes to infuse.",
+   "Add mushrooms and cherry tomatoes and cook for 3-4 minutes until just tender.",
+   "Stir in the chili paste if using, then drop in the shrimp and cook 2 minutes until pink and just cooked.",
+   "Turn off the heat and season with fish sauce and lime juice; the soup should taste sharply sour, then salty, then hot.",
+   "Ladle into bowls and finish with fresh coriander."
+  ],
+  "nutritionPerServing": {
+   "calories": 190,
+   "proteinG": 26,
+   "carbsG": 12,
+   "fatG": 4,
+   "fiberG": 3,
+   "micronutrients": {
+    "ironMg": 2.4,
+    "calciumMg": 120,
+    "potassiumMg": 680,
+    "vitaminCMg": 32,
+    "vitaminAMcg": 60,
+    "folateMcg": 55
+   }
+  },
+  "image": {
+   "alt": "Steaming bowl of tom yum soup with shrimp, mushrooms, lemongrass and lime leaves",
+   "keywords": "tom yum goong thai shrimp soup lemongrass spicy sour",
+   "url": null
+  }
+ },
+ {
+  "id": "som-tam-papaya-salad",
+  "name": "Som Tam (Green Papaya Salad)",
+  "cuisine": "thai",
+  "mealTimes": [
+   "lunch",
+   "snack"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 20,
+  "cookTimeMinutes": 0,
+  "dietTags": [
+   "low-calorie",
+   "gluten-free",
+   "dairy-free",
+   "high-fiber"
+  ],
+  "allergens": [
+   "fish",
+   "peanuts",
+   "shellfish"
+  ],
+  "ingredients": [
+   {
+    "item": "green papaya",
+    "quantity": 300,
+    "unit": "g",
+    "note": "peeled and shredded"
+   },
+   {
+    "item": "cherry tomatoes",
+    "quantity": 6,
+    "unit": "piece",
+    "note": "halved"
+   },
+   {
+    "item": "green beans",
+    "quantity": 50,
+    "unit": "g",
+    "note": "cut into 3 cm pieces"
+   },
+   {
+    "item": "bird's eye chilies",
+    "quantity": 2,
+    "unit": "piece"
+   },
+   {
+    "item": "garlic",
+    "quantity": 2,
+    "unit": "piece"
+   },
+   {
+    "item": "dried shrimp",
+    "quantity": 1,
+    "unit": "tbsp",
+    "optional": true
+   },
+   {
+    "item": "roasted peanuts",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "fish sauce",
+    "quantity": 1.5,
+    "unit": "tbsp"
+   },
+   {
+    "item": "lime juice",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "palm sugar",
+    "quantity": 1,
+    "unit": "tbsp"
+   }
+  ],
+  "steps": [
+   "Pound the garlic and chilies in a large mortar until roughly crushed.",
+   "Add palm sugar, fish sauce and lime juice and pound gently to dissolve the sugar into a dressing.",
+   "Add the green beans and dried shrimp (if using) and bruise them lightly with the pestle.",
+   "Add the shredded papaya and tomatoes; pound and toss with a spoon at the same time for 1-2 minutes so everything absorbs the dressing.",
+   "Taste and balance: it should be sour and hot first, then salty and a little sweet.",
+   "Pile onto a plate and scatter with the roasted peanuts before serving."
+  ],
+  "nutritionPerServing": {
+   "calories": 165,
+   "proteinG": 6,
+   "carbsG": 24,
+   "fatG": 6,
+   "fiberG": 5,
+   "micronutrients": {
+    "ironMg": 1.5,
+    "calciumMg": 70,
+    "potassiumMg": 520,
+    "vitaminCMg": 95,
+    "vitaminAMcg": 75,
+    "folateMcg": 60
+   }
+  },
+  "image": {
+   "alt": "Green papaya salad with cherry tomatoes, green beans and peanuts in a rustic bowl",
+   "keywords": "som tam green papaya salad thai peanuts lime spicy",
+   "url": null
+  }
+ },
+ {
+  "id": "pad-krapow-gai",
+  "name": "Pad Krapow Gai (Thai Basil Chicken)",
+  "cuisine": "thai",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 12,
+  "dietTags": [
+   "high-protein",
+   "dairy-free",
+   "halal"
+  ],
+  "allergens": [
+   "soy",
+   "fish",
+   "egg"
+  ],
+  "ingredients": [
+   {
+    "item": "chicken mince",
+    "quantity": 300,
+    "unit": "g"
+   },
+   {
+    "item": "holy basil leaves",
+    "quantity": 1.5,
+    "unit": "cup",
+    "note": "thai basil works as substitute"
+   },
+   {
+    "item": "garlic",
+    "quantity": 4,
+    "unit": "piece"
+   },
+   {
+    "item": "bird's eye chilies",
+    "quantity": 3,
+    "unit": "piece"
+   },
+   {
+    "item": "oyster sauce",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "light soy sauce",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "fish sauce",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "dark soy sauce",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "sugar",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "vegetable oil",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "egg",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "for crispy fried eggs on top"
+   },
+   {
+    "item": "jasmine rice",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "uncooked, to serve"
+   }
+  ],
+  "steps": [
+   "Cook the jasmine rice and keep it warm while you stir-fry.",
+   "Pound the garlic and chilies into a coarse paste in a mortar.",
+   "Heat 1 tbsp oil in a wok over high heat, add the paste and stir-fry for 30 seconds until fragrant.",
+   "Add the chicken mince and stir-fry for 4-5 minutes, breaking it up until cooked and slightly browned.",
+   "Add oyster sauce, both soy sauces, fish sauce and sugar with a splash of water; toss for 1 minute.",
+   "Turn off the heat and fold in the basil leaves until just wilted.",
+   "In a separate small pan, fry the eggs in the remaining oil until the edges are crispy and the yolk is still runny.",
+   "Serve the basil chicken over rice, each portion topped with a fried egg."
+  ],
+  "nutritionPerServing": {
+   "calories": 640,
+   "proteinG": 42,
+   "carbsG": 62,
+   "fatG": 24,
+   "fiberG": 2,
+   "micronutrients": {
+    "ironMg": 3.8,
+    "calciumMg": 85,
+    "potassiumMg": 620,
+    "vitaminCMg": 12,
+    "vitaminAMcg": 190,
+    "folateMcg": 70
+   }
+  },
+  "image": {
+   "alt": "Thai basil chicken stir-fry over jasmine rice topped with a crispy fried egg",
+   "keywords": "pad krapow thai basil chicken fried egg rice street food",
+   "url": null
+  }
+ },
+ {
+  "id": "mango-sticky-rice",
+  "name": "Mango Sticky Rice (Khao Niao Mamuang)",
+  "cuisine": "thai",
+  "mealTimes": [
+   "snack",
+   "breakfast"
+  ],
+  "complexity": "medium",
+  "servingsBase": 2,
+  "prepTimeMinutes": 20,
+  "cookTimeMinutes": 25,
+  "dietTags": [
+   "vegetarian",
+   "vegan",
+   "gluten-free",
+   "dairy-free",
+   "halal"
+  ],
+  "allergens": [],
+  "ingredients": [
+   {
+    "item": "glutinous rice",
+    "quantity": 150,
+    "unit": "g",
+    "note": "soaked 4 hours or overnight"
+   },
+   {
+    "item": "coconut milk",
+    "quantity": 250,
+    "unit": "ml"
+   },
+   {
+    "item": "sugar",
+    "quantity": 3,
+    "unit": "tbsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "ripe mango",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "peeled and sliced"
+   },
+   {
+    "item": "cornstarch",
+    "quantity": 1,
+    "unit": "tsp",
+    "note": "for the coconut topping"
+   },
+   {
+    "item": "toasted sesame seeds",
+    "quantity": 1,
+    "unit": "tsp",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Drain the soaked glutinous rice and steam it in a cloth-lined steamer for 20-25 minutes until translucent and tender.",
+   "Meanwhile, warm 200 ml coconut milk with 2 tbsp sugar and a pinch of salt without boiling, stirring until dissolved.",
+   "Fold the sweetened coconut milk into the hot cooked rice, cover, and let it absorb for 15 minutes.",
+   "Make the topping: simmer the remaining coconut milk with 1 tbsp sugar, the remaining salt and the cornstarch until slightly thickened.",
+   "Mound the sticky rice onto plates and arrange the mango slices alongside.",
+   "Drizzle with the coconut topping and sprinkle with toasted sesame seeds if you like."
+  ],
+  "nutritionPerServing": {
+   "calories": 520,
+   "proteinG": 7,
+   "carbsG": 94,
+   "fatG": 14,
+   "fiberG": 4,
+   "micronutrients": {
+    "ironMg": 1.8,
+    "calciumMg": 45,
+    "potassiumMg": 480,
+    "vitaminCMg": 60,
+    "vitaminAMcg": 110,
+    "folateMcg": 50
+   }
+  },
+  "image": {
+   "alt": "Sliced ripe mango next to a mound of coconut sticky rice drizzled with coconut cream",
+   "keywords": "mango sticky rice thai dessert coconut khao niao mamuang",
+   "url": null
+  }
+ },
+ {
+  "id": "thai-vegetable-fried-rice",
+  "name": "Thai Vegetable Fried Rice (Khao Pad)",
+  "cuisine": "thai",
+  "mealTimes": [
+   "breakfast",
+   "lunch"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 10,
+  "dietTags": [
+   "vegetarian",
+   "dairy-free",
+   "halal"
+  ],
+  "allergens": [
+   "egg",
+   "soy"
+  ],
+  "ingredients": [
+   {
+    "item": "cooked jasmine rice",
+    "quantity": 3,
+    "unit": "cup",
+    "note": "day-old, chilled"
+   },
+   {
+    "item": "egg",
+    "quantity": 2,
+    "unit": "piece"
+   },
+   {
+    "item": "garlic",
+    "quantity": 3,
+    "unit": "piece",
+    "note": "minced"
+   },
+   {
+    "item": "onion",
+    "quantity": 0.5,
+    "unit": "piece",
+    "note": "diced"
+   },
+   {
+    "item": "carrot",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "diced small"
+   },
+   {
+    "item": "chinese broccoli",
+    "quantity": 1,
+    "unit": "cup",
+    "note": "chopped; kale works too"
+   },
+   {
+    "item": "light soy sauce",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "sugar",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "white pepper",
+    "quantity": 0.25,
+    "unit": "tsp"
+   },
+   {
+    "item": "vegetable oil",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "spring onion",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "sliced"
+   },
+   {
+    "item": "cucumber",
+    "quantity": 0.5,
+    "unit": "piece",
+    "note": "sliced, to serve"
+   },
+   {
+    "item": "lime",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "cut into wedges"
+   }
+  ],
+  "steps": [
+   "Heat the oil in a wok over high heat and fry the garlic and onion for 1 minute until fragrant.",
+   "Add the carrot and chinese broccoli and stir-fry for 2 minutes until just tender.",
+   "Push the vegetables aside, crack in the eggs and scramble until softly set.",
+   "Add the chilled rice, breaking up clumps, and toss over high heat for 3 minutes.",
+   "Season with soy sauce, sugar and white pepper and toss until every grain is coated.",
+   "Fold in the spring onions, then serve with cucumber slices and lime wedges."
+  ],
+  "nutritionPerServing": {
+   "calories": 480,
+   "proteinG": 14,
+   "carbsG": 74,
+   "fatG": 15,
+   "fiberG": 4,
+   "micronutrients": {
+    "ironMg": 2.6,
+    "calciumMg": 110,
+    "potassiumMg": 460,
+    "vitaminCMg": 38,
+    "vitaminAMcg": 420,
+    "folateMcg": 95
+   }
+  },
+  "image": {
+   "alt": "Thai fried rice with egg, carrots and greens served with cucumber slices and a lime wedge",
+   "keywords": "khao pad thai fried rice vegetables egg wok breakfast",
+   "url": null
+  }
+ },
+ {
+  "id": "larb-gai-salad",
+  "name": "Larb Gai (Thai Minced Chicken Salad)",
+  "cuisine": "thai",
+  "mealTimes": [
+   "lunch",
+   "dinner"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 10,
+  "dietTags": [
+   "high-protein",
+   "low-calorie",
+   "gluten-free",
+   "dairy-free",
+   "halal"
+  ],
+  "allergens": [
+   "fish"
+  ],
+  "ingredients": [
+   {
+    "item": "chicken mince",
+    "quantity": 300,
+    "unit": "g"
+   },
+   {
+    "item": "sticky rice",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "uncooked, for toasted rice powder"
+   },
+   {
+    "item": "shallot",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "thinly sliced"
+   },
+   {
+    "item": "spring onion",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "sliced"
+   },
+   {
+    "item": "fresh mint leaves",
+    "quantity": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "fresh coriander",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "roughly chopped"
+   },
+   {
+    "item": "fish sauce",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "lime juice",
+    "quantity": 3,
+    "unit": "tbsp"
+   },
+   {
+    "item": "dried chili flakes",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "lettuce leaves",
+    "quantity": 6,
+    "unit": "piece",
+    "note": "for serving cups"
+   }
+  ],
+  "steps": [
+   "Toast the raw sticky rice in a dry pan over medium heat until deep golden, then grind to a coarse powder in a mortar.",
+   "Cook the chicken mince with 2 tbsp water in a pan over medium heat, stirring to keep it crumbly, about 6-7 minutes until no longer pink.",
+   "Take the pan off the heat and let the chicken cool slightly so the herbs stay fresh.",
+   "Stir in fish sauce, lime juice and chili flakes and taste for a sour-salty-spicy balance.",
+   "Fold in shallots, spring onions, mint, coriander and the toasted rice powder.",
+   "Serve warm or at room temperature spooned into crisp lettuce cups."
+  ],
+  "nutritionPerServing": {
+   "calories": 260,
+   "proteinG": 33,
+   "carbsG": 12,
+   "fatG": 9,
+   "fiberG": 2,
+   "micronutrients": {
+    "ironMg": 2.2,
+    "calciumMg": 60,
+    "potassiumMg": 560,
+    "vitaminCMg": 18,
+    "vitaminAMcg": 130,
+    "folateMcg": 65
+   }
+  },
+  "image": {
+   "alt": "Larb gai minced chicken salad with mint, toasted rice powder and lime in lettuce cups",
+   "keywords": "larb gai thai chicken salad mint lime lettuce cups healthy",
+   "url": null
+  }
+ },
+ {
+  "id": "chicken-satay-peanut-sauce",
+  "name": "Chicken Satay with Peanut Sauce",
+  "cuisine": "thai",
+  "mealTimes": [
+   "snack",
+   "dinner"
+  ],
+  "complexity": "medium",
+  "servingsBase": 2,
+  "prepTimeMinutes": 30,
+  "cookTimeMinutes": 15,
+  "dietTags": [
+   "high-protein",
+   "dairy-free",
+   "gluten-free",
+   "halal"
+  ],
+  "allergens": [
+   "peanuts"
+  ],
+  "ingredients": [
+   {
+    "item": "chicken thigh",
+    "quantity": 350,
+    "unit": "g",
+    "note": "boneless, cut into strips"
+   },
+   {
+    "item": "coconut milk",
+    "quantity": 150,
+    "unit": "ml",
+    "note": "divided for marinade and sauce"
+   },
+   {
+    "item": "curry powder",
+    "quantity": 2,
+    "unit": "tsp"
+   },
+   {
+    "item": "ground turmeric",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "lemongrass",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "finely minced"
+   },
+   {
+    "item": "garlic",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "minced"
+   },
+   {
+    "item": "palm sugar",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "salt",
+    "quantity": 0.5,
+    "unit": "tsp"
+   },
+   {
+    "item": "roasted peanuts",
+    "quantity": 0.5,
+    "unit": "cup",
+    "note": "ground, for the sauce"
+   },
+   {
+    "item": "red curry paste",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "tamarind paste",
+    "quantity": 1,
+    "unit": "tsp"
+   },
+   {
+    "item": "bamboo skewers",
+    "quantity": 8,
+    "unit": "piece",
+    "note": "soaked 30 minutes"
+   },
+   {
+    "item": "cucumber",
+    "quantity": 0.5,
+    "unit": "piece",
+    "note": "diced, for relish"
+   }
+  ],
+  "steps": [
+   "Mix 75 ml coconut milk with curry powder, turmeric, lemongrass, garlic, half the palm sugar and the salt; marinate the chicken strips for at least 20 minutes.",
+   "Make the sauce: simmer the remaining coconut milk with red curry paste for 2 minutes until fragrant.",
+   "Stir the ground peanuts, tamarind paste and remaining palm sugar into the sauce with a splash of water and simmer until thick and pourable; set aside.",
+   "Thread the marinated chicken onto the soaked skewers in a ribbon pattern.",
+   "Grill or pan-sear the skewers over medium-high heat for 3-4 minutes per side until charred at the edges and cooked through.",
+   "Serve the skewers hot with the warm peanut sauce and diced cucumber relish."
+  ],
+  "nutritionPerServing": {
+   "calories": 540,
+   "proteinG": 40,
+   "carbsG": 18,
+   "fatG": 35,
+   "fiberG": 4,
+   "micronutrients": {
+    "ironMg": 3.4,
+    "calciumMg": 70,
+    "potassiumMg": 720,
+    "vitaminCMg": 6,
+    "folateMcg": 60
+   }
+  },
+  "image": {
+   "alt": "Grilled chicken satay skewers with a bowl of peanut dipping sauce and cucumber relish",
+   "keywords": "chicken satay skewers peanut sauce thai grilled appetizer",
+   "url": null
+  }
+ },
+ {
+  "id": "yum-woon-sen-glass-noodle-salad",
+  "name": "Yum Woon Sen (Glass Noodle Salad with Tofu)",
+  "cuisine": "thai",
+  "mealTimes": [
+   "lunch",
+   "dinner",
+   "snack"
+  ],
+  "complexity": "easy",
+  "servingsBase": 2,
+  "prepTimeMinutes": 20,
+  "cookTimeMinutes": 8,
+  "dietTags": [
+   "vegan",
+   "vegetarian",
+   "gluten-free",
+   "dairy-free",
+   "low-calorie",
+   "halal"
+  ],
+  "allergens": [
+   "soy",
+   "peanuts"
+  ],
+  "ingredients": [
+   {
+    "item": "glass noodles",
+    "quantity": 100,
+    "unit": "g",
+    "note": "mung bean vermicelli"
+   },
+   {
+    "item": "firm tofu",
+    "quantity": 150,
+    "unit": "g",
+    "note": "cubed and pan-fried"
+   },
+   {
+    "item": "cherry tomatoes",
+    "quantity": 8,
+    "unit": "piece",
+    "note": "halved"
+   },
+   {
+    "item": "celery",
+    "quantity": 1,
+    "unit": "piece",
+    "note": "stalk, sliced on the bias"
+   },
+   {
+    "item": "red onion",
+    "quantity": 0.5,
+    "unit": "piece",
+    "note": "thinly sliced"
+   },
+   {
+    "item": "bird's eye chilies",
+    "quantity": 2,
+    "unit": "piece",
+    "note": "finely chopped"
+   },
+   {
+    "item": "light soy sauce",
+    "quantity": 2,
+    "unit": "tbsp"
+   },
+   {
+    "item": "lime juice",
+    "quantity": 3,
+    "unit": "tbsp"
+   },
+   {
+    "item": "palm sugar",
+    "quantity": 1,
+    "unit": "tbsp"
+   },
+   {
+    "item": "fresh coriander",
+    "quantity": 0.5,
+    "unit": "cup"
+   },
+   {
+    "item": "roasted peanuts",
+    "quantity": 2,
+    "unit": "tbsp",
+    "note": "crushed",
+    "optional": true
+   }
+  ],
+  "steps": [
+   "Soak the glass noodles in hot water for 5-7 minutes until soft, then drain and snip into shorter lengths.",
+   "Pan-fry the tofu cubes in a lightly oiled pan until golden on all sides, about 6 minutes.",
+   "Whisk soy sauce, lime juice, palm sugar and chopped chilies into a dressing until the sugar dissolves.",
+   "Toss the warm noodles with the dressing so they soak up the flavors.",
+   "Add tofu, tomatoes, celery and red onion and toss gently to combine.",
+   "Finish with coriander and crushed peanuts and serve at room temperature."
+  ],
+  "nutritionPerServing": {
+   "calories": 340,
+   "proteinG": 14,
+   "carbsG": 52,
+   "fatG": 10,
+   "fiberG": 4,
+   "micronutrients": {
+    "ironMg": 3.0,
+    "calciumMg": 220,
+    "potassiumMg": 480,
+    "vitaminCMg": 26,
+    "vitaminAMcg": 55,
+    "folateMcg": 70
+   }
+  },
+  "image": {
+   "alt": "Glass noodle salad with golden tofu, cherry tomatoes, herbs and crushed peanuts",
+   "keywords": "yum woon sen glass noodle salad thai tofu lime herbs",
+   "url": null
+  }
+ }
+]

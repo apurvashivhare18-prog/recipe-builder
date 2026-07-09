@@ -1,0 +1,152 @@
+[
+  {
+    "id": "test-1-indian-veg-dinner",
+    "description": "Typical Indian veg dinner with pantry staples",
+    "input": {
+      "cuisine": "indian",
+      "ingredients": ["moong dal", "rice", "onion", "tomato", "ghee", "cumin seeds"],
+      "complexity": "easy",
+      "mealTime": "dinner",
+      "dietRestrictions": ["vegetarian"],
+      "allergies": [],
+      "servings": 2,
+      "nutritionGoals": null
+    },
+    "expectedTopMatches": ["moong-dal-khichdi", "dal-tadka"]
+  },
+  {
+    "id": "test-2-high-protein-breakfast",
+    "description": "High-protein Indian breakfast, minimal time",
+    "input": {
+      "cuisine": "indian",
+      "ingredients": ["moong dal", "onion", "green chili", "oats", "curd"],
+      "complexity": "easy",
+      "mealTime": "breakfast",
+      "dietRestrictions": ["vegetarian"],
+      "allergies": [],
+      "servings": 1,
+      "nutritionGoals": { "highProtein": true }
+    },
+    "expectedTopMatches": ["moong-dal-cheela", "overnight-soaked-oats"]
+  },
+  {
+    "id": "test-3-gluten-free-vegan",
+    "description": "Vegan + gluten-free filter must exclude wheat/dairy recipes",
+    "input": {
+      "cuisine": "indian",
+      "ingredients": ["ragi flour", "onion", "vegetables"],
+      "complexity": "easy",
+      "mealTime": "breakfast",
+      "dietRestrictions": ["vegan", "gluten-free"],
+      "allergies": ["dairy"],
+      "servings": 2,
+      "nutritionGoals": null
+    },
+    "expectedTopMatches": ["ragi-chilla"]
+  },
+  {
+    "id": "test-4-nut-allergy-thai",
+    "description": "Thai dinner with peanut allergy — satay and pad thai must be excluded or flagged",
+    "input": {
+      "cuisine": "thai",
+      "ingredients": ["rice", "chicken", "basil", "garlic", "soy sauce"],
+      "complexity": "medium",
+      "mealTime": "dinner",
+      "dietRestrictions": ["halal"],
+      "allergies": ["peanuts", "nuts"],
+      "servings": 2,
+      "nutritionGoals": null
+    },
+    "expectedTopMatches": ["pad-krapow-gai"]
+  },
+  {
+    "id": "test-5-mexican-snack-lowcal",
+    "description": "Light Mexican snack under calorie goal",
+    "input": {
+      "cuisine": "mexican",
+      "ingredients": ["avocado", "tomato", "onion", "lime", "cucumber"],
+      "complexity": "easy",
+      "mealTime": "snack",
+      "dietRestrictions": ["vegan"],
+      "allergies": [],
+      "servings": 4,
+      "nutritionGoals": { "maxCaloriesPerServing": 300 }
+    },
+    "expectedTopMatches": ["guacamole-veggie-sticks", "pico-de-gallo-salad"]
+  },
+  {
+    "id": "test-6-european-fish-dinner",
+    "description": "Non-veg European dinner, high protein",
+    "input": {
+      "cuisine": "european",
+      "ingredients": ["salmon", "broccoli", "olive oil", "lemon", "garlic"],
+      "complexity": "easy",
+      "mealTime": "dinner",
+      "dietRestrictions": [],
+      "allergies": [],
+      "servings": 2,
+      "nutritionGoals": { "highProtein": true }
+    },
+    "expectedTopMatches": ["grilled-salmon-with-vegetables"]
+  },
+  {
+    "id": "test-7-japanese-vegan-lunch",
+    "description": "Japanese vegan lunch — soy sauce, rice, vegetables",
+    "input": {
+      "cuisine": "japanese",
+      "ingredients": ["rice", "nori", "cucumber", "avocado", "soy sauce"],
+      "complexity": "advanced",
+      "mealTime": "lunch",
+      "dietRestrictions": ["vegan"],
+      "allergies": [],
+      "servings": 3,
+      "nutritionGoals": null
+    },
+    "expectedTopMatches": ["veggie-sushi-rolls"]
+  },
+  {
+    "id": "test-8-no-ingredients-surprise",
+    "description": "User skips ingredients — app should still suggest by other filters",
+    "input": {
+      "cuisine": "indian",
+      "ingredients": [],
+      "complexity": "easy",
+      "mealTime": "snack",
+      "dietRestrictions": ["vegetarian"],
+      "allergies": [],
+      "servings": 2,
+      "nutritionGoals": null
+    },
+    "expectedTopMatches": ["sattu-drink"]
+  },
+  {
+    "id": "test-9-advanced-cook",
+    "description": "Ambitious cook wants an advanced Thai recipe",
+    "input": {
+      "cuisine": "thai",
+      "ingredients": ["coconut milk", "green chili", "galangal", "lemongrass", "tofu"],
+      "complexity": "advanced",
+      "mealTime": "dinner",
+      "dietRestrictions": ["vegan"],
+      "allergies": [],
+      "servings": 4,
+      "nutritionGoals": null
+    },
+    "expectedTopMatches": ["thai-green-curry-vegetables"]
+  },
+  {
+    "id": "test-10-serving-scale-check",
+    "description": "Servings=6 — verify quantities and nutrition scale from servingsBase",
+    "input": {
+      "cuisine": "indian",
+      "ingredients": ["ragi flour", "bajra flour", "water"],
+      "complexity": "easy",
+      "mealTime": "dinner",
+      "dietRestrictions": ["vegan", "gluten-free"],
+      "allergies": [],
+      "servings": 6,
+      "nutritionGoals": null
+    },
+    "expectedTopMatches": ["ragi-bajra-roti"]
+  }
+]

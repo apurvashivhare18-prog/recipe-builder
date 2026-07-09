@@ -1,0 +1,498 @@
+[
+  {
+    "id": "miso-soup-with-tofu",
+    "name": "Miso Soup with Tofu and Wakame",
+    "cuisine": "japanese",
+    "mealTimes": ["breakfast", "dinner"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 10,
+    "dietTags": ["dairy-free", "low-calorie"],
+    "allergens": ["soy", "fish"],
+    "ingredients": [
+      { "item": "dashi stock", "quantity": 500, "unit": "ml", "note": "made from kombu and bonito flakes" },
+      { "item": "miso paste", "quantity": 2, "unit": "tbsp", "note": "white or awase miso" },
+      { "item": "silken tofu", "quantity": 150, "unit": "g", "note": "cut into 1 cm cubes" },
+      { "item": "dried wakame seaweed", "quantity": 1, "unit": "tbsp" },
+      { "item": "spring onion", "quantity": 1, "unit": "piece", "note": "thinly sliced" }
+    ],
+    "steps": [
+      "Soak the dried wakame in a small bowl of water for 5 minutes, then drain.",
+      "Bring the dashi stock to a gentle simmer in a saucepan over medium heat.",
+      "Add the tofu cubes and rehydrated wakame and simmer gently for 2 minutes.",
+      "Turn the heat to low, place the miso paste in a ladle and dissolve it into the soup; do not let it boil after adding miso.",
+      "Ladle into bowls, top with sliced spring onion and serve hot."
+    ],
+    "nutritionPerServing": {
+      "calories": 90,
+      "proteinG": 6,
+      "carbsG": 8,
+      "fatG": 4,
+      "fiberG": 1.5,
+      "micronutrients": {
+        "calciumMg": 120,
+        "potassiumMg": 260,
+        "ironMg": 1.2,
+        "folateMcg": 30
+      }
+    },
+    "image": {
+      "alt": "Steaming bowl of miso soup with cubes of silken tofu, wakame seaweed and sliced spring onion",
+      "keywords": "miso soup tofu wakame japanese bowl steam",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "teriyaki-chicken",
+    "name": "Classic Teriyaki Chicken",
+    "cuisine": "japanese",
+    "mealTimes": ["lunch", "dinner"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "dietTags": ["high-protein", "dairy-free", "halal"],
+    "allergens": ["soy", "gluten"],
+    "ingredients": [
+      { "item": "chicken thigh", "quantity": 400, "unit": "g", "note": "boneless, skin-on or skinless" },
+      { "item": "soy sauce", "quantity": 3, "unit": "tbsp" },
+      { "item": "mirin", "quantity": 2, "unit": "tbsp" },
+      { "item": "sake", "quantity": 2, "unit": "tbsp", "optional": true },
+      { "item": "sugar", "quantity": 1, "unit": "tbsp" },
+      { "item": "vegetable oil", "quantity": 1, "unit": "tsp" },
+      { "item": "steamed rice", "quantity": 1.5, "unit": "cup", "note": "cooked, for serving" },
+      { "item": "spring onion", "quantity": 1, "unit": "piece", "note": "sliced, for garnish", "optional": true }
+    ],
+    "steps": [
+      "Mix the soy sauce, mirin, sake and sugar in a small bowl until the sugar dissolves.",
+      "Pat the chicken dry and prick the skin lightly with a fork so the sauce penetrates.",
+      "Heat the oil in a frying pan over medium heat and cook the chicken skin-side down for 5-6 minutes until golden.",
+      "Flip the chicken, cover, and cook for another 4-5 minutes until cooked through.",
+      "Wipe excess fat from the pan, pour in the sauce and simmer for 2-3 minutes, turning the chicken to glaze it as the sauce thickens.",
+      "Slice the chicken, spoon the glaze over the top and serve with steamed rice and spring onion."
+    ],
+    "nutritionPerServing": {
+      "calories": 420,
+      "proteinG": 35,
+      "carbsG": 28,
+      "fatG": 17,
+      "fiberG": 1,
+      "micronutrients": {
+        "ironMg": 1.8,
+        "potassiumMg": 420
+      }
+    },
+    "image": {
+      "alt": "Glazed teriyaki chicken slices with glossy sauce served over steamed white rice",
+      "keywords": "teriyaki chicken glaze rice japanese dish",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "vegetable-yakisoba",
+    "name": "Vegetable Yakisoba Stir-Fried Noodles",
+    "cuisine": "japanese",
+    "mealTimes": ["lunch", "dinner"],
+    "complexity": "medium",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 10,
+    "dietTags": ["vegetarian", "dairy-free", "high-fiber"],
+    "allergens": ["gluten", "soy", "sesame"],
+    "ingredients": [
+      { "item": "yakisoba noodles", "quantity": 300, "unit": "g", "note": "fresh or pre-steamed" },
+      { "item": "cabbage", "quantity": 2, "unit": "cup", "note": "roughly chopped" },
+      { "item": "carrot", "quantity": 1, "unit": "piece", "note": "cut into thin strips" },
+      { "item": "shiitake mushrooms", "quantity": 100, "unit": "g", "note": "sliced" },
+      { "item": "bean sprouts", "quantity": 1, "unit": "cup" },
+      { "item": "soy sauce", "quantity": 2, "unit": "tbsp" },
+      { "item": "worcestershire sauce", "quantity": 2, "unit": "tbsp", "note": "or yakisoba sauce" },
+      { "item": "sesame oil", "quantity": 1, "unit": "tbsp" },
+      { "item": "toasted sesame seeds", "quantity": 1, "unit": "tsp", "optional": true },
+      { "item": "pickled red ginger", "quantity": 1, "unit": "tbsp", "note": "beni shoga, for garnish", "optional": true }
+    ],
+    "steps": [
+      "Loosen the yakisoba noodles under warm running water and drain well.",
+      "Whisk the soy sauce and worcestershire sauce together to make the stir-fry sauce.",
+      "Heat the sesame oil in a large wok over high heat and stir-fry the carrot and mushrooms for 2 minutes.",
+      "Add the cabbage and bean sprouts and stir-fry for another 2 minutes until just tender.",
+      "Add the noodles and sauce and toss everything together for 2-3 minutes until the noodles are coated and lightly charred.",
+      "Serve topped with sesame seeds and pickled red ginger."
+    ],
+    "nutritionPerServing": {
+      "calories": 380,
+      "proteinG": 12,
+      "carbsG": 62,
+      "fatG": 10,
+      "fiberG": 6,
+      "micronutrients": {
+        "vitaminCMg": 35,
+        "vitaminAMcg": 350,
+        "potassiumMg": 520,
+        "ironMg": 2.4,
+        "folateMcg": 80
+      }
+    },
+    "image": {
+      "alt": "Wok-fried yakisoba noodles tossed with cabbage, carrots, mushrooms and sesame seeds",
+      "keywords": "yakisoba vegetable noodles stir fry wok japanese",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "salmon-onigiri",
+    "name": "Salmon Onigiri Rice Balls",
+    "cuisine": "japanese",
+    "mealTimes": ["snack", "lunch"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 25,
+    "dietTags": ["dairy-free", "gluten-free"],
+    "allergens": ["fish"],
+    "ingredients": [
+      { "item": "japanese short-grain rice", "quantity": 1, "unit": "cup", "note": "rinsed until water runs clear" },
+      { "item": "water", "quantity": 300, "unit": "ml" },
+      { "item": "salmon fillet", "quantity": 100, "unit": "g" },
+      { "item": "salt", "quantity": 0.5, "unit": "tsp" },
+      { "item": "nori sheets", "quantity": 1, "unit": "piece", "note": "cut into strips" }
+    ],
+    "steps": [
+      "Cook the rinsed rice with the water in a rice cooker or covered saucepan until tender, then let it rest for 10 minutes.",
+      "Season the salmon with a pinch of salt and grill or pan-fry for 3-4 minutes per side until cooked, then flake with a fork.",
+      "Wet your hands with water and rub a little salt on your palms to stop the rice sticking.",
+      "Scoop a portion of warm rice into your hand, press a spoonful of flaked salmon into the center and cover it with more rice.",
+      "Gently press and rotate the rice into a firm triangle shape.",
+      "Wrap each onigiri with a strip of nori and serve warm or at room temperature."
+    ],
+    "nutritionPerServing": {
+      "calories": 300,
+      "proteinG": 15,
+      "carbsG": 42,
+      "fatG": 7,
+      "fiberG": 1.5,
+      "micronutrients": {
+        "potassiumMg": 340,
+        "ironMg": 1.1
+      }
+    },
+    "image": {
+      "alt": "Triangle-shaped onigiri rice balls wrapped in nori with flaked grilled salmon filling",
+      "keywords": "onigiri rice ball nori salmon japanese snack",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "tamagoyaki",
+    "name": "Tamagoyaki Rolled Omelette",
+    "cuisine": "japanese",
+    "mealTimes": ["breakfast", "snack"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 10,
+    "dietTags": ["vegetarian", "dairy-free", "low-calorie", "high-protein"],
+    "allergens": ["egg", "soy", "gluten"],
+    "ingredients": [
+      { "item": "eggs", "quantity": 4, "unit": "piece" },
+      { "item": "soy sauce", "quantity": 1, "unit": "tsp" },
+      { "item": "mirin", "quantity": 1, "unit": "tsp" },
+      { "item": "sugar", "quantity": 1, "unit": "tsp" },
+      { "item": "vegetable oil", "quantity": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Whisk the eggs with the soy sauce, mirin and sugar until just combined, avoiding too much foam.",
+      "Heat a lightly oiled rectangular or small frying pan over medium heat.",
+      "Pour in a thin layer of egg, let it set almost fully, then roll it toward one end of the pan.",
+      "Oil the empty part of the pan, pour in another thin layer, lifting the roll so the egg flows underneath, then roll again around the first roll.",
+      "Repeat until all the egg is used and the roll is golden on the outside.",
+      "Rest the roll for 2 minutes, slice into thick pieces and serve."
+    ],
+    "nutritionPerServing": {
+      "calories": 190,
+      "proteinG": 13,
+      "carbsG": 5,
+      "fatG": 13,
+      "fiberG": 0,
+      "micronutrients": {
+        "vitaminAMcg": 160,
+        "ironMg": 1.8,
+        "folateMcg": 45
+      }
+    },
+    "image": {
+      "alt": "Sliced golden tamagoyaki rolled omelette pieces arranged on a small plate",
+      "keywords": "tamagoyaki japanese rolled omelette egg breakfast",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "chicken-katsu-curry",
+    "name": "Chicken Katsu Curry",
+    "cuisine": "japanese",
+    "mealTimes": ["dinner"],
+    "complexity": "advanced",
+    "servingsBase": 2,
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 40,
+    "dietTags": ["high-protein", "dairy-free", "halal"],
+    "allergens": ["gluten", "egg", "soy"],
+    "ingredients": [
+      { "item": "chicken breast", "quantity": 2, "unit": "piece", "note": "butterflied and lightly pounded" },
+      { "item": "plain flour", "quantity": 0.5, "unit": "cup" },
+      { "item": "eggs", "quantity": 1, "unit": "piece", "note": "beaten" },
+      { "item": "panko breadcrumbs", "quantity": 1.5, "unit": "cup" },
+      { "item": "vegetable oil", "quantity": 200, "unit": "ml", "note": "for shallow frying" },
+      { "item": "onion", "quantity": 1, "unit": "piece", "note": "sliced" },
+      { "item": "carrot", "quantity": 1, "unit": "piece", "note": "chopped" },
+      { "item": "potato", "quantity": 1, "unit": "piece", "note": "diced" },
+      { "item": "curry powder", "quantity": 1.5, "unit": "tbsp" },
+      { "item": "plain flour", "quantity": 2, "unit": "tbsp", "note": "for the curry roux" },
+      { "item": "soy sauce", "quantity": 1, "unit": "tbsp" },
+      { "item": "chicken stock", "quantity": 500, "unit": "ml" },
+      { "item": "steamed rice", "quantity": 1.5, "unit": "cup", "note": "cooked, for serving" }
+    ],
+    "steps": [
+      "Saute the onion, carrot and potato in a tablespoon of oil over medium heat for 5 minutes until the onion softens.",
+      "Stir in 2 tablespoons of flour and the curry powder and cook for 1 minute to make a roux.",
+      "Gradually whisk in the chicken stock and soy sauce, then simmer for 15-20 minutes until the vegetables are tender and the sauce is thick; keep warm.",
+      "Season the chicken, then coat each piece in flour, dip in beaten egg and press firmly into the panko breadcrumbs.",
+      "Heat the oil to 170 C and shallow-fry the chicken for 3-4 minutes per side until deep golden and cooked through.",
+      "Drain the katsu on a rack, rest for 2 minutes, then slice into strips.",
+      "Plate the rice, arrange the sliced katsu alongside and ladle the curry sauce over the top."
+    ],
+    "nutritionPerServing": {
+      "calories": 650,
+      "proteinG": 38,
+      "carbsG": 70,
+      "fatG": 24,
+      "fiberG": 5,
+      "micronutrients": {
+        "ironMg": 3.2,
+        "potassiumMg": 780,
+        "vitaminAMcg": 320,
+        "vitaminCMg": 12
+      }
+    },
+    "image": {
+      "alt": "Crispy sliced chicken katsu over rice with rich Japanese curry sauce and vegetables",
+      "keywords": "chicken katsu curry panko rice japanese sauce",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "edamame-with-sea-salt",
+    "name": "Steamed Edamame with Sea Salt",
+    "cuisine": "japanese",
+    "mealTimes": ["snack"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 2,
+    "cookTimeMinutes": 6,
+    "dietTags": ["vegan", "vegetarian", "gluten-free", "dairy-free", "high-protein", "high-fiber", "low-calorie", "halal"],
+    "allergens": ["soy"],
+    "ingredients": [
+      { "item": "edamame pods", "quantity": 300, "unit": "g", "note": "fresh or frozen" },
+      { "item": "sea salt", "quantity": 1, "unit": "tsp" },
+      { "item": "water", "quantity": 1000, "unit": "ml" }
+    ],
+    "steps": [
+      "Bring the water to a rolling boil in a large saucepan.",
+      "Add the edamame pods and boil for 4-5 minutes until the beans are tender but still bright green.",
+      "Drain the pods well in a colander.",
+      "Toss the hot pods with the sea salt in a bowl and serve warm, squeezing the beans out of the pods to eat."
+    ],
+    "nutritionPerServing": {
+      "calories": 120,
+      "proteinG": 11,
+      "carbsG": 9,
+      "fatG": 5,
+      "fiberG": 5,
+      "micronutrients": {
+        "folateMcg": 240,
+        "ironMg": 2.3,
+        "potassiumMg": 430,
+        "calciumMg": 60,
+        "vitaminCMg": 6
+      }
+    },
+    "image": {
+      "alt": "Bowl of bright green steamed edamame pods sprinkled with flaky sea salt",
+      "keywords": "edamame pods sea salt bowl japanese snack",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "salmon-teriyaki-bowl",
+    "name": "Salmon Teriyaki Rice Bowl",
+    "cuisine": "japanese",
+    "mealTimes": ["lunch", "dinner"],
+    "complexity": "medium",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 20,
+    "dietTags": ["high-protein", "dairy-free"],
+    "allergens": ["fish", "soy", "gluten", "sesame"],
+    "ingredients": [
+      { "item": "salmon fillet", "quantity": 2, "unit": "piece", "note": "about 150 g each, skin on" },
+      { "item": "soy sauce", "quantity": 3, "unit": "tbsp" },
+      { "item": "mirin", "quantity": 2, "unit": "tbsp" },
+      { "item": "honey", "quantity": 1, "unit": "tbsp" },
+      { "item": "ginger", "quantity": 1, "unit": "tsp", "note": "grated" },
+      { "item": "japanese short-grain rice", "quantity": 1, "unit": "cup", "note": "rinsed" },
+      { "item": "broccoli florets", "quantity": 1.5, "unit": "cup", "note": "steamed" },
+      { "item": "toasted sesame seeds", "quantity": 1, "unit": "tsp" },
+      { "item": "vegetable oil", "quantity": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Cook the rice according to package directions and keep warm.",
+      "Whisk the soy sauce, mirin, honey and grated ginger to make the teriyaki sauce.",
+      "Heat the oil in a non-stick pan over medium heat and cook the salmon skin-side down for 4 minutes until crisp.",
+      "Flip the salmon and cook for 2 minutes, then pour in the sauce and spoon it over the fish as it bubbles and thickens for 2-3 minutes.",
+      "Steam the broccoli florets until just tender while the salmon glazes.",
+      "Divide the rice between two bowls, top with the glazed salmon and broccoli, drizzle over the remaining pan sauce and sprinkle with sesame seeds."
+    ],
+    "nutritionPerServing": {
+      "calories": 560,
+      "proteinG": 34,
+      "carbsG": 58,
+      "fatG": 20,
+      "fiberG": 4,
+      "micronutrients": {
+        "potassiumMg": 850,
+        "vitaminCMg": 45,
+        "ironMg": 2.1,
+        "folateMcg": 90
+      }
+    },
+    "image": {
+      "alt": "Rice bowl topped with glazed teriyaki salmon fillet, steamed broccoli and sesame seeds",
+      "keywords": "salmon teriyaki bowl rice broccoli sesame japanese",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "veggie-sushi-rolls",
+    "name": "Vegetable Sushi Rolls",
+    "cuisine": "japanese",
+    "mealTimes": ["lunch", "snack"],
+    "complexity": "advanced",
+    "servingsBase": 2,
+    "prepTimeMinutes": 40,
+    "cookTimeMinutes": 20,
+    "dietTags": ["vegan", "vegetarian", "dairy-free", "low-calorie", "high-fiber", "halal"],
+    "allergens": ["soy", "gluten", "sesame"],
+    "ingredients": [
+      { "item": "japanese short-grain rice", "quantity": 1, "unit": "cup", "note": "rinsed" },
+      { "item": "rice vinegar", "quantity": 2, "unit": "tbsp" },
+      { "item": "sugar", "quantity": 1, "unit": "tbsp" },
+      { "item": "salt", "quantity": 0.5, "unit": "tsp" },
+      { "item": "nori sheets", "quantity": 3, "unit": "piece" },
+      { "item": "cucumber", "quantity": 0.5, "unit": "piece", "note": "cut into thin batons" },
+      { "item": "avocado", "quantity": 1, "unit": "piece", "note": "sliced" },
+      { "item": "carrot", "quantity": 1, "unit": "piece", "note": "cut into thin batons" },
+      { "item": "toasted sesame seeds", "quantity": 1, "unit": "tsp" },
+      { "item": "soy sauce", "quantity": 2, "unit": "tbsp", "note": "for dipping", "optional": true },
+      { "item": "pickled ginger", "quantity": 1, "unit": "tbsp", "optional": true }
+    ],
+    "steps": [
+      "Cook the rice until tender, then transfer to a wide bowl.",
+      "Warm the rice vinegar, sugar and salt until dissolved, fold gently into the hot rice with a cutting motion and let the seasoned rice cool to room temperature.",
+      "Place a nori sheet shiny-side down on a bamboo rolling mat.",
+      "With wet hands, spread a thin, even layer of rice over the nori, leaving a 2 cm border at the top edge, and sprinkle with sesame seeds.",
+      "Lay cucumber, avocado and carrot batons in a line across the center of the rice.",
+      "Lift the near edge of the mat and roll firmly away from you, tucking the filling in as you go, then seal the border with a dab of water.",
+      "Rest the roll seam-side down for a minute, then slice into 8 pieces with a sharp, damp knife.",
+      "Repeat with the remaining sheets and serve with soy sauce and pickled ginger."
+    ],
+    "nutritionPerServing": {
+      "calories": 310,
+      "proteinG": 7,
+      "carbsG": 62,
+      "fatG": 4,
+      "fiberG": 6,
+      "micronutrients": {
+        "vitaminAMcg": 380,
+        "vitaminCMg": 10,
+        "potassiumMg": 480,
+        "folateMcg": 85,
+        "ironMg": 1.6
+      }
+    },
+    "image": {
+      "alt": "Sliced vegetable sushi rolls filled with avocado, cucumber and carrot on a wooden board",
+      "keywords": "vegetable sushi maki rolls avocado cucumber japanese",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  },
+  {
+    "id": "oyakodon",
+    "name": "Oyakodon Chicken and Egg Rice Bowl",
+    "cuisine": "japanese",
+    "mealTimes": ["lunch", "dinner"],
+    "complexity": "medium",
+    "servingsBase": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "dietTags": ["high-protein", "dairy-free", "halal"],
+    "allergens": ["egg", "soy", "gluten", "fish"],
+    "ingredients": [
+      { "item": "chicken thigh", "quantity": 300, "unit": "g", "note": "boneless, cut into bite-size pieces" },
+      { "item": "eggs", "quantity": 3, "unit": "piece", "note": "lightly beaten" },
+      { "item": "onion", "quantity": 1, "unit": "piece", "note": "thinly sliced" },
+      { "item": "dashi stock", "quantity": 200, "unit": "ml" },
+      { "item": "soy sauce", "quantity": 2, "unit": "tbsp" },
+      { "item": "mirin", "quantity": 2, "unit": "tbsp" },
+      { "item": "sugar", "quantity": 1, "unit": "tsp" },
+      { "item": "steamed rice", "quantity": 2, "unit": "cup", "note": "cooked, hot" },
+      { "item": "spring onion", "quantity": 1, "unit": "piece", "note": "sliced, for garnish", "optional": true }
+    ],
+    "steps": [
+      "Combine the dashi, soy sauce, mirin and sugar in a wide shallow pan and bring to a simmer.",
+      "Add the sliced onion and simmer for 3 minutes until softened.",
+      "Add the chicken pieces in a single layer and simmer for 6-8 minutes until cooked through.",
+      "Pour two-thirds of the beaten egg evenly over the chicken, cover and cook for 1 minute until barely set.",
+      "Drizzle in the remaining egg, cover and cook for 30 seconds more so the top stays silky and slightly runny.",
+      "Divide the hot rice between two deep bowls, slide the chicken and egg mixture with its sauce over the rice and top with spring onion."
+    ],
+    "nutritionPerServing": {
+      "calories": 550,
+      "proteinG": 36,
+      "carbsG": 60,
+      "fatG": 17,
+      "fiberG": 2,
+      "micronutrients": {
+        "ironMg": 2.6,
+        "potassiumMg": 560,
+        "vitaminAMcg": 130,
+        "folateMcg": 55
+      }
+    },
+    "image": {
+      "alt": "Oyakodon bowl of simmered chicken and softly set egg over steamed rice, garnished with spring onion",
+      "keywords": "oyakodon chicken egg rice bowl donburi japanese",
+      "url": null,
+      "credit": null,
+      "source": null
+    }
+  }
+]

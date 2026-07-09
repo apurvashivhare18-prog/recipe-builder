@@ -1,0 +1,539 @@
+[
+  {
+    "id": "black-bean-tacos",
+    "name": "Black Bean Tacos with Cabbage Slaw",
+    "cuisine": "mexican",
+    "mealTimes": ["lunch", "dinner"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 10,
+    "dietTags": ["vegetarian", "vegan", "halal", "gluten-free", "dairy-free", "high-fiber"],
+    "allergens": [],
+    "ingredients": [
+      { "item": "black beans", "quantity": 1.5, "unit": "cup", "note": "cooked or canned, drained and rinsed" },
+      { "item": "corn tortillas", "quantity": 6, "unit": "piece" },
+      { "item": "red cabbage", "quantity": 1, "unit": "cup", "note": "finely shredded" },
+      { "item": "lime", "quantity": 1, "unit": "piece", "note": "juiced" },
+      { "item": "ground cumin", "quantity": 1, "unit": "tsp" },
+      { "item": "smoked paprika", "quantity": 0.5, "unit": "tsp" },
+      { "item": "olive oil", "quantity": 1, "unit": "tbsp" },
+      { "item": "garlic", "quantity": 2, "unit": "piece", "note": "cloves, minced" },
+      { "item": "fresh cilantro", "quantity": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "avocado", "quantity": 0.5, "unit": "piece", "note": "sliced", "optional": true },
+      { "item": "salt", "quantity": 1, "unit": "to-taste" }
+    ],
+    "steps": [
+      "Heat olive oil in a skillet over medium heat and saute the minced garlic for 30 seconds until fragrant.",
+      "Add the black beans, cumin, smoked paprika, and a splash of water; simmer for 5 minutes, mashing lightly with a spoon.",
+      "Toss the shredded cabbage with half the lime juice, a pinch of salt, and half the cilantro to make a quick slaw.",
+      "Warm the corn tortillas in a dry pan for about 30 seconds per side until soft and pliable.",
+      "Fill each tortilla with the spiced beans, top with slaw and avocado slices if using.",
+      "Finish with the remaining lime juice and cilantro, then serve immediately."
+    ],
+    "nutritionPerServing": {
+      "calories": 420,
+      "proteinG": 15,
+      "carbsG": 68,
+      "fatG": 11,
+      "fiberG": 17,
+      "micronutrients": {
+        "ironMg": 4.2,
+        "calciumMg": 140,
+        "potassiumMg": 780,
+        "vitaminCMg": 32,
+        "folateMcg": 180
+      }
+    },
+    "image": {
+      "alt": "Three black bean tacos on corn tortillas topped with shredded red cabbage slaw, avocado slices, and cilantro",
+      "keywords": "black bean tacos corn tortilla cabbage slaw avocado vegan mexican street food",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Black_bean_corn_tacos_at_Down_The_Rabbit_Hole_2018.jpg/960px-Black_bean_corn_tacos_at_Down_The_Rabbit_Hole_2018.jpg",
+      "credit": "Photo: FakirNL, CC BY-SA 4.0, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Black_bean_corn_tacos_at_Down_The_Rabbit_Hole_2018.jpg"
+    }
+  },
+  {
+    "id": "chicken-fajitas",
+    "name": "Skillet Chicken Fajitas",
+    "cuisine": "mexican",
+    "mealTimes": ["lunch", "dinner"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 15,
+    "dietTags": ["halal", "dairy-free", "high-protein"],
+    "allergens": ["gluten"],
+    "ingredients": [
+      { "item": "chicken breast", "quantity": 350, "unit": "g", "note": "sliced into strips" },
+      { "item": "red bell pepper", "quantity": 1, "unit": "piece", "note": "sliced" },
+      { "item": "green bell pepper", "quantity": 1, "unit": "piece", "note": "sliced" },
+      { "item": "red onion", "quantity": 1, "unit": "piece", "note": "sliced" },
+      { "item": "flour tortillas", "quantity": 4, "unit": "piece" },
+      { "item": "olive oil", "quantity": 2, "unit": "tbsp" },
+      { "item": "chili powder", "quantity": 2, "unit": "tsp" },
+      { "item": "ground cumin", "quantity": 1, "unit": "tsp" },
+      { "item": "garlic powder", "quantity": 1, "unit": "tsp" },
+      { "item": "dried oregano", "quantity": 0.5, "unit": "tsp" },
+      { "item": "lime", "quantity": 1, "unit": "piece", "note": "cut into wedges" },
+      { "item": "salt", "quantity": 1, "unit": "to-taste" }
+    ],
+    "steps": [
+      "Toss the chicken strips with half the oil, chili powder, cumin, garlic powder, oregano, and salt; let sit for 10 minutes.",
+      "Heat a large skillet over high heat and cook the chicken in a single layer for 5-6 minutes, turning once, until browned and cooked through; set aside.",
+      "Add the remaining oil to the same skillet and sear the peppers and onion for 5-6 minutes until charred at the edges but still crisp.",
+      "Return the chicken to the pan, toss everything together, and squeeze over half the lime.",
+      "Warm the tortillas in a dry pan or directly over a low flame for a few seconds per side.",
+      "Serve the sizzling fajita mix with warm tortillas and lime wedges on the side."
+    ],
+    "nutritionPerServing": {
+      "calories": 560,
+      "proteinG": 45,
+      "carbsG": 48,
+      "fatG": 20,
+      "fiberG": 7,
+      "micronutrients": {
+        "ironMg": 3.5,
+        "calciumMg": 110,
+        "potassiumMg": 900,
+        "vitaminCMg": 120,
+        "vitaminAMcg": 160
+      }
+    },
+    "image": {
+      "alt": "Sizzling chicken fajitas with charred bell peppers and onions in a cast-iron skillet, served with warm tortillas and lime wedges",
+      "keywords": "chicken fajitas skillet bell peppers onions cast iron tortillas mexican dinner",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Chicken_fajitas_-_La_Hacienda_-_Sarah_Stierch.jpg/960px-Chicken_fajitas_-_La_Hacienda_-_Sarah_Stierch.jpg",
+      "credit": "Photo: Missvain, CC BY 4.0, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Chicken_fajitas_-_La_Hacienda_-_Sarah_Stierch.jpg"
+    }
+  },
+  {
+    "id": "huevos-rancheros",
+    "name": "Huevos Rancheros",
+    "cuisine": "mexican",
+    "mealTimes": ["breakfast"],
+    "complexity": "medium",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 20,
+    "dietTags": ["vegetarian", "halal", "gluten-free", "high-protein"],
+    "allergens": ["egg"],
+    "ingredients": [
+      { "item": "eggs", "quantity": 4, "unit": "piece" },
+      { "item": "corn tortillas", "quantity": 4, "unit": "piece" },
+      { "item": "tomatoes", "quantity": 3, "unit": "piece", "note": "roughly chopped" },
+      { "item": "white onion", "quantity": 0.5, "unit": "piece", "note": "chopped" },
+      { "item": "jalapeno", "quantity": 1, "unit": "piece", "note": "deseeded for milder heat" },
+      { "item": "garlic", "quantity": 2, "unit": "piece", "note": "cloves" },
+      { "item": "refried black beans", "quantity": 1, "unit": "cup", "note": "warmed" },
+      { "item": "olive oil", "quantity": 2, "unit": "tbsp" },
+      { "item": "fresh cilantro", "quantity": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "queso fresco", "quantity": 30, "unit": "g", "note": "crumbled", "optional": true },
+      { "item": "salt", "quantity": 1, "unit": "to-taste" }
+    ],
+    "steps": [
+      "Blend the tomatoes, onion, jalapeno, and garlic into a coarse puree for the ranchero sauce.",
+      "Simmer the sauce in a saucepan with a teaspoon of oil for 10 minutes until thickened; season with salt.",
+      "Lightly fry the corn tortillas in a little oil for about 30 seconds per side until just crisp; drain on paper towels.",
+      "Fry the eggs sunny-side up in the same pan until the whites are set but the yolks are still runny.",
+      "Spread warm refried beans over each tortilla and top with a fried egg.",
+      "Spoon the warm ranchero sauce around the eggs, scatter with cilantro and queso fresco if using, and serve at once."
+    ],
+    "nutritionPerServing": {
+      "calories": 520,
+      "proteinG": 24,
+      "carbsG": 52,
+      "fatG": 24,
+      "fiberG": 11,
+      "micronutrients": {
+        "ironMg": 4.8,
+        "calciumMg": 190,
+        "potassiumMg": 850,
+        "vitaminCMg": 28,
+        "vitaminAMcg": 220,
+        "folateMcg": 140
+      }
+    },
+    "image": {
+      "alt": "Huevos rancheros with two sunny-side-up eggs on crispy corn tortillas, covered in red ranchero sauce with refried beans and cilantro",
+      "keywords": "huevos rancheros fried eggs ranchero sauce corn tortilla mexican breakfast",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Huevos_rancheros_-_Pescadero.jpg/960px-Huevos_rancheros_-_Pescadero.jpg",
+      "credit": "Photo: Daderot, CC0, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Huevos_rancheros_-_Pescadero.jpg"
+    }
+  },
+  {
+    "id": "guacamole-veggie-sticks",
+    "name": "Guacamole with Veggie Sticks",
+    "cuisine": "mexican",
+    "mealTimes": ["snack"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 0,
+    "dietTags": ["vegetarian", "vegan", "halal", "gluten-free", "dairy-free", "low-calorie", "high-fiber"],
+    "allergens": [],
+    "ingredients": [
+      { "item": "avocado", "quantity": 2, "unit": "piece", "note": "ripe" },
+      { "item": "lime", "quantity": 1, "unit": "piece", "note": "juiced" },
+      { "item": "roma tomato", "quantity": 1, "unit": "piece", "note": "deseeded and diced" },
+      { "item": "red onion", "quantity": 2, "unit": "tbsp", "note": "finely diced" },
+      { "item": "jalapeno", "quantity": 0.5, "unit": "piece", "note": "minced", "optional": true },
+      { "item": "fresh cilantro", "quantity": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "carrot", "quantity": 2, "unit": "piece", "note": "cut into sticks" },
+      { "item": "cucumber", "quantity": 1, "unit": "piece", "note": "cut into sticks" },
+      { "item": "celery", "quantity": 2, "unit": "piece", "note": "stalks, cut into sticks" },
+      { "item": "salt", "quantity": 1, "unit": "to-taste" }
+    ],
+    "steps": [
+      "Halve the avocados, remove the pits, and scoop the flesh into a bowl.",
+      "Mash the avocado with a fork, leaving some chunks for texture.",
+      "Fold in the lime juice, diced tomato, red onion, jalapeno if using, and cilantro.",
+      "Season with salt, taste, and adjust the lime and heat to your liking.",
+      "Arrange the carrot, cucumber, and celery sticks around the bowl and serve right away."
+    ],
+    "nutritionPerServing": {
+      "calories": 280,
+      "proteinG": 5,
+      "carbsG": 24,
+      "fatG": 20,
+      "fiberG": 13,
+      "micronutrients": {
+        "potassiumMg": 1050,
+        "vitaminCMg": 30,
+        "vitaminAMcg": 520,
+        "folateMcg": 130
+      }
+    },
+    "image": {
+      "alt": "Bowl of chunky guacamole garnished with cilantro, surrounded by carrot, cucumber, and celery sticks",
+      "keywords": "guacamole avocado dip vegetable sticks crudites healthy snack mexican",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Guacamole_in_a_bowl_by_Jon_Sullivan_%284_April_2004%29.jpg/960px-Guacamole_in_a_bowl_by_Jon_Sullivan_%284_April_2004%29.jpg",
+      "credit": "Photo: Jon Sullivan, Public domain, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Guacamole_in_a_bowl_by_Jon_Sullivan_(4_April_2004).jpg"
+    }
+  },
+  {
+    "id": "chicken-burrito-bowl",
+    "name": "Chicken Burrito Bowl",
+    "cuisine": "mexican",
+    "mealTimes": ["lunch", "dinner"],
+    "complexity": "medium",
+    "servingsBase": 2,
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 25,
+    "dietTags": ["halal", "gluten-free", "high-protein", "high-fiber"],
+    "allergens": ["dairy"],
+    "ingredients": [
+      { "item": "chicken thigh", "quantity": 300, "unit": "g", "note": "boneless, skinless" },
+      { "item": "brown rice", "quantity": 0.75, "unit": "cup", "note": "uncooked" },
+      { "item": "black beans", "quantity": 1, "unit": "cup", "note": "cooked, drained" },
+      { "item": "sweet corn", "quantity": 0.5, "unit": "cup", "note": "kernels" },
+      { "item": "romaine lettuce", "quantity": 2, "unit": "cup", "note": "shredded" },
+      { "item": "avocado", "quantity": 1, "unit": "piece", "note": "diced" },
+      { "item": "chipotle in adobo", "quantity": 1, "unit": "tbsp", "note": "minced" },
+      { "item": "lime", "quantity": 1, "unit": "piece", "note": "juiced" },
+      { "item": "ground cumin", "quantity": 1, "unit": "tsp" },
+      { "item": "olive oil", "quantity": 1, "unit": "tbsp" },
+      { "item": "greek yogurt", "quantity": 3, "unit": "tbsp", "note": "for drizzling", "optional": true },
+      { "item": "salt", "quantity": 1, "unit": "to-taste" }
+    ],
+    "steps": [
+      "Cook the brown rice in salted water according to package timing, then fluff and stir in half the lime juice.",
+      "Marinate the chicken with chipotle, cumin, oil, salt, and the remaining lime juice for at least 10 minutes.",
+      "Sear the chicken in a hot skillet for 5-6 minutes per side until cooked through, rest for 5 minutes, then slice.",
+      "Warm the black beans and corn in the same skillet, scraping up the flavorful browned bits.",
+      "Divide the rice between two bowls and arrange the chicken, beans, corn, lettuce, and avocado in sections on top.",
+      "Thin the yogurt with a little water if using, drizzle over the bowls, and serve."
+    ],
+    "nutritionPerServing": {
+      "calories": 680,
+      "proteinG": 44,
+      "carbsG": 72,
+      "fatG": 24,
+      "fiberG": 15,
+      "micronutrients": {
+        "ironMg": 4.5,
+        "calciumMg": 120,
+        "potassiumMg": 1200,
+        "vitaminCMg": 25,
+        "folateMcg": 210
+      }
+    },
+    "image": {
+      "alt": "Burrito bowl with sliced chipotle chicken, brown rice, black beans, corn, shredded lettuce, and diced avocado arranged in sections",
+      "keywords": "chicken burrito bowl brown rice black beans corn avocado meal prep mexican",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/2019-05-04_20_10_55_A_burrito_bowl_from_Chipotle_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg/960px-2019-05-04_20_10_55_A_burrito_bowl_from_Chipotle_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg",
+      "credit": "Photo: Famartin, CC BY-SA 4.0, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:2019-05-04_20_10_55_A_burrito_bowl_from_Chipotle_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg"
+    }
+  },
+  {
+    "id": "chilaquiles-verdes",
+    "name": "Chilaquiles Verdes with Fried Egg",
+    "cuisine": "mexican",
+    "mealTimes": ["breakfast", "lunch"],
+    "complexity": "advanced",
+    "servingsBase": 2,
+    "prepTimeMinutes": 20,
+    "cookTimeMinutes": 30,
+    "dietTags": ["vegetarian", "halal", "gluten-free"],
+    "allergens": ["egg", "dairy"],
+    "ingredients": [
+      { "item": "corn tortillas", "quantity": 8, "unit": "piece", "note": "day-old, cut into wedges" },
+      { "item": "tomatillos", "quantity": 400, "unit": "g", "note": "husked and rinsed" },
+      { "item": "jalapeno", "quantity": 1, "unit": "piece" },
+      { "item": "white onion", "quantity": 0.5, "unit": "piece", "note": "half for sauce, rest sliced for garnish" },
+      { "item": "garlic", "quantity": 2, "unit": "piece", "note": "cloves" },
+      { "item": "vegetable broth", "quantity": 0.5, "unit": "cup" },
+      { "item": "eggs", "quantity": 2, "unit": "piece" },
+      { "item": "vegetable oil", "quantity": 3, "unit": "tbsp" },
+      { "item": "queso fresco", "quantity": 40, "unit": "g", "note": "crumbled" },
+      { "item": "mexican crema", "quantity": 2, "unit": "tbsp", "optional": true },
+      { "item": "fresh cilantro", "quantity": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "salt", "quantity": 1, "unit": "to-taste" }
+    ],
+    "steps": [
+      "Simmer the tomatillos, jalapeno, onion half, and garlic in water for 8-10 minutes until the tomatillos turn olive green and soften.",
+      "Blend the boiled vegetables with the broth and salt into a smooth salsa verde.",
+      "Toss the tortilla wedges with 2 tablespoons of oil and bake at 200C for 10-12 minutes, or fry in batches, until golden and crisp.",
+      "Pour the salsa verde into a wide skillet and simmer for 5 minutes until slightly thickened.",
+      "Fold the crispy tortilla chips into the simmering salsa and cook for 1-2 minutes so they soften at the edges but keep some crunch.",
+      "Fry the eggs in the remaining oil until the whites are set and the yolks are still runny.",
+      "Plate the chilaquiles, top each portion with a fried egg, and finish with queso fresco, crema, sliced onion, and cilantro."
+    ],
+    "nutritionPerServing": {
+      "calories": 560,
+      "proteinG": 19,
+      "carbsG": 62,
+      "fatG": 27,
+      "fiberG": 10,
+      "micronutrients": {
+        "ironMg": 3.6,
+        "calciumMg": 260,
+        "potassiumMg": 720,
+        "vitaminCMg": 24,
+        "vitaminAMcg": 180
+      }
+    },
+    "image": {
+      "alt": "Plate of chilaquiles verdes with crispy tortilla chips coated in green salsa, topped with a fried egg, crumbled queso fresco, crema, and cilantro",
+      "keywords": "chilaquiles verdes salsa verde tortilla chips fried egg queso fresco mexican breakfast",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Chilaquiles_verdes.jpg/960px-Chilaquiles_verdes.jpg",
+      "credit": "Photo: Wotancito, CC BY-SA 4.0, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Chilaquiles_verdes.jpg"
+    }
+  },
+  {
+    "id": "pico-de-gallo-salad",
+    "name": "Pico de Gallo Salad",
+    "cuisine": "mexican",
+    "mealTimes": ["snack", "lunch"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 0,
+    "dietTags": ["vegetarian", "vegan", "halal", "gluten-free", "dairy-free", "low-calorie"],
+    "allergens": [],
+    "ingredients": [
+      { "item": "roma tomato", "quantity": 4, "unit": "piece", "note": "deseeded and diced" },
+      { "item": "cucumber", "quantity": 1, "unit": "piece", "note": "diced" },
+      { "item": "white onion", "quantity": 0.5, "unit": "piece", "note": "finely diced" },
+      { "item": "jalapeno", "quantity": 1, "unit": "piece", "note": "minced, seeds removed" },
+      { "item": "fresh cilantro", "quantity": 0.25, "unit": "cup", "note": "chopped" },
+      { "item": "lime", "quantity": 2, "unit": "piece", "note": "juiced" },
+      { "item": "olive oil", "quantity": 1, "unit": "tsp", "optional": true },
+      { "item": "salt", "quantity": 1, "unit": "to-taste" }
+    ],
+    "steps": [
+      "Combine the diced tomatoes, cucumber, onion, and jalapeno in a large bowl.",
+      "Add the chopped cilantro and pour over the lime juice and olive oil if using.",
+      "Season generously with salt and toss everything gently to combine.",
+      "Let the salad rest for 10 minutes so the flavors mingle and the juices release.",
+      "Taste, adjust the lime and salt, and serve chilled on its own or as a side."
+    ],
+    "nutritionPerServing": {
+      "calories": 90,
+      "proteinG": 3,
+      "carbsG": 16,
+      "fatG": 3,
+      "fiberG": 4,
+      "micronutrients": {
+        "potassiumMg": 620,
+        "vitaminCMg": 45,
+        "vitaminAMcg": 110,
+        "folateMcg": 60
+      }
+    },
+    "image": {
+      "alt": "Fresh pico de gallo salad with diced tomatoes, cucumber, onion, jalapeno, and cilantro tossed with lime juice in a bowl",
+      "keywords": "pico de gallo salad fresh tomato cucumber cilantro lime healthy mexican side",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Pico_de_Gallo_Homemade_2014.JPG/960px-Pico_de_Gallo_Homemade_2014.JPG",
+      "credit": "Photo: Lord Laitinen, CC BY-SA 4.0, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Pico_de_Gallo_Homemade_2014.JPG"
+    }
+  },
+  {
+    "id": "veggie-quesadilla",
+    "name": "Veggie and Bean Quesadilla",
+    "cuisine": "mexican",
+    "mealTimes": ["lunch", "snack", "dinner"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "dietTags": ["vegetarian", "halal", "high-fiber"],
+    "allergens": ["dairy", "gluten"],
+    "ingredients": [
+      { "item": "flour tortillas", "quantity": 2, "unit": "piece", "note": "large" },
+      { "item": "cheddar cheese", "quantity": 80, "unit": "g", "note": "grated" },
+      { "item": "black beans", "quantity": 0.75, "unit": "cup", "note": "cooked, lightly mashed" },
+      { "item": "red bell pepper", "quantity": 1, "unit": "piece", "note": "thinly sliced" },
+      { "item": "red onion", "quantity": 0.5, "unit": "piece", "note": "thinly sliced" },
+      { "item": "sweet corn", "quantity": 0.25, "unit": "cup", "note": "kernels" },
+      { "item": "ground cumin", "quantity": 0.5, "unit": "tsp" },
+      { "item": "olive oil", "quantity": 1, "unit": "tbsp" },
+      { "item": "salsa", "quantity": 4, "unit": "tbsp", "note": "for serving", "optional": true },
+      { "item": "salt", "quantity": 1, "unit": "to-taste" }
+    ],
+    "steps": [
+      "Heat half the oil in a skillet and saute the pepper, onion, and corn with the cumin and salt for 4-5 minutes until softened.",
+      "Spread the mashed black beans over half of each tortilla.",
+      "Top the beans with the sauteed vegetables and grated cheese, then fold the tortillas over.",
+      "Cook each quesadilla in the lightly oiled skillet over medium heat for 2-3 minutes per side until golden and the cheese melts.",
+      "Rest for a minute, cut into wedges, and serve with salsa for dipping."
+    ],
+    "nutritionPerServing": {
+      "calories": 480,
+      "proteinG": 20,
+      "carbsG": 52,
+      "fatG": 22,
+      "fiberG": 9,
+      "micronutrients": {
+        "ironMg": 3.2,
+        "calciumMg": 340,
+        "potassiumMg": 560,
+        "vitaminCMg": 60
+      }
+    },
+    "image": {
+      "alt": "Golden toasted veggie quesadilla wedges filled with melted cheese, black beans, peppers, and corn, served with salsa",
+      "keywords": "veggie quesadilla melted cheese black beans peppers corn salsa mexican",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Quesadilla_plate%2C_New_Orleans_November_2016.jpg/960px-Quesadilla_plate%2C_New_Orleans_November_2016.jpg",
+      "credit": "Photo: pelican, CC BY-SA 2.0, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Quesadilla_plate,_New_Orleans_November_2016.jpg"
+    }
+  },
+  {
+    "id": "pozole-verde-chicken",
+    "name": "Chicken Pozole Verde",
+    "cuisine": "mexican",
+    "mealTimes": ["dinner"],
+    "complexity": "advanced",
+    "servingsBase": 2,
+    "prepTimeMinutes": 25,
+    "cookTimeMinutes": 50,
+    "dietTags": ["halal", "gluten-free", "dairy-free", "high-protein", "high-fiber"],
+    "allergens": [],
+    "ingredients": [
+      { "item": "chicken thigh", "quantity": 400, "unit": "g", "note": "bone-in, skinless" },
+      { "item": "hominy", "quantity": 1.5, "unit": "cup", "note": "canned, drained and rinsed" },
+      { "item": "tomatillos", "quantity": 300, "unit": "g", "note": "husked and rinsed" },
+      { "item": "poblano pepper", "quantity": 1, "unit": "piece" },
+      { "item": "jalapeno", "quantity": 1, "unit": "piece" },
+      { "item": "white onion", "quantity": 1, "unit": "piece", "note": "half for broth, half sliced for garnish" },
+      { "item": "garlic", "quantity": 4, "unit": "piece", "note": "cloves" },
+      { "item": "pepitas", "quantity": 3, "unit": "tbsp", "note": "raw pumpkin seeds" },
+      { "item": "dried oregano", "quantity": 1, "unit": "tsp" },
+      { "item": "chicken broth", "quantity": 4, "unit": "cup" },
+      { "item": "fresh cilantro", "quantity": 0.5, "unit": "cup" },
+      { "item": "lime", "quantity": 1, "unit": "piece", "note": "cut into wedges" },
+      { "item": "radish", "quantity": 3, "unit": "piece", "note": "thinly sliced, for garnish" },
+      { "item": "shredded cabbage", "quantity": 1, "unit": "cup", "note": "for garnish" },
+      { "item": "salt", "quantity": 1, "unit": "to-taste" }
+    ],
+    "steps": [
+      "Simmer the chicken with half the onion, 2 garlic cloves, and the broth for 25-30 minutes until tender; skim any foam as it rises.",
+      "Meanwhile, roast the tomatillos, poblano, and jalapeno under a broiler or in a dry pan until blistered and softened.",
+      "Toast the pepitas in a dry skillet for 2-3 minutes until they begin to pop, then let them cool.",
+      "Blend the roasted vegetables, toasted pepitas, remaining garlic, cilantro, and a ladle of broth into a smooth green sauce.",
+      "Remove the chicken, shred the meat off the bones, and strain the broth back into the pot.",
+      "Fry the green sauce in the pot for 5 minutes, stirring, until it darkens slightly and smells nutty.",
+      "Return the broth, shredded chicken, hominy, and oregano to the pot and simmer for 15 minutes; season with salt.",
+      "Ladle into deep bowls and serve with sliced radish, cabbage, onion, and lime wedges for topping at the table."
+    ],
+    "nutritionPerServing": {
+      "calories": 540,
+      "proteinG": 46,
+      "carbsG": 42,
+      "fatG": 21,
+      "fiberG": 9,
+      "micronutrients": {
+        "ironMg": 5.1,
+        "calciumMg": 130,
+        "potassiumMg": 1100,
+        "vitaminCMg": 55,
+        "folateMcg": 90
+      }
+    },
+    "image": {
+      "alt": "Bowl of green chicken pozole with hominy and shredded chicken in verde broth, topped with sliced radish, cabbage, and lime",
+      "keywords": "pozole verde chicken hominy green broth radish cabbage lime mexican soup",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Pozole_verde_preparado_estilo_Guerrero.jpg/960px-Pozole_verde_preparado_estilo_Guerrero.jpg",
+      "credit": "Photo: Pabliotecario, CC BY-SA 4.0, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Pozole_verde_preparado_estilo_Guerrero.jpg"
+    }
+  },
+  {
+    "id": "elote-corn-salad",
+    "name": "Elote-Style Corn Salad (Esquites)",
+    "cuisine": "mexican",
+    "mealTimes": ["snack", "lunch"],
+    "complexity": "easy",
+    "servingsBase": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 12,
+    "dietTags": ["vegetarian", "halal", "gluten-free"],
+    "allergens": ["dairy", "egg"],
+    "ingredients": [
+      { "item": "sweet corn", "quantity": 3, "unit": "cup", "note": "kernels, fresh or frozen" },
+      { "item": "mayonnaise", "quantity": 1.5, "unit": "tbsp" },
+      { "item": "greek yogurt", "quantity": 1.5, "unit": "tbsp" },
+      { "item": "cotija cheese", "quantity": 40, "unit": "g", "note": "crumbled, or use feta" },
+      { "item": "lime", "quantity": 1, "unit": "piece", "note": "juiced" },
+      { "item": "chili powder", "quantity": 0.5, "unit": "tsp" },
+      { "item": "smoked paprika", "quantity": 0.25, "unit": "tsp" },
+      { "item": "fresh cilantro", "quantity": 2, "unit": "tbsp", "note": "chopped" },
+      { "item": "butter", "quantity": 1, "unit": "tbsp" },
+      { "item": "salt", "quantity": 1, "unit": "to-taste" }
+    ],
+    "steps": [
+      "Melt the butter in a wide skillet over high heat until it just begins to brown.",
+      "Add the corn kernels in a single layer and char for 8-10 minutes, stirring only occasionally so they blister and brown.",
+      "Whisk the mayonnaise, yogurt, lime juice, chili powder, and a pinch of salt in a large bowl.",
+      "Tip the hot charred corn into the dressing and toss to coat.",
+      "Fold in most of the cotija and cilantro, then top with the rest and a final dusting of smoked paprika before serving warm."
+    ],
+    "nutritionPerServing": {
+      "calories": 340,
+      "proteinG": 11,
+      "carbsG": 42,
+      "fatG": 17,
+      "fiberG": 5,
+      "micronutrients": {
+        "calciumMg": 180,
+        "potassiumMg": 480,
+        "vitaminCMg": 14,
+        "folateMcg": 70
+      }
+    },
+    "image": {
+      "alt": "Warm elote-style corn salad with charred corn kernels coated in creamy lime dressing, topped with crumbled cotija cheese, cilantro, and chili powder",
+      "keywords": "esquites elote corn salad charred corn cotija cheese chili lime mexican street food",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Esquites_in_the_streets_of_Coyoacan%2C_Mexico.jpg/960px-Esquites_in_the_streets_of_Coyoacan%2C_Mexico.jpg",
+      "credit": "Photo: Melissa Guadalupe Huertas, CC BY-SA 4.0, via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Esquites_in_the_streets_of_Coyoacan,_Mexico.jpg"
+    }
+  }
+]
